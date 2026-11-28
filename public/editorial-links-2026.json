@@ -992,6 +992,28 @@
         "evidence_url": "https://www.edeka-ferrero-gewinnspiel.de/teilnahmebedingungen",
         "summary": "Originalformular mit E-Mail-Eingabe, Bedingungen, Datenschutz und Impressum erneut geprüft; keine Daten übermittelt."
       }
+    },
+    {
+      "id": "lidl-bmw-x3-weihnachten-2026",
+      "organizer": "Lidl Dienstleistung GmbH & Co. KG",
+      "title": "Lidl Weihnachtsgewinnspiel – BMW X3 gewinnen",
+      "prize": "Ein BMW X3 20 xDrive in Dune Grey metallic",
+      "url": "https://www.lidl.de/weihnachtsgewinnspiel",
+      "terms_url": "https://www.lidl.de/c/lidl-gewinnspiele/s10019702",
+      "privacy_url": "https://www.lidl.de/c/lidl-gewinnspiele/s10019702",
+      "starts_at": "2026-11-02T00:00:00+01:00",
+      "ends_at": "2026-12-27T00:00:00+01:00",
+      "reviewed_on": "2026-11-28",
+      "participation_type": "web_form",
+      "required_data": "E-Mail und Pflichtbestätigungen; volljährig, Wohnsitz Deutschland, einmalige Teilnahme.",
+      "marketing_requirements": "Verpflichtende personalisierte Werbung inklusive Nutzungsprofil; Widerruf laut Veranstalter ohne Auswirkung auf Gewinnspielteilnahme. Keine Kaufpflicht.",
+      "note": "Originalbedingungen, aktionsbezogener Datenschutz und eingebettetes Formular https://form.lidl.de/form/provide/16552/?lang=de-DE am 28.11.2026 gelesen. Abholung in Ellhofen; Veranstalter plant Foto-/Videoaufnahmen bei Übergabe für Marketing. Keine Formulare abgesendet.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-28",
+        "evidence_url": "https://www.lidl.de/c/lidl-gewinnspiele/s10019702",
+        "summary": "Offizielle Aktion und Formular mit E-Mail, Werbeeinwilligung und Teilnahmebutton beobachtet; Bedingungen und spezifische Datenschutzhinweise gelesen."
+      }
     }
   ],
   "preview": [
