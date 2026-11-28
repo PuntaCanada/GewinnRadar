@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
-const data=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));
+const data=JSON.parse(readFileSync(new URL('./fixtures/advent-november-2026.json',import.meta.url),'utf8'));
 const at=(s)=>new Date(s);
 test('2026 verified Advent sources are distinct from old candidates and uncertain sources',()=>{
  assert.equal(data.confirmed.length,56);
@@ -96,4 +96,19 @@ test('hidden Advent calendars persist by stable ID, can be restored and reject i
  assert.equal(writeAdventHidden(store,id,false),true);
  assert.equal(readAdventHidden(store,id),false);
  assert.equal(m.size,0);
+});
+
+test('current Advent catalog separates candidates from verified sources',()=>{
+ const current=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));
+ const ids=[...current.confirmed,...current.review_candidates].map(g=>g.id);
+ assert.equal(new Set(ids).size,ids.length);
+ for(const g of current.confirmed){
+  assert.equal(g.source_audit.status,'confirmed');
+  assert.match(g.source_audit.checked_on,/^2026-\d{2}-\d{2}$/);
+  assert.equal(g.starts_on,'2026-12-01');assert.equal(g.ends_on,'2026-12-24');
+  assert.ok(!g.id.endsWith('2025'));
+  for(const url of [g.url,g.terms_url,g.source_audit.evidence_url])assert.equal(new URL(url).protocol,'https:');
+ }
+ assert.equal(todayAdventCalendars(current,at('2026-12-01T10:00:00+01:00')).length,current.confirmed.length);
+ assert.equal(todayAdventCalendars(current,at('2026-12-25T10:00:00+01:00')).length,0);
 });
