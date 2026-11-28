@@ -336,32 +336,6 @@
       }
     },
     {
-      "id": "avermedia-elena-console-2026",
-      "organizer": "AVerMedia Technologies, Inc.",
-      "title": "PlayStation 5 Slim oder Nintendo Switch 2 gewinnen",
-      "prize": "1 PlayStation 5 Slim oder 1 Nintendo Switch 2; weltweit zwei ausgeloste Gewinner",
-      "url": "https://www.avermedia.com/event/best-game-capture-card/de/",
-      "terms_url": "https://www.avermedia.com/event/best-game-capture-card/de/giveaway-rules.html",
-      "privacy_url": "https://www.avermedia.com/privacy",
-      "starts_at": "2026-11-11T17:00:00+01:00",
-      "ends_at": "2026-12-03T17:00:00+01:00",
-      "deadline_label": "03.12.2026 · 16:59 Uhr (MEZ; 23:59 GMT+8)",
-      "reviewed_on": "2026-11-21",
-      "participation_type": "external_form",
-      "required_data": "Laut offiziellen Bedingungen Name, gültige E-Mail-Adresse und Wohnsitzland/Region im Teilnahmeformular auf der deutschen AVerMedia-Seite; maximal eine Teilnahme",
-      "marketing_requirements": "Kein Kauf erforderlich. Marketing-Mitteilungen laut offiziellen Bedingungen freiwillig; keine verpflichtende Newsletter-Anmeldung. Teilnahme ab 18, auch aus Deutschland.",
-      "note": "Offizielle deutschsprachige Aktionsseite, 2026-Teilnahmebedingungen und Datenschutzerklärung am 21.11.2026 geprüft. Das tatsächlich bedienbare Formular war in der auslesbaren Originalseite nicht unabhängig sichtbar; daher Teilnahmeweg vor Eingabe prüfen und keine angebliche Formular-/Absendeverifikation. Der weltweite Preis wird unter allen zugelassenen Ländern verlost.",
-      "source_audit": {
-        "status": "partial",
-        "checked_on": "2026-11-21",
-        "evidence_url": "https://www.avermedia.com/event/best-game-capture-card/de/giveaway-rules.html",
-        "summary": "AVerMedia-Originalbedingungen für PS5/Nintendo Switch 2 vom 12.11.–03.12. (GMT+8), Deutschland, kostenlos, ohne Kauf und Onlineformular lesbar; tatsächliches Formular nicht unabhängig abgesendet.",
-        "attempt_on": "2026-11-21",
-        "attempt_url": "https://www.avermedia.com/event/best-game-capture-card/de/giveaway-rules.html",
-        "attempt_result": "partial"
-      }
-    },
-    {
       "id": "wed2b-black-friday-dress-2026",
       "organizer": "wed2b Limited",
       "title": "Ein Brautkleid bei wed2b gewinnen – Black Friday",
@@ -1197,6 +1171,34 @@
       "url": "https://www.roastmarket.de/newsletter-gewinnspiel",
       "terms_url": "https://www.roastmarket.de/newsletter-gewinnspiel",
       "reason": "Redaktioneller Sichtbarkeitsbeginn 28.11.2026 (Beobachtungstag, nicht offizieller Aktionsstart). Originalbedingungen bestätigen kostenlose Teilnahme mit Newsletter und E-Mail-Bestätigung bis 30.11.2026; Auslosung 01.12., Antwortfrist 7 Tage. Im aktuellen Textabruf sind keine Formularfelder sichtbar; keine Teilnahme durchgeführt. Aktiver Teilnahmeweg muss vor Freigabe separat bestätigt werden."
+    },
+    {
+      "id": "avermedia-elena-console-2026",
+      "organizer": "AVerMedia Technologies, Inc.",
+      "title": "PlayStation 5 Slim oder Nintendo Switch 2 gewinnen",
+      "prize": "1 PlayStation 5 Slim oder 1 Nintendo Switch 2; weltweit zwei ausgeloste Gewinner",
+      "url": "https://www.avermedia.com/event/best-game-capture-card/de/",
+      "terms_url": "https://www.avermedia.com/event/best-game-capture-card/de/giveaway-rules.html",
+      "privacy_url": "https://www.avermedia.com/privacy",
+      "starts_at": "2026-11-11T17:00:00+01:00",
+      "ends_at": "2026-12-03T17:00:00+01:00",
+      "deadline_label": "03.12.2026 · 16:59 Uhr (MEZ; 23:59 GMT+8)",
+      "reviewed_on": "2026-11-21",
+      "participation_type": "external_form",
+      "required_data": "Laut offiziellen Bedingungen Name, gültige E-Mail-Adresse und Wohnsitzland/Region im Teilnahmeformular auf der deutschen AVerMedia-Seite; maximal eine Teilnahme",
+      "marketing_requirements": "Kein Kauf erforderlich. Marketing-Mitteilungen laut offiziellen Bedingungen freiwillig; keine verpflichtende Newsletter-Anmeldung. Teilnahme ab 18, auch aus Deutschland.",
+      "note": "Offizielle deutschsprachige Aktionsseite, 2026-Teilnahmebedingungen und Datenschutzerklärung am 21.11.2026 geprüft. Das tatsächlich bedienbare Formular war in der auslesbaren Originalseite nicht unabhängig sichtbar; daher Teilnahmeweg vor Eingabe prüfen und keine angebliche Formular-/Absendeverifikation. Der weltweite Preis wird unter allen zugelassenen Ländern verlost.",
+      "source_audit": {
+        "status": "partial",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.avermedia.com/event/best-game-capture-card/de/giveaway-rules.html",
+        "summary": "AVerMedia-Originalbedingungen für PS5/Nintendo Switch 2 vom 12.11.–03.12. (GMT+8), Deutschland, kostenlos, ohne Kauf und Onlineformular lesbar; tatsächliches Formular nicht unabhängig abgesendet.",
+        "attempt_on": "2026-11-21",
+        "attempt_url": "https://www.avermedia.com/event/best-game-capture-card/de/giveaway-rules.html",
+        "attempt_result": "partial"
+      },
+      "reason": "Aktionsseite und Teilnahmebedingungen am 28.11.2026 beide HTTP 404. Vorläufig deaktiviert bis erreichbarer Originalteilnahmeweg bestätigt.",
+      "category": "unreachable_source"
     }
   ],
   "blacklist": [],
