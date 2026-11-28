@@ -301,16 +301,16 @@
       "privacy_url": "https://aida.de/unternehmen/datenschutz",
       "starts_at": "2026-11-01T00:01:00+01:00",
       "ends_at": "2026-12-01T00:00:00+01:00",
-      "reviewed_on": "2026-11-21",
+      "reviewed_on": "2026-11-28",
       "participation_type": "web_form",
       "required_data": "Freitext-Gewinnspielfrage (max. 100 Zeichen), Anrede, Vorname, Nachname, Geburtsdatum, E-Mail-Adresse, Bestätigung der Teilnahmebedingungen und Kenntnisnahme der Datenschutzbestimmungen",
       "marketing_requirements": "Die Newsletter-Einwilligung ist auf der offiziellen Formularseite separat aufgeführt und nicht als Pflichtfeld gekennzeichnet; keine Kauf- oder Buchungspflicht. Gewinnername und Wohnort erscheinen verkürzt auf AIDA-Webseite.",
       "note": "Offizielles November-2026-Formular, dreiseitige Originalbedingungen und Datenschutz am 21.11.2026 eingesehen. Kostenlos, ab 18, eine Teilnahme. Teilnahmeende 30.11.2026 23:59 Uhr. Der Reisegutschein ist nach Ausstellung drei Jahre nach Verfügbarkeit einlösbar; Mehrkosten über 4.000 € zahlt der Gewinner. Ein reales Absenden oder eine Bestätigung wurden nicht durchgeführt.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
-        "evidence_url": "https://aida.de/content/dam/aida/de/medien/kreuzfahrt/campaign/gewinnspiele/monatsgewinnspiel2026/TNB_november2.pdf",
-        "summary": "Offizielle 2026-Teilnahmebedingungen mit Aktion, Frist und Teilnahmevoraussetzungen lesbar; keine tatsächliche Teilnahme ausgeführt."
+        "checked_on": "2026-11-28",
+        "evidence_url": "https://aida.de/buchung/aktionen/gewinnspiele/monatsgewinnspiel",
+        "summary": "Originalformular mit Frage, Kontaktdaten und Abschicken, verlinkte Teilnahmebedingungen (3 Seiten) sowie offizielle Datenschutzerklärung am 28.11.2026 abgerufen. Kostenlos ab 18, einmalig, 4000 EUR Reisegutschein, Ende 30.11.2026 23:59, Newsletter optional; verkürzte Gewinnerveröffentlichung. Keine Daten abgesendet."
       }
     },
     {
@@ -727,16 +727,16 @@
       "privacy_url": "https://www.go-futbol.de/datenschutz",
       "starts_at": "2026-09-17T00:00:00+02:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-11-21",
+      "reviewed_on": "2026-11-28",
       "participation_type": "web_form",
       "required_data": "E-Mail-Adresse im offiziellen Teilnahmeformular; 18+, Wohnsitz Deutschland; nur eine Teilnahme pro Person",
       "marketing_requirements": "Kostenlos ohne Warenkauf. Daten nur für Gewinnspiel, sofern nicht gesondert einer Werbeeinwilligung zugestimmt wird; Gewinnerdaten für die Abwicklung an beauftragte Agentur.",
-      "note": "Originalbedingungen am 21.11.2026 geprüft: Teilnahmeschluss 31.12.2026, 23:59 Uhr. Bei Istanbul-Reise sind Kosten außerhalb der im Gutschein enthaltenen Leistungen möglich.",
+      "note": "Originalbedingungen am 21.11.2026 geprüft: Teilnahmeschluss 31.12.2026, 23:59 Uhr. Bei Istanbul-Reise sind Kosten außerhalb der im Gutschein enthaltenen Leistungen möglich. Revalidierung 28.11.2026: Formular und Bedingungen weiterhin vorhanden; Reisegutschein nennt weiterhin Platzhalter für Gültigkeitsbeginn. Keine Teilnahme abgesendet.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
+        "checked_on": "2026-11-28",
         "evidence_url": "https://www.go-futbol.de/teilnahmebedingungen",
-        "summary": "Offizielle 2026-Teilnahmebedingungen mit Aktion, Frist und Teilnahmevoraussetzungen lesbar; keine tatsächliche Teilnahme ausgeführt."
+        "summary": "Originalseite mit E-Mail-Feld und Teilnahmebutton sowie Teilnahmebedingungen und Datenschutz am 28.11. abgerufen. DE 18+, kostenlos, einmalig, Ende 31.12.2026 23:59; keine Newsletterpflicht; automatisierte Teilnahme verboten."
       }
     },
     {
