@@ -1014,6 +1014,28 @@
         "evidence_url": "https://www.lidl.de/c/lidl-gewinnspiele/s10019702",
         "summary": "Offizielle Aktion und Formular mit E-Mail, Werbeeinwilligung und Teilnahmebutton beobachtet; Bedingungen und spezifische Datenschutzhinweise gelesen."
       }
+    },
+    {
+      "id": "radio-gong-segmueller-2026",
+      "organizer": "Radio Gong 2000 Programmanbieter GmbH & Co. KG",
+      "title": "Gong 96.3 – SEGMÜLLER Weihnachtsgutscheine",
+      "prize": "Vier Gutscheine zu jeweils 500 Euro",
+      "url": "https://www.radiogong.de/segmueller-weihnachten-shopping-gutscheine-500-euro",
+      "terms_url": "https://www.radiogong.de/08_PROGRAMM/segmueller-weihnachten-shopping/tnbs_segmueller.pdf",
+      "privacy_url": "https://www.radiogong.de/footer-links/datenschutz",
+      "starts_at": "2026-11-27T00:00:00+01:00",
+      "ends_at": "2026-12-05T12:00:00+01:00",
+      "reviewed_on": "2026-11-28",
+      "participation_type": "web_form",
+      "required_data": "Vorname, Nachname, E-Mail, PLZ, Ort, Geburtsdatum, Telefonnummer und Antwort, für wen Weihnachtsgeschenke gesucht werden. Ab 18, Wohnsitz Deutschland.",
+      "marketing_requirements": "Keine Kaufpflicht; keine Newsletterpflicht im sichtbaren Formular. Bekanntgabe im Radio möglich; redaktionelle Einkaufsbegleitung vorgesehen, Aufnahmen laut Bedingungen nur mit gesonderter Einwilligung.",
+      "note": "Originalformular mit Absende-Schaltfläche, Teilnahmebedingungen und allgemeine Datenschutzerklärung am 28.11.2026 abgerufen. Keine Anmeldung abgesendet. Ziehungen können vor Aktionsende erfolgen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-28",
+        "evidence_url": "https://www.radiogong.de/08_PROGRAMM/segmueller-weihnachten-shopping/tnbs_segmueller.pdf",
+        "summary": "Originalformular mit Pflichtfeldern, Aktionszeitraum, Gewinn und Datenschutzbestimmungen eingesehen."
+      }
     }
   ],
   "preview": [
@@ -1150,6 +1172,14 @@
       "terms_url": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb",
       "reason": "30.11.–06.12.2026; DE ab 18, kostenlos; Formular und vollständiger Datenschutz noch zu prüfen.",
       "category": "participation_not_observed"
+    },
+    {
+      "id": "goerliwood-winter-2026",
+      "organizer": "Europastadt GörlitzZgorzelec GmbH",
+      "title": "Görliwood-Wochenende",
+      "url": "https://www.goerlitz.de/winter",
+      "terms_url": "https://www.goerlitz.de/uploads/01-Tourismus-Content/Weihnachten/Gewinnspiel/EGZ_Teilnahmebedingungen.pdf",
+      "reason": "Offizielle Bedingungen bestätigen kostenlose Teilnahme ab 18 in DE/AT/CH bis 24.12.2026 23:59. Veranstalterseite am 28.11. HTTP 403; Pflichtfelder und Datenschutz nicht vollständig verifiziert."
     }
   ],
   "blacklist": [],
