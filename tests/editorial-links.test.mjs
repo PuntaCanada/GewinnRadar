@@ -306,8 +306,8 @@ test('EDEKA Ferrero respects actual review date, freshness and deadline',()=>{
  assert.equal(new Set(ids).size,ids.length);
  for(const g of live.active){
   for(const k of ['url','terms_url','privacy_url'])assert.equal(new URL(g[k]).protocol,'https:',g.id+' '+k);
-  assert.match(g.reviewed_on,/^\\d{4}-\\d{2}-\\d{2}$/);
-  assert.match(g.source_audit.checked_on,/^\\d{4}-\\d{2}-\\d{2}$/);
+  assert.match(g.reviewed_on,/^\d{4}-\d{2}-\d{2}$/);
+  assert.match(g.source_audit.checked_on,/^\d{4}-\d{2}-\d{2}$/);
   assert.ok(['confirmed','partial','blocked','unconfirmed'].includes(g.source_audit.status));
   assert.equal(new URL(g.source_audit.evidence_url).protocol,'https:');
   assert.ok(Date.parse(g.starts_at)<Date.parse(g.ends_at),g.id);
