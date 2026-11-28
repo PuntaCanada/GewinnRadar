@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {eligibleEditorialLinks,editorialDeadline,readGuestCompleted,writeGuestCompleted} from '../public/editorial-links.js';
-const data=JSON.parse(readFileSync(new URL('../public/editorial-links-2026.json',import.meta.url),'utf8'));
+const data=JSON.parse(readFileSync(new URL('./fixtures/editorial-november-2026.json',import.meta.url),'utf8'));
 test('all 16 previously limited sources have a fresh, source-specific attempt without inventing a new reviewed_on',()=>{
  const limitedIds=["cloetta-candyking-instagram-2026","falken-bulls-bikes-2026","gesundde-register-win-2026","smyths-wishlist-2026","avermedia-elena-console-2026","wed2b-black-friday-dress-2026","radio-brocken-familienquiz-2026","steinbach-simple-spa-2026","edeka-kuhlmann-ps5-reel-2026","suelzle-wimmelbild-ballonfahrt-2027","robby-bubble-spiel-dich-schlau-2027","deg-heimspiel-tickets-2027","topps-match-attax-cl-finale-2027","littlejohnbikes-cannondale-newsletter-2026","sommer-ipad-newsletter-2027","techniktipp-finde-den-fehler-2026"];
  for(const id of limitedIds){
@@ -297,3 +297,23 @@ test('EDEKA Ferrero respects actual review date, freshness and deadline',()=>{
  assert.equal(has(d,'2026-12-24T23:59:59+01:00'),true);
  assert.equal(has(d,'2026-12-25T00:00:00+01:00'),false);
 });
+
+ test('current editorial catalog maintains unique IDs, secure sources and freshness boundaries',()=>{
+ const live=JSON.parse(readFileSync(new URL('../public/editorial-links-2026.json',import.meta.url),'utf8'));
+ assert.equal(live.schema_version,1);
+ assert.ok(Array.isArray(live.active)&&Array.isArray(live.preview)&&Array.isArray(live.review_candidates));
+ const ids=[...live.active,...live.preview].map(g=>g.id);
+ assert.equal(new Set(ids).size,ids.length);
+ for(const g of live.active){
+  for(const k of ['url','terms_url','privacy_url'])assert.equal(new URL(g[k]).protocol,'https:',g.id+' '+k);
+  assert.match(g.reviewed_on,/^\\d{4}-\\d{2}-\\d{2}$/);
+  assert.match(g.source_audit.checked_on,/^\\d{4}-\\d{2}-\\d{2}$/);
+  assert.ok(['confirmed','partial','blocked','unconfirmed'].includes(g.source_audit.status));
+  assert.equal(new URL(g.source_audit.evidence_url).protocol,'https:');
+  assert.ok(Date.parse(g.starts_at)<Date.parse(g.ends_at),g.id);
+  const single={...live,active:[g],blacklist:[]};
+  assert.equal(eligibleEditorialLinks(single,new Date(g.ends_at)).live.length,0,g.id+' expiry');
+  const stale=structuredClone(single);stale.active[0].reviewed_on='2000-01-01';
+  assert.equal(eligibleEditorialLinks(stale,new Date(g.starts_at)).live.length,0,g.id+' stale');
+ }
+ });
