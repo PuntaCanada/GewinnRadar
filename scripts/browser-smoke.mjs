@@ -13,7 +13,7 @@ const server=createServer(async(req,res)=>{
   if(!(safe===root||safe.startsWith(root+sep))){res.writeHead(403);res.end();return;}
   try{
     const file=pathname.endsWith('/')?resolve(safe,'index.html'):safe;
-    const data=await readFile(file);
+    const data=await readFile(pathname==='/editorial-links-2026.json'?resolve('tests/fixtures/editorial-november-2026.json'):file);
     res.writeHead(200,{'content-type':types[extname(file)]||'text/plain'});res.end(data);
   }catch{res.writeHead(404);res.end();}
 });
