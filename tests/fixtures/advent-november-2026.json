@@ -1,0 +1,1482 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-21",
+  "policy": "Nur ausdrücklich nachweisbare Veranstalter-Kalender 2026 als bestätigt. Die einzelnen Tages-Türchen müssen am jeweiligen Tag hinsichtlich Frist und Inhalt überprüft werden. Keine automatische Teilnahme, kein verstecktes Newsletter-Opt-in.",
+  "confirmed": [
+    {
+      "id": "t-online-advent-2026",
+      "organizer": "t-online",
+      "title": "t-online – täglich Türchen & Quiz",
+      "url": "https://www.t-online.de/spiele/online-adventskalender/",
+      "terms_url": "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-mitmachen-kostenlos-online.html",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos, ab 18, Wohnsitz Deutschland; einmalige E-Mail-Registrierung, täglich Quiz und Spiel. Für den Hauptpreis alle 24 Tage spielen.",
+      "note": "Tagespreis nur am Originaltag; Nachholen bis 26.12. zählt laut Veranstalter nur für den Hauptpreis. Genaue Uhrzeit des täglichen Tagespreisschlusses nicht ausdrücklich angegeben.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-mitmachen-kostenlos-online.html"
+      }
+    },
+    {
+      "id": "sz-advent-2026",
+      "organizer": "Süddeutsche Zeitung",
+      "title": "SZ-Adventskalender – täglich drei Quizfragen",
+      "url": "https://adventskalender.sueddeutsche.de/",
+      "terms_url": "https://teilnahmebedingungen.swmh.de/SZ-Adventskalender",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "next_day",
+        "time": "10:00",
+        "certainty": "usual_not_guaranteed"
+      },
+      "requirements": "Einmalig kostenloses SZ-Konto; täglich drei Quizfragen. Für Hauptpreis alle 24 richtig beantworten, Nachholen laut Veranstalter bis 27.12. 10 Uhr.",
+      "note": "Tagesverlosung endet laut Veranstalter IN DER REGEL erst am Folgetag 10 Uhr; konkrete Frist am Türchen prüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://adventskalender.sueddeutsche.de/"
+      }
+    },
+    {
+      "id": "joska-advent-2026",
+      "organizer": "JOSKA Kristall",
+      "title": "JOSKA – Facebook-Adventskalender",
+      "url": "https://www.joska.com/erleben/adventskalender-2026.html",
+      "terms_url": "https://www.joska.com/erleben/adventskalender-2026.html",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "17:00",
+        "certainty": "unless_post_differs"
+      },
+      "requirements": "Kostenlos ohne Kauf und Newsletter; Facebook-Konto und je ein Kommentar unter dem Tagespost erforderlich. 18+, Deutschland.",
+      "note": "Türchen ab 08:00 Uhr, regulär Schluss um 17:00 Uhr; Veranstalter kann im Post abweichen. Gewinnabholung/Versand direkt mit Veranstalter klären.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.joska.com/erleben/adventskalender-2026.html"
+      },
+      "open_time": "08:00"
+    },
+    {
+      "id": "agravis-advent-2026",
+      "organizer": "AGRAVIS Raiffeisen",
+      "title": "AGRAVIS – 24 tägliche Gewinnspiele",
+      "url": "https://www.agravis.de/de/unternehmen/ueber-uns/adventskalender",
+      "terms_url": "https://www.agravis.de/de/unternehmen/ueber-uns/adventskalender",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenloses Tagesgewinnspiel; je Tag eine eigene Teilnahme, Daten zur Gewinnzustellung. Keine Teilnahme durch Gewinnspielclubs/Automatisierung.",
+      "note": "Jeder Tag ist eine eigenständige Verlosung, die ausschließlich an diesem Tag von 00:00 bis 23:59 Uhr läuft.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.agravis.de/de/unternehmen/ueber-uns/adventskalender"
+      }
+    },
+    {
+      "id": "wdr3-advent-2026",
+      "organizer": "WDR 3",
+      "title": "WDR 3 – tägliches Musikrätsel",
+      "url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/teilnahmebedingungen-adventskalender-102.html",
+      "terms_url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/teilnahmebedingungen-adventskalender-102.html",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos, täglich Musiktitel erraten und Antwort per ARD Sounds App, Telefon oder E-Mail an WDR 3; Name, Anschrift, Telefon, E-Mail. Laut Regeln maximal ein Gewinn pro Person.",
+      "note": "Originalseite nennt tägliches Radiospiel, aber KEINE verbindliche Tages-Uhrzeit; täglich Veranstalterhinweise kontrollieren. Ein Gewinn pro Person, daher keine 24 garantierten Gewinnchancen pro bereits gewonnenem Hörer.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/teilnahmebedingungen-adventskalender-102.html"
+      }
+    },
+    {
+      "id": "aldi-nord-advent-2026",
+      "organizer": "ALDI Nord",
+      "title": "ALDIventskalender – kostenloses Tages-Türchen",
+      "url": "https://www.aldiventskalender.de/nord",
+      "terms_url": "https://www.aldiventskalender.de/teilnahmebedingungen",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "18+, Deutschland; kostenlose Chat-Frage, E-Mail erforderlich. Am 6., 13. und 20. Dezember NUR per ALDI Nord App. Die separate Campervan-Verlosung verlangt einen Kassenbon und gehört NICHT zu den kostenlosen Tagespreisen.",
+      "note": "Jeden Tag eigenständige Tagesverlosung, 00:00–23:59 Uhr. Kein Einkauf für die Türchenpreise nötig; Campervan-Los nur mit Kassenbon. Einige Sofortgewinne sind Rabatte mit Mindesteinkaufswert.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.aldiventskalender.de/teilnahmebedingungen"
+      }
+    },
+    {
+      "id": "babor-advent-2026",
+      "organizer": "BABOR Retail",
+      "title": "BABOR Flagship Stores – tägliche Instagram-Verlosung",
+      "url": "https://de.babor.com/service/teilnahmebedingungen-adventskalender-gewinnspiel-2026",
+      "terms_url": "https://de.babor.com/service/teilnahmebedingungen-adventskalender-gewinnspiel-2026",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "per_post"
+      },
+      "requirements": "Instagram-Konto nötig; täglichen Beitrag der BABOR-Stores Aachen, Hamburg oder Frankfurt liken, kommentieren und eine andere Person markieren. 18+, Wohnsitz Deutschland. Kein Kauf.",
+      "note": "ACHTUNG: Originalbedingungen §1.2 nennen 48 Stunden ab Veröffentlichung, aber das dortige Rechenbeispiel (01.12., 10:00 Uhr → 03.12., 23:59 Uhr) entspricht NICHT exakt 48 Stunden. Maßgebliche individuelle Anfangs- und Endzeit laut Veranstalter stehen im jeweiligen Instagram-Beitrag; daher keine pauschale feste Frist im Kalender behaupten. Gewinne müssen persönlich in dem jeweiligen BABOR-Store Aachen, Hamburg oder Frankfurt abgeholt werden; KEIN Versand.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://de.babor.com/service/teilnahmebedingungen-adventskalender-gewinnspiel-2026"
+      }
+    },
+    {
+      "id": "tal-studio-advent-2026",
+      "organizer": "Tal Studio",
+      "title": "Tal Studio – Instagram-Adventskalender",
+      "url": "https://tal-studio.de/adventskalender26/",
+      "terms_url": "https://tal-studio.de/adventskalender26/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "unless_post_differs"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 18, Deutschland. Tal Studio auf Instagram folgen und Tagespost kommentieren.",
+      "note": "Jeder Tag ist eigene Verlosung. Standardfrist bis 23:59 Uhr am selben Tag, wenn der konkrete Post nichts anderes nennt. Original-Instagram-Beitrag am Tag überprüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://tal-studio.de/adventskalender26/"
+      }
+    },
+    {
+      "id": "tauchen-advent-2026",
+      "organizer": "TAUCHEN / Jahr Artopé Media",
+      "title": "TAUCHEN – 24 Unterwasser-Gewinnspiele",
+      "url": "https://www.tauchen.de/adventskalender/",
+      "terms_url": "https://www.tauchen.de/adventskalender/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Volljährig; pro Tag Türchen öffnen und Gewinnformular mit E-Mail ausfüllen; Javascript und Cookies nötig. Teilnahme über Gewinnspiel-Agenturen ausgeschlossen.",
+      "note": "Tagesgewinner werden laut Veranstalter am Folgetag ausgelost. Tages-Uhrzeit und Newsletter-Pflicht im konkreten Formular vor Teilnahme prüfen; nicht als garantiert newsletterfrei ausgeben.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.tauchen.de/adventskalender/"
+      }
+    },
+    {
+      "id": "evident-advent-2026",
+      "organizer": "EVIDENT GmbH",
+      "title": "EVIDENT – täglich neue Gratis-Verlosung",
+      "url": "https://www.evident.de/evident-weihnachtskalender-2026/",
+      "terms_url": "https://www.evident.de/evident-weihnachtskalender-2026/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "open_time": "08:00",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 18, Wohnsitz/Unternehmenssitz in Deutschland; je Tag Formular ausfüllen; pro Person eine Teilnahme täglich. Newsletter nicht als Pflicht genannt.",
+      "note": "Täglich 08:00–23:59 Uhr. Tagespreise werden erst beim Türchen bekanntgegeben; Daten für Ziehung und Benachrichtigung.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.evident.de/evident-weihnachtskalender-2026/"
+      }
+    },
+    {
+      "id": "handmade-kultur-advent-2026",
+      "organizer": "HANDMADE Kultur",
+      "title": "HANDMADE Kultur – täglich Bastel- und Handarbeitsgewinne",
+      "url": "https://www.handmadekultur.de/adventskalender",
+      "terms_url": "https://www.handmadekultur.de/adventskalender",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "open_time": "00:01",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Jeden Tag um 00:01 Uhr Türchen öffnen, Name und E-Mail ins Tagesformular eintragen. Newsletter-Warteliste zur Erinnerung separat; mögliche Werbeeinwilligung im aktuellen Formular kontrollieren.",
+      "note": "01.–24.12.2026, tägliche Tagesverlosung 00:01–23:59 Uhr. Vorname und erster Buchstabe des Nachnamens von Gewinnern können veröffentlicht werden.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.handmadekultur.de/adventskalender"
+      }
+    },
+    {
+      "id": "athletes-blood-advent-2026",
+      "organizer": "Athletes Blood Beverages",
+      "title": "Athletes Blood – Instagram-Türchen, Lose für Gesamtverlosung",
+      "url": "https://athletesblood.com/pages/teilnahmebedingungen-adventskalender",
+      "terms_url": "https://athletesblood.com/pages/teilnahmebedingungen-adventskalender",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Kauf, 18+, deutsche Adresse und öffentliches Instagram-Profil; Tagespost-Aktion erledigen, z. B. Kommentar. Versand kostenlos nach Deutschland.",
+      "note": "WICHTIG: Es werden insgesamt nur 3 Pakete nach dem 24.12. unter allen gesammelten Tageslosen verlost – KEINE 24 separaten Tagesgewinne. Je Türchen ein Los, die im Post genannte Frist gilt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://athletesblood.com/pages/teilnahmebedingungen-adventskalender"
+      }
+    },
+    {
+      "id": "supernurse-advent-2026",
+      "organizer": "SuperNurse / GWP",
+      "title": "SuperNurse – tägliches Pflege-Quiz",
+      "url": "https://advent.supernurse.de/",
+      "terms_url": "https://advent.supernurse.de/teilnahmebedingungen",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Kauf, 18+, Wohnsitz Deutschland; täglich drei Pflegequizfragen. Pro richtig beantworteter Frage ein Los.",
+      "note": "WICHTIG: Die richtigen Antworten sammeln Lose für eine Gesamtverlosung am 05.01.2027, nicht 24 garantierte Tagespreis-Auslosungen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://advent.supernurse.de/teilnahmebedingungen"
+      }
+    },
+    {
+      "id": "az-advent-2026",
+      "organizer": "Abendzeitung München",
+      "title": "AZ – tägliche Verlosung hinter dem Türchen",
+      "url": "https://www.abendzeitung-muenchen.de/adventskalender",
+      "terms_url": "https://www.abendzeitung-muenchen.de/mehr/vorteilswelt/gewinnen/teilnahmebedingungen-adventskalender-2026-art-771163",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenloses Konto notwendig, 18+, jeden Tag auf „Teilnehmen“ drücken; AZ+ Abonnenten erhalten dreifache Gewinnchance, aber kostenloses Konto reicht laut Teilnahmebedingungen.",
+      "note": "Tägliche Tagespreise; im Text keine exakte Tages-Uhrzeit über die jeweilige Türchen-Laufzeit hinaus gesondert bestätigt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.abendzeitung-muenchen.de/mehr/vorteilswelt/gewinnen/teilnahmebedingungen-adventskalender-2026-art-771163"
+      }
+    },
+    {
+      "id": "infra-fuerth-advent-2026",
+      "organizer": "infra fürth unternehmensgruppe",
+      "title": "infra Fürth – tägliches Quiz gewinnen",
+      "url": "https://www.infra-fuerth.de/teilnahmebedingungen-adventskalender",
+      "terms_url": "https://www.infra-fuerth.de/teilnahmebedingungen-adventskalender",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos auch für Nichtkunden, Deutschland, 18+, jeden Tag Frage beantworten und sich anmelden.",
+      "note": "Tagesgewinner per Zufall, 23. und 24.12. werden gemeinsam am 28.12. gezogen. Genaue Tagesfrist nicht genannt; Originalseite kontrollieren.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.infra-fuerth.de/teilnahmebedingungen-adventskalender"
+      }
+    },
+    {
+      "id": "daddyhero-advent-2026",
+      "organizer": "DADDYHERO.de",
+      "title": "DADDYHERO – täglich kostenloses Türchen",
+      "url": "https://www.daddyhero.de/gwta/",
+      "terms_url": "https://www.daddyhero.de/gwta/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "open_time": "00:01",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 14, Wohnsitz Deutschland. Täglich Quiz/Aufgabe über Website und je nach Türchen App; Newsletter laut Regeln freiwillig.",
+      "note": "Pro Tag 00:01–23:59 Uhr; zusätzliche Tagesbedingungen oder App-Erfordernis vor Teilnahme kontrollieren.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.daddyhero.de/gwta/"
+      }
+    },
+    {
+      "id": "pld24-advent-2026",
+      "organizer": "pauldirekt GmbH / PLD24",
+      "title": "PLD24 – Instagram-Adventskalender",
+      "url": "https://pld24.de/adventskalender-teilnahmebedingungen",
+      "terms_url": "https://pld24.de/adventskalender-teilnahmebedingungen",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 18, Deutschland; öffentliches Instagram-Profil, @pld24.de folgen, im Tagespost kommentieren und jemanden markieren.",
+      "note": "Tagesrunde 00:00–23:59. Gewinne als Sachpreisgutscheincode; zur Einlösung ist ein kostenloses PLD24-Shopkonto nötig, Versand übernimmt PLD24. Insgesamt maximal ein Gewinn pro Person.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://pld24.de/adventskalender-teilnahmebedingungen"
+      }
+    },
+    {
+      "id": "fitseveneleven-advent-2026",
+      "organizer": "FITSEVENELEVEN / Fritz Foundation GmbH",
+      "title": "FITSEVENELEVEN – tägliche Instagram-Gewinne",
+      "url": "https://fitseveneleven.de/adventskalender-2026/",
+      "terms_url": "https://fitseveneleven.de/adventskalender-2026/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 14, Deutschland; Tagespost auf Instagram und darin genannte Aufgaben erledigen.",
+      "note": "ACHTUNG: Jeder Post ist ab Veröffentlichung 7 Tage teilnehmbar (nicht nur bis Mitternacht). Preise nach Post, Abholung in Schwalbach oder Versand laut Veranstalter.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://fitseveneleven.de/adventskalender-2026/"
+      }
+    },
+    {
+      "id": "mueller-app-advent-2026",
+      "organizer": "Müller Handels GmbH",
+      "title": "Müller App – täglich Coupon ODER Gewinnchance",
+      "url": "https://www.mueller.de/service/app/teilnahmebedingungen-app-aktion/",
+      "terms_url": "https://www.mueller.de/service/app/teilnahmebedingungen-app-aktion/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Nur kostenlose Müller-App mit Kundenkonto, 18+, Deutschland. Jedes Türchen enthält einen Coupon ODER ein Gewinnspiel – nicht jeder Tag ist eine Verlosung.",
+      "note": "ACHTUNG: Gewinnspiele haben ab ihrem Öffnungstag laut Grundbedingungen bis zu 7 Tage Laufzeit und eigene Regeln. Kein Kauf für das Öffnen nötig; Coupons können nur beim Einkauf eingelöst werden.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.mueller.de/service/app/teilnahmebedingungen-app-aktion/"
+      }
+    },
+    {
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "id": "bbhotels-advent-2026",
+      "organizer": "B&B HOTELS Germany",
+      "title": "B&B HOTELS – 24 Instagram-Tagesverlosungen",
+      "url": "https://www.hotel-bb.com/de/teilnahmebedingungen-fuer-den-bb-hotels-social-media-adventskalender-2026-und-die-darin-enthaltenen",
+      "terms_url": "https://www.hotel-bb.com/de/teilnahmebedingungen-fuer-den-bb-hotels-social-media-adventskalender-2026-und-die-darin-enthaltenen",
+      "open_time": "08:00",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "per_post"
+      },
+      "requirements": "Kostenlos ohne Kauf, 18+, öffentliches Instagram-Profil; @bbhotels_de folgen, Post liken und kommentieren.",
+      "note": "ACHTUNG: Die 24 Tagesposts haben UNTERSCHIEDLICHE Wochen-Sammelfristen; Post vom 1.–7.12. endet beispielsweise am 7.12. 23:59, Posts vom 22.–24.12. erst am 4.1.2027. Ausgeloste Personen müssen noch am Auslosungstag bis 18 Uhr per Nachricht reagieren.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.hotel-bb.com/de/teilnahmebedingungen-fuer-den-bb-hotels-social-media-adventskalender-2026-und-die-darin-enthaltenen"
+      }
+    },
+    {
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "id": "juist-advent-2026",
+      "organizer": "Kurverwaltung Juist",
+      "title": "Juist – tägliches Inselrätsel mit Gewinnen",
+      "url": "https://adventskalender.juist.de/",
+      "terms_url": "https://www.juist.de/presse-1/pressemitteilungen",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlose einmalige Registrierung mit E-Mail-Erinnerung; täglich Frage zur Inselgeschichte beantworten. Tagesgewinn bei richtiger Antwort. Konkrete Tagesfrist beim Veranstalter kontrollieren.",
+      "note": "Amtliche Veranstalter-Mitteilung vom 17.11.2026 bestätigt tägliche Türchen 1.–24.12. sowie zwei Bonus-Türchen an den Weihnachtsfeiertagen für Personen, die jeden Tag teilgenommen haben. Eine konkrete Tages-Uhrzeit ist nicht belegt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.juist.de/presse-1/pressemitteilungen"
+      }
+    },
+    {
+      "id": "good4pets-advent-2026",
+      "organizer": "MINERVA Verlag / Good4Pets",
+      "title": "Good4Pets – 24 Tagespreise für Hund und Katze",
+      "url": "https://good4pets.de/adventskalender/",
+      "terms_url": "https://good4pets.de/adventskalender/teilnahmebedingungen/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf; 18+, Deutschland. Pro Türchen E-Mail-Formular, zwingend Anmeldung zum jeweils passenden Good4Pets-Werbenewsletter.",
+      "note": "WICHTIG: Newsletter-PFLICHT! Eine Abmeldung vor Auslosung beendet laut Veranstalter die Gewinnspielteilnahme; pro Person maximal ein Gewinn im gesamten Kalender. Die originale Regelseite ist über Suchindex dokumentiert, direkter Seitenabruf teilweise gesperrt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://good4pets.de/adventskalender/teilnahmebedingungen/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "openexperience-advent-2026",
+      "organizer": "Open Experience GmbH",
+      "title": "Open Experience – täglich Lose sammeln",
+      "url": "https://openexperience.de/adventskalender/",
+      "terms_url": "https://openexperience.de/adventskalender/teilnahmebedingungen/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos, 18+, Deutschland; E-Mail-Bestätigungslink. Jeden Tag Türchen öffnen und Aufgaben lösen, Sterne sammeln.",
+      "note": "Eine gemeinsame Schlussverlosung am 07.01.2027 statt täglicher Preisziehung. Werbezwecke per E-Mail/Post werden mit der Gewinnspielteilnahme akzeptiert und sind widerrufbar; technische Cookies werden gesetzt. Frühere Aufgaben bis 24.12. nachholbar, tägliche Türchen-Sterne nicht.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://openexperience.de/adventskalender/teilnahmebedingungen/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "spielplatz-advent-2026",
+      "organizer": "Meng GmbH / Spielplatz.de",
+      "title": "Spielplatz.de – täglich 24 Türchen, 24 Preise",
+      "url": "https://spielplatz.de/adventskalender",
+      "terms_url": "https://spielplatz.de/teilnahmebedingungen",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, 18+, Deutschland; einmalige E-Mail-Bestätigung und tägliche Zahl des Türchens als Quizantwort. Die derzeit geltenden allgemeinen Gewinnspielregeln verlangen die Anmeldung zum Meng-Newsletter.",
+      "note": "Newsletter ist gemäß allgemeinen Originalbedingungen Voraussetzung, auch wenn der Adventkalender selbst nur von kostenloser Anmeldung spricht. Eine spezielle abweichende 2026er Befreiung ist NICHT nachgewiesen. Dauer je Tagesrunde 00:00–23:59.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://spielplatz.de/teilnahmebedingungen"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "outside-stories-advent-2026",
+      "organizer": "OUTSIDEstories UG",
+      "title": "OUTSIDEstories – tägliche Outdoor-Gewinnspiele",
+      "url": "https://outside-stories.de/teilnahmebedingungen-adventskalender-2026",
+      "terms_url": "https://outside-stories.de/teilnahmebedingungen-adventskalender-2026",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos, ab 18, Wohnsitz Deutschland/Österreich/Schweiz; Formular mit Name/E-Mail über Tageslandingpage ODER Aktion auf Social-Media-Kanälen laut Tagespost.",
+      "note": "Pro Tag eigener Preis und Auslosung. Teilnahmeweg und Tagesfrist je Original-Türchen kontrollieren; Social-Media-Nutzernamen/Teilnahmehandlungen können öffentlich gezeigt werden.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://outside-stories.de/teilnahmebedingungen-adventskalender-2026"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "wirliebenbau-advent-2026",
+      "organizer": "WirliebenBau GmbH",
+      "title": "WirliebenBau – täglich Social-Media-Gewinnspiele",
+      "url": "https://www.wirliebenbau.de/teilnahmebedingungen-adventskalender-2026/",
+      "terms_url": "https://www.wirliebenbau.de/teilnahmebedingungen-adventskalender-2026/",
+      "open_time": "06:00",
+      "daily_deadline": {
+        "type": "next_day",
+        "time": "06:00",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 18, Deutschland/Österreich/Schweiz. Instagram/Facebook/TikTok-Tagespost, dortige Aktion ausführen. Newsletter keine Pflicht.",
+      "note": "Reguläres Tages-Türchen 06:00 bis 06:00 Folgetag, teilweise ZWEI Postings: zusätzliche Ziehung ab 12:00 bis Folgetag 12:00. Die am Vortag gestartete Aktion kann vormittags noch laufen. Preispost je Datum prüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.wirliebenbau.de/teilnahmebedingungen-adventskalender-2026/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "pilot-advent-2026",
+      "organizer": "Pilot Pen (Deutschland) GmbH",
+      "title": "PILOT – kostenlose Verlosungen an acht Adventstagen",
+      "url": "https://www.pilotpen.de/TNB-Adventskalender",
+      "terms_url": "https://www.pilotpen.de/TNB-Adventskalender",
+      "participation_days": [
+        1,
+        3,
+        5,
+        9,
+        16,
+        19,
+        22,
+        24
+      ],
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Nur 1., 3., 5., 9., 16., 19., 22. und 24.12.; Erwachsene mit Wohnsitz Deutschland/Österreich. An sieben Tagen kostenlose E-Mail-Teilnahme mit exakt dem Türchen-Betreff statt Bestellung möglich.",
+      "note": "WICHTIG: 22.12. ausnahmsweise ausschließlich durch verpflichtende Werbe-Newsletter-Anmeldung; die restlichen sieben Gewinnspieltage sind ohne Kauf und ohne Newsletter per E-Mail nutzbar. An anderen Tagen KEINE Verlosung!",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.pilotpen.de/TNB-Adventskalender"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "draco-advent-2026",
+      "organizer": "DRACO / Dr. Ausbüttel",
+      "title": "DRACO – vier kostenlose Gesundheitsberufe-Türchen",
+      "url": "https://www.draco.de/service/teilnahmebedingungen-adventskalender-2026/",
+      "terms_url": "https://www.draco.de/service/teilnahmebedingungen-adventskalender-2026/",
+      "participation_days": [
+        1,
+        6,
+        18,
+        24
+      ],
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Nur Beschäftigte ab 18 Jahren in Arztpraxis, Apotheke, Pflege- oder sonstiger Gesundheitseinrichtung. Kostenlos ohne Kauf, Newsletter oder Werbung, Quiz mit Name/E-Mail.",
+      "note": "NUR VIER VERLOSUNGSTAGE: 01., 06., 18., 24.12., jeweils 00:00–23:59. Nicht für alle Privatpersonen – Tätigkeit im Gesundheitsbereich zwingend erforderlich.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.draco.de/service/teilnahmebedingungen-adventskalender-2026/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "beatwings-advent-2026",
+      "organizer": "BEATWINGS GmbH",
+      "title": "BEATWINGS – täglich neue Lose in zwei Sammelverlosungen",
+      "url": "https://beatwings.com/teilnahmebedingungen-adventskalender-2026/",
+      "terms_url": "https://beatwings.com/teilnahmebedingungen-adventskalender-2026/",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "per_post"
+      },
+      "requirements": "Kostenlos ohne Kauf/Buchung; Instagram oder TikTok @beatwingsadventure folgen, Tagespost kommentieren und andere Person markieren. 1.–6.12. ab 18 Jahren, 7.–24.12. ab 20; Deutschland, Österreich, Schweiz.",
+      "note": "ACHTUNG: NICHT 24 einzelne Tagesverlosungen. Es gibt nur zwei Gesamtverlosungen: Nikolaus (01.–06.12.; Ende 06.12. 23:59) und Weihnachten (07.–24.12.; Ende 24.12. 23:59). Tagesposts erhöhen Lose, nicht tägliche Gewinnausschüttung.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://beatwings.com/teilnahmebedingungen-adventskalender-2026/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "hager-advent-2026",
+      "organizer": "Hager SE",
+      "title": "Hager – 24 kostenlose Tagespuzzles mit Gewinnen",
+      "url": "https://hager.com/global/de/adventskalender",
+      "terms_url": "https://hager.com/global/de/teilnahmebedingungen",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Kauf, alle Volljährigen weltweit; täglich neues Puzzle lösen, nur einmal pro Person und Tag; E-Mail-Teilnahme. Mindestens 10 unterschiedliche Puzzletage sichern zusätzlich die Chance auf ein iPhone 17.",
+      "note": "24 Tagespreisverlosungen; Wochengewinner jeweils montags. Tages-Uhrzeit nicht ausdrücklich veröffentlicht. Veranstalter darf Vor- und Nachnamen von Gewinnern auf seiner Website nennen; Gewinnbestätigung binnen fünf Werktagen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://hager.com/global/de/teilnahmebedingungen"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "reifen-mueller-advent-2026",
+      "organizer": "Reifen Müller GmbH & Co. KG",
+      "title": "Reifen Müller – 24 tägliche Adventsverlosungen",
+      "url": "https://www.reifen-mueller.com/teilnahmebedingungen-gewinnspiel/",
+      "terms_url": "https://www.reifen-mueller.com/teilnahmebedingungen-gewinnspiel/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlose tägliche Teilnahme mit Name, E-Mail und Formular; ab 18 mit Wohnsitz Deutschland, ausdrücklich auch für Nichtkunden ohne Kauf. Newsletter wird nicht verlangt.",
+      "note": "Täglich bis 23:59 Uhr 1.–24.12.; 24 Preise, Auslosung am Folgetag, Gewinnerantwort innerhalb von sieben Tagen. Mögliche Zusatzkosten aus der späteren Nutzung eines Gewinns trägt der Gewinner; konkrete Tagespreise vor Teilnahme prüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.reifen-mueller.com/teilnahmebedingungen-gewinnspiel/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "entenkoje-advent-2026",
+      "organizer": "Entenkoje (Jonathan Schöppe)",
+      "title": "Entenkoje – täglich Instagram-Reel mit Gratisverlosung",
+      "url": "https://www.entenkoje.com/adventskalender",
+      "terms_url": "https://www.entenkoje.com/adventskalender",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "confirmed"
+      },
+      "requirements": "Ab 18, Wohnsitz Deutschland, kostenlos ohne Kauf; je Instagram-Reel mit ggf. passender Antwort kommentieren. Folgen, Liken und Teilen sind ausdrücklich KEINE Voraussetzung.",
+      "note": "24 selbständige Tages-Reels mit jeweils genau sieben Tagen Teilnahmefrist ab angegebenem Start; das am 24.12. veröffentlichte Reel kann bis 31.12. offen sein. Der konkrete Start und damit die genaue Uhrzeit steht im Original-Reel.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.entenkoje.com/adventskalender"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "adac-instagram-advent-2026",
+      "organizer": "ADAC e.V.",
+      "title": "ADAC – tägliche Instagram-Adventsaufgaben gewinnen",
+      "url": "https://www.instagram.com/adac/",
+      "terms_url": "https://www.adac.de/rechtliches/teilnahmebedingungen-adventskalender//",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlose Teilnahme ohne ADAC-Mitgliedschaft, 18+, Wohnsitz Deutschland, ADAC auf Instagram abonnieren, dort die richtige Antwort zum jeweiligen Tagespost kommentieren. Teilnahme an allen Tagen nicht nötig.",
+      "note": "Gesamtaktionszeit 29.11. bis 27.12.2026 23:59 Uhr. Antworten zu einzelnen Adventsposts dürfen laut Bedingungen bis 27.12. eingehen; Gewinner werden am 07.01.2027 ausgelost. Keine fälschliche Mitternachtsfrist pro Türchen angeben.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.adac.de/rechtliches/teilnahmebedingungen-adventskalender//"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "dm-advent-2026",
+      "organizer": "dm-drogerie markt",
+      "title": "dm – täglich Online-Türchen mit Sachpreisen und Coupons",
+      "url": "https://www.dm.de/neu/gewinnspiele/online-adventskalender",
+      "terms_url": "https://www.dm.de/neu/gewinnspiele/online-adventskalender",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ab 18 mit Wohnsitz Deutschland, dm-Konto und Anmeldung über dm-Website oder dm-App. Täglich Sachpreis-Verlosung und zusätzlicher Coupon. Keine Kaufpflicht für die Teilnahme beschrieben.",
+      "note": "Aktuelle Veranstalterseite nennt 1.–24. Dezember und kostenlose Tagesverlosungen. Individuelle Tages-Uhrzeit wird dort nicht genannt; Coupon-Einlösung kann von einem Einkauf abhängen und ist nicht mit kostenlosem Tagesgewinn zu verwechseln.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.dm.de/neu/gewinnspiele/online-adventskalender"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "mdr-sachsenradio-advent-2026",
+      "organizer": "MDR SACHSEN – Das Sachsenradio",
+      "title": "Sachsenradio – jeden Morgen Erzgebirgs-Holzkunst gewinnen",
+      "url": "https://www.mdr.de/sachsenradio/weihnachten/adventskalender-sachsenradio-holzkunst-erzgebirge-100.html",
+      "terms_url": "https://www.mdr.de/sachsenradio/audio-adventskalender-sachsenradio-holzkunst-erzgebirge-100.html",
+      "open_time": "05:00",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenloses tägliches Rätsel im MDR-Sachsenradio-Frühprogramm; Hörer müssen die jeweils genannte Aufgabe beziehungsweise den aktuellen Teilnahmeweg beachten. Es ist eine Radio-/Regionalaktion, kein jederzeit geöffnetes Onlineformular.",
+      "note": "Offizielle Ankündigung vom 17.11.2026: täglich 1.–24.12. zwischen 05:00 und 10:00 Uhr 24 Preise aus dem Erzgebirge. Exakte Einsendefrist je Sendung nicht angegeben; '10 Uhr' ist Sendungsfenster und KEINE garantierte Teilnahmefrist.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-21",
+        "evidence_url": "https://www.mdr.de/sachsenradio/weihnachten/adventskalender-sachsenradio-holzkunst-erzgebirge-100.html"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "stadtgaertner-advent-2026",
+      "organizer": "Die Stadtgärtner",
+      "title": "Die Stadtgärtner – 24 kostenlose Türchen",
+      "url": "https://www.diestadtgaertner.de/pages/adventskalender-2026",
+      "terms_url": "https://www.diestadtgaertner.de/pages/teilnahmebedingungen-adventskalender-2026",
+      "open_time": "08:00",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlose Tagesformular-Verlosung ab 14 Jahren, Deutschland/Österreich/Schweiz, Name und E-Mail. Keine Kauf- oder Newsletterpflicht. Eigenständige Tagesgewinne; vereinzelte Türchen mit Rabatt statt Sachpreis.",
+      "note": "1.–24. Dezember; Start 1.12. um 08:00 Uhr. Kein belegter täglicher Teilnahme-Cutoff auf Minute; am jeweiligen Formular prüfen. Am 8.12. nur 8%-Rabatt, an 10./15./21.12.2026 in Bedingungen noch keine Preise eingetragen. Gewinner-Vorname und Wohnort können veröffentlicht werden.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.diestadtgaertner.de/pages/teilnahmebedingungen-adventskalender-2026"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "pincamp-advent-2026",
+      "organizer": "PiNCAMP GmbH by ADAC",
+      "title": "PiNCAMP – tägliche Facebook-Campinggewinne",
+      "url": "https://www.facebook.com/pincamp/",
+      "terms_url": "https://www.pincamp.de/unternehmen/social-media-gewinnspiel-datenschutz-und-teilnahmebedingungen/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, ab 18 Jahren mit Hauptwohnsitz Deutschland; Kommentar unter dem jeweiligen Original-Facebook-Tagespost. Kein Newsletter für diese Social-Media-Tagesgewinnspiele angegeben.",
+      "note": "Veranstalterregeln 2026: vom 1. bis einschließlich 26.12. täglich eigenständige Gewinne. Tagesfrist 23:59 Uhr. Die GewinnRadar-Tagesübersicht erfasst zunächst nur 1.–24.12.; 25./26.12. direkt beim Veranstalter prüfen. Preisbedingungen pro Beitrag beachten.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.pincamp.de/unternehmen/social-media-gewinnspiel-datenschutz-und-teilnahmebedingungen/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "bildspielt-advent-2026",
+      "organizer": "BILDspielt / kr3m",
+      "title": "BILDspielt – 24 Quiz-Türchen und 10.000-€-Hauptpreis",
+      "url": "https://spiele.bild.de/adventskalender/",
+      "terms_url": "https://spiele.bild.de/agb/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenloses tägliches Quiz und Online-Spiel, E-Mail-Registrierung zur Preisbenachrichtigung; Newsletter und Sponsoren-Newsletter sind laut Veranstalter zusätzliche Bonuslose, keine nachgewiesene Grundvoraussetzung. Optionales kostenpflichtiges Spiele-Abo NICHT erforderlich.",
+      "note": "24 Tagespreise und 10.000 € Hauptgewinn (Sponsor ATU). Genaue Tagesfrist am Originaltürchen prüfen; Newsletteroptionen für zusätzliche Lose getrennt. Veranstalter-Webseite 2026 ausdrücklich bestätigt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://spiele.bild.de/adventskalender/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "tankstelle-kern-advent-2026",
+      "organizer": "Tankstelle Kern, Nohfelden",
+      "title": "Tankstelle Kern – 24 kostenlose Social-Media-Tagespreise",
+      "url": "https://tankstelle-kern.de/adventskalender-2026/",
+      "terms_url": "https://tankstelle-kern.de/adventskalender-2026/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, Kundenkarte, Newsletter oder Vertragsabschluss, 18+, Wohnsitz Deutschland. Facebook ODER Instagram Tagespost kommentieren; Folgen, Teilen und Personen markieren sind NICHT Pflicht.",
+      "note": "Regulär bis 23:59 Uhr je Tagesbeitrag, Tank-, Shop- und Autowäschegutscheine sowie Pflegeprodukte. Manche Gewinne nur vor Ort in Nohfelden sinnvoll; Hauptpreis am 24.12. 199-€-Fahrzeugaufbereitungsgutschein ohne Zuzahlungspflicht.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://tankstelle-kern.de/adventskalender-2026/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "7evenstudios-advent-2026",
+      "organizer": "7evenStudios, Reutlingen",
+      "title": "7evenStudios – tägliche Webdesign-Verlosungen",
+      "url": "https://7evenstudios.de/adventskalender/index.html",
+      "terms_url": "https://7evenstudios.de/adventskalender/index.html",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Warenkauf, aber verpflichtendes Instagram-Follow und Werbe-Newsletter mit E-Mail-Double-Opt-in. Nur volljährige Unternehmen, Selbstständige und Gründende mit Wohnsitz Deutschland. Bis zu ein Gewinn pro Person.",
+      "note": "Tägliche Verlosung von Leistungen (Websites, Logos, Designs); selbst bei gewonnenen Websites ist Hosting ggf. kostenpflichtig (laut Anbieter 90 € pro Jahr). Rabattstufen sind KEINE Gratisgewinne. Nicht für allgemeine Privatteilnahme geeignet.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://7evenstudios.de/adventskalender/index.html"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "livento-advent-2026",
+      "organizer": "Livento Bildungsinstitut",
+      "title": "Livento – 24 Pflegequiz-Türchen für Abschlussziehung",
+      "url": "https://livento-bildung.de/adventskalender-teilnahmebedingungen/",
+      "terms_url": "https://livento-bildung.de/adventskalender-teilnahmebedingungen/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf, 18+, Deutschland. Drei Wissensfragen täglich, erste Teilnahme mit Name, E-Mail, Telefonnummer, Einrichtung und Position. Newsletter freiwillig. Pflegeorientiertes berufliches Quiz.",
+      "note": "KEINE täglichen Preisziehungen: täglich Lichtpunkte sammeln, die Etappen für eine gemeinsame Auslosung von 146 Kurs-/Weiterbildungsgewinnen am 07.01.2027 freischalten. Vorab-Registrierung bis 30.11. mit 3 Bonuspunkten; Gutscheine sind teils Rabatt auf zahlungspflichtige Kurse.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://livento-bildung.de/adventskalender-teilnahmebedingungen/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "drkservice-advent-2026",
+      "organizer": "DRK-Service GmbH",
+      "title": "DRK-Service – tägliche Buchstaben für eine Schlussverlosung",
+      "url": "https://www.drkservice.de/gewinnspiel-online",
+      "terms_url": "https://www.drkservice.de/gewinnspiel-online",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Kauf oder Newsletter, aber ausschließlich für Mitarbeitende/Ehrenamtliche einer DRK-Einrichtung oder Gliederung in Deutschland ab 18 Jahren. Auf Facebook/Instagram 24 Türchen ansehen, Buchstaben sammeln, Lösungswort bis 28.12. einmalig per E-Mail einsenden.",
+      "note": "KEINE Tagesziehung: Die 24 Posts liefern Buchstaben für EIN Lösungswort; unter allen Einsendungen werden am 29.12. drei Fanpakete ausgelost. Nur DRK-Mitglieder bzw. dort Tätige teilnahmeberechtigt. Daten nicht für Werbung.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.drkservice.de/gewinnspiel-online"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "urlaubsguru-advent-2026",
+      "organizer": "Urlaubsguru / UNIQ GmbH",
+      "title": "Urlaubsguru – täglich eine Reisepreis-Verlosung",
+      "url": "https://www.urlaubsguru.de/info/adventskalender/",
+      "terms_url": "https://www.urlaubsguru.de/info/adventskalender/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlose Urlaubsguru-App und Nutzerkonto erforderlich; je Tag auf Teilnahme klicken und Link aus E-Mail bestätigen. Angaben Vor- und Nachname, E-Mail. Kein Kauf und kein kostenpflichtiges Abo für den Tagespreis angegeben.",
+      "note": "2026 offiziell bestätigt, täglich 1.–24.12. mit 24 Reise-Gewinnen. ACHTUNG: Original-FAQ widerspricht sich bei Tagesende (einmal 00:59:59, später 23:59:59); deshalb keine bestimmte Tagesfrist behaupten, immer direkt im jeweiligen Türchen nachsehen. Reise für zwei, zusätzliche Reisende kosten extra.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.urlaubsguru.de/info/adventskalender/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "gipfelfieber-advent-2026",
+      "organizer": "Gipfelfieber Outdoor Magazin",
+      "title": "Gipfelfieber – 24 Outdoor-Gewinnspiele",
+      "url": "https://gipfelfieber.com/outdoor-adventskalender/",
+      "terms_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos, kein Kauf, ab 14 und Wohnsitz Deutschland/Österreich/Schweiz. Vorname und E-Mail als Kommentar, E-Mail-Bestätigungslink nötig; zusätzliche Social-Media-Lose freiwillig.",
+      "note": "WICHTIG DATENSCHUTZ: Veranstalterregeln erlauben Weitergabe personenbezogener Daten an jeweilige Sponsoren auch zu Werbezwecken einschließlich E-Mail-Marketing, widerrufbar. Keine separate Pflicht-Newsletter-Anmeldung ausgewiesen, aber Werbenutzung muss einkalkuliert werden. Tagesfrist endet mit Deaktivierung der Kommentarfunktion, daher täglich prüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://gipfelfieber.com/outdoor-adventskalender-teilnahmebedingungen/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "counterkompass-advent-2026",
+      "organizer": "TSS Touristik Service System GmbH",
+      "title": "CounterKompass – 24 Quiz-Verlosungen für Reisebüros",
+      "url": "https://www.counterkompass.de/teilnahmebedingungen-counterkompass-adventskalender",
+      "terms_url": "https://www.counterkompass.de/teilnahmebedingungen-counterkompass-adventskalender",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf/Newsletter, aber tägliche Gewinne AUSSCHLIESSLICH für erwachsene Beschäftigte von Reisebüros. CounterKompass-Konto, E-Mail-Bestätigung und korrekte Tourismusfrage erforderlich.",
+      "note": "Originaler indexierter Veranstalter-Volltext für 2026 bestätigt tägliche eigene Ziehungen bis 23:59:59, keine Werbeweitergabe der Teilnehmerdaten an Sponsoren. Aktueller Direktabruf der Originalseite liefert HTTP 404: Teilnahmeweg deshalb vor Nutzung erneut kontrollieren. Für normale Privatpersonen nicht teilnahmeberechtigt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.counterkompass.de/teilnahmebedingungen-counterkompass-adventskalender"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "himmlischschoen-advent-2026",
+      "organizer": "Himmlisch Schön, Bad Kreuznach",
+      "title": "Himmlisch Schön – tägliche Adventsvideos, nur einzelne Ziehungen",
+      "url": "https://himmlischschoen.de/adventskalender/",
+      "terms_url": "https://himmlischschoen.de/adventskalender/",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kostenlos ohne Kauf/Termin, aber Teilnahme NUR durch persönlich unterschriebene Karte in einem Salon in Bad Kreuznach bis 23.12. und zwingende Newsletter-Anmeldung. 18+. Gewinner müssen Preise vor Ort abholen.",
+      "note": "24 tägliche Videos auf Instagram, aber AUSDRÜCKLICH nicht an jedem Tag eine Gewinnziehung. Die einmalige Salon-Anmeldung gilt für folgende Verlosungen, solange der Pflicht-Newsletter abonniert bleibt. Kein deutschlandweit digitaler Teilnahmeweg. Bot-Sperre beim Live-Abruf, 2026-Teilnahmebedingungen aber in vollständiger offizieller Suchindexfassung verfügbar.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://himmlischschoen.de/adventskalender/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "bsw-advent-2026",
+      "organizer": "BSW Verbraucher-Service Beamten-Selbsthilfewerk GmbH",
+      "title": "BSW – 24 Advents-Türchen für bestehende Mitglieder",
+      "url": "https://adventskalender.bsw.de/",
+      "terms_url": "https://adventskalender.bsw.de/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Die Tagesverlosung selbst ist kostenlos und für mindestens 16-Jährige mit Wohnsitz Deutschland; Teilnahme jedoch NUR mit bestehender BSW-Mitgliedschaft möglich. Mögliche Mitgliedsbeiträge sind kein Bestandteil des Gewinnspiels; nicht als öffentlich frei zugänglich einstufen.",
+      "note": "Täglich 1.–24. Dezember 2026 je ein Formular; BSW-Mitgliedschaft ausdrücklich zwingend. Keine frei zugängliche Teilnahme ohne Mitgliedschaft nachgewiesen. Gewinner/Preise pro Türchen prüfen, genaue tägliche Einsendefrist nicht genannt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://adventskalender.bsw.de/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "advosoft-legal-advent-2026",
+      "organizer": "Advosoft GmbH",
+      "title": "Advosoft – juristisches Quiz mit zwei täglichen Gewinnen",
+      "url": "https://www.advosoft.de/adventskalender/",
+      "terms_url": "https://www.advosoft.de/adventskalender/teilnahmebedingungen/",
+      "open_time": "00:00",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf und Werbeeinwilligung; Erwachsene ab 18 mit Wohnsitz Deutschland. Täglich vier Antwortmöglichkeiten anklicken und E-Mail mit Code bestätigen, einmal pro Türchen. Keine Newsletterpflicht.",
+      "note": "1.–24.12.2026: pro Tag eine kostenlose Kanzleisoftware-Jahreslizenz plus ein Sachpreis oder Gutschein, zusätzlich Scanner-Hauptgewinn. Lizenz nur für Kanzlei oder Unternehmen in Deutschland einlösbar; für bestehende Kanzleien 12 Monate ohne Zahlung, anschließend ggf. kündigen. Die Sachpreise sind auch für Privatpersonen erreichbar.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.advosoft.de/adventskalender/teilnahmebedingungen/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "bobblume-netzlehrer-advent-2026",
+      "organizer": "Bob Blume / Netzlehrer",
+      "title": "Netzlehrer – tägliche kostenlose Instagram-Verlosung",
+      "url": "https://www.instagram.com/netzlehrer/",
+      "terms_url": "https://bobblume.de/2026/11/01/adventskalender/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos ohne Kauf oder Newsletter, Instagram-Konto erforderlich. @netzlehrer folgen und täglich im Originalpost die Frage kommentieren; ab 18. Versand-Sachpreise nur an deutsche Adressen, digitale Gewinne auch international.",
+      "note": "2026 täglich eigenständiges Gewinnspiel vom 1.–24.12., bis 23:59 Uhr. Gewinner-Instagram-Name wird in Story genannt; Antwort auf DM binnen sieben Tagen, sonst verfällt Gewinn. Die konkreten Tagespreise stehen erst im jeweiligen Post.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://bobblume.de/2026/11/01/adventskalender/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "yellowchair-advent-2026",
+      "organizer": "Yellowchair / diekreidefarbe.de",
+      "title": "Yellowchair – 15 Advent-Verlosungen, Rabatte und Freebies",
+      "url": "https://diekreidefarbe.de/pages/adventskalender",
+      "terms_url": "https://diekreidefarbe.de/pages/teilnahmebedingungen-adventskalender",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "unless_post_differs"
+      },
+      "requirements": "Kostenlose Teilnahme ohne Kauf oder Pflicht-Newsletter, ab 18 mit Wohnsitz Deutschland. Pro Verlosungstag Formular (Name/E-Mail) ODER Kommentar auf Instagram/Facebook möglich; mehrere Wege erhöhen Chance nicht. Erinnerungs-E-Mail-Angebot schließt spätere Newsletterwerbung ein und ist freiwillig.",
+      "note": "WICHTIG: Von 24 Türen enthalten nur 15 echte Gewinnverlosungen, daneben 6 Angebote mit Rabatten und 3 kostenlose Basteltipps. Verlosungen regulär bis 23:59 Uhr; das Türchen am 24.12. bleibt bis 27.12. 23:59 offen. Kein täglicher Gewinn an jedem Kalendertag.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://diekreidefarbe.de/pages/teilnahmebedingungen-adventskalender"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "boerde-therme-advent-2026",
+      "organizer": "Börde Therme Bad Sassendorf",
+      "title": "Börde Therme – kostenlose Online-Adventsverlosungen",
+      "url": "https://www.boerde-therme.de/teilnahmebedingung-adventskalender-2026/",
+      "terms_url": "https://www.boerde-therme.de/teilnahmebedingung-adventskalender-2026/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "unless_post_differs"
+      },
+      "requirements": "Kostenlos, kein Kauf oder Thermenbesuch, keine Newsletterpflicht, 18+ Deutschland. Beim jeweils geöffneten Tages-Türchen Rätsel oder Quiz lösen, angegebene Kontaktdaten zur Benachrichtigung hinterlegen.",
+      "note": "Offizielle Regeln: im Zeitraum 1.–24.12. **an ausgewählten Tagen** Verlosungen, also ausdrücklich NICHT garantiert 24 Tagespreise. Standard-Tagesfrist 00:00–23:59, einzelne Türchen können abweichen. Gewinne/Preisbedingungen am Tag prüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.boerde-therme.de/teilnahmebedingung-adventskalender-2026/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "dgta-advent-2026",
+      "organizer": "Deutsche Gesellschaft für Transaktionsanalyse e. V.",
+      "title": "DGTA – 24 Tagesverlosungen mit Büchern und Seminaren",
+      "url": "https://dgta.de/adventskalender/",
+      "terms_url": "https://dgta.de/adventskalender/",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlose Teilnahme ab 18; auf LinkedIn, Instagram oder Facebook DGTA folgen und Tagespost kommentieren. Newsletter oder Produktkauf auf Veranstalterseite nicht als Teilnahmebedingung genannt.",
+      "note": "Jeder Tag 1.–24.12. eigenes Gewinnspiel mit Büchern, Workshops/Kursen oder Supervision, bis 23:59 Uhr. Am 25.12. zusätzliche Hauptpreis-Aktion auf Veranstalterkanälen; nur 1.–24. erscheinen in der Tagesübersicht. Kontaktdaten werden an Gewinnsponsor weitergegeben, um Gewinn zu erfüllen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://dgta.de/adventskalender/"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "hairloft-loxstedt-advent-2026",
+      "organizer": "Hairloft Loxstedt",
+      "title": "Hairloft – täglich kostenloses Quiz und ein Gewinn",
+      "url": "https://www.hairloft-loxstedt.de/advent/",
+      "terms_url": "https://www.hairloft-loxstedt.de/advent/teilnahmebedingungen",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed",
+        "exclusive": true
+      },
+      "requirements": "Kostenlos ohne Kauf, Salonsbesuch oder Newsletter, 18+, Deutschland. Täglich geöffnetes Onlineformular, Vorname, Nachname, bestätigte E-Mail via Code, eine Teilnahme pro Person und Türchen.",
+      "note": "24 eigenständige Tagesverlosungen 1.–24.12. Einsendungen um 23:59:00 Uhr oder später zählen laut Veranstalter NICHT mehr; darum unbedingt vor 23:59:00 teilnehmen. Maximal ein Gewinn im ganzen Kalender. Bestimmte lokale Gewinne könnten Abholung oder Nebenkosten gemäß Tagesbeschreibung benötigen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-22",
+        "evidence_url": "https://www.hairloft-loxstedt.de/advent/teilnahmebedingungen"
+      },
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24"
+    },
+    {
+      "id": "visitmosel-advent-2026",
+      "organizer": "Mosellandtouristik GmbH",
+      "title": "Mosel-Adventskalender – 24 Tagesgewinne, auch Kurzurlaub",
+      "url": "https://www.visitmosel.de/adventskalender",
+      "terms_url": "https://www.visitmosel.de/adventskalender/teilnahmebedingungen",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "verified"
+      },
+      "requirements": "Kostenlos, ab 18, Wohnsitz Deutschland, Österreich, Luxemburg oder Schweiz; täglich Türchen öffnen, Gewinnfrage beantworten und Teilnahmeformular absenden. Keine Registrierung, kein Kauf und kein Newsletter erforderlich.",
+      "note": "Jedes Türchen nur am jeweiligen Kalendertag 00:00–23:59 spielbar; ein Eintrag pro Person und Tag. Preise u. a. Wein, kulinarische Erlebnisse, Tickets und Kurzurlaub an der Mosel. Optionaler Adventskalender-Newsletter endet automatisch am 25.12. An- und Abreise bei Reisegewinnen grundsätzlich auf eigene Kosten, sofern nicht ausdrücklich anders angegeben.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-23",
+        "evidence_url": "https://www.visitmosel.de/adventskalender/teilnahmebedingungen"
+      }
+    },
+    {
+      "id": "nrha-germany-advent-2026",
+      "organizer": "National Reining Horse Association Germany e. V. (NRHA Germany)",
+      "title": "NRHA Germany – 24 kostenlose Tagesgewinne, auch ohne Mitgliedschaft",
+      "url": "https://www.nrha.de/gewinnspiel/",
+      "terms_url": "https://www.nrha.de/gewinnspiel/",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "time": "23:59",
+        "certainty": "confirmed"
+      },
+      "requirements": "Kostenlos, ab 18, Wohnsitz Deutschland, Österreich oder Schweiz; ausdrücklich keine Vereinsmitgliedschaft nötig. Täglich Vorname, Nachname, E-Mail und Teilnahmebedingungen im Originalformular bestätigen. Eine Teilnahme pro Person und Tag, kein Newsletter und keine Werbeeinwilligung erforderlich.",
+      "note": "Originalseite enthält das echte Tagesformular und vollständige Teilnahme-/Datenschutzbedingungen. Daten nur zur Durchführung, keine Nutzung zu Werbung außerhalb des Gewinnspiels; nur Gewinneradresse an Versandpartner/Sponsor. Gewinner per E-Mail innerhalb sieben Tagen, Versandkosten trägt Veranstalter. Teilnahme jeweils 00:00–23:59 MEZ, 1.–24.12.2026.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-23",
+        "evidence_url": "https://www.nrha.de/gewinnspiel/"
+      }
+    },
+    {
+      "id": "alpin-bergquiz-advent-2026",
+      "organizer": "ALPIN / Olympia-Verlag GmbH",
+      "title": "ALPIN Adventskalender – Bergsport-Quiz",
+      "url": "https://www.alpin.de/home/adventskalender/41142/artikel_das-sind-die-spielregeln-und-teilnahmebedingungen.html",
+      "terms_url": "https://www.alpin.de/home/adventskalender/41142/artikel_das-sind-die-spielregeln-und-teilnahmebedingungen.html",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "same_day",
+        "certainty": "not_verified"
+      },
+      "requirements": "Ab 18 Jahren; Vor- und Nachname sowie E-Mail für das Bergsport-Quiz. Die Aktionsregeln nennen keinen Kauf und keine Newsletterpflicht. ALPIN veröffentlicht die Namen der Gewinner.",
+      "note": "Tagesverlosungen vom 1. bis 23.12.; am 24.12. Hauptpreis unter den 1.000 Punktbesten. Für die Gesamtwertung immer dieselben Daten verwenden. Hier sind die offiziellen Regeln verlinkt; einzelne Preise und Tagesfristen am Türchen prüfen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-24",
+        "evidence_url": "https://www.alpin.de/home/adventskalender/41142/artikel_das-sind-die-spielregeln-und-teilnahmebedingungen.html"
+      }
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "kaufland-advent-2026",
+      "organizer": "Kaufland",
+      "title": "Kaufland – Online-Adventskalender 2026",
+      "url": "https://filiale.kaufland.de/highlights/adventskalender.html",
+      "terms_url": "https://filiale.kaufland.de/highlights/adventskalender.html",
+      "reason": "Offizielle Seite nennt 24 Dezember-Gewinnchancen und einen optionalen Erinnerungsservice mit separater November-Verlosung. Die konkreten Teilnahmebedingungen/Fristen für jede Dezember-Tagesverlosung konnten hier noch NICHT unabhängig verifiziert werden. November-Registrierung ist nicht mit einer Dezember-Teilnahme gleichzusetzen."
+    },
+    {
+      "id": "focus-advent-2026",
+      "organizer": "FOCUS online",
+      "title": "FOCUS – Online-Adventskalender 2026",
+      "url": "https://games.focus.de/adventskalender/",
+      "terms_url": "https://games.focus.de/adventskalender/",
+      "reason": "Offizielle Seite bestätigt kostenlose 24 Tagesquizze und Hauptpreis, lässt sich aber beim aktuellen Abruf nur teilweise bzw. per HTTP 403 einsehen. Konkrete individuelle Teilnahmebedingungen/Datennutzung vor Freigabe prüfen."
+    },
+    {
+      "id": "connect-advent-2026",
+      "organizer": "connect",
+      "title": "connect – Online-Adventskalender 2026",
+      "url": "https://spiele.connect.de/adventskalender/",
+      "terms_url": "https://spiele.connect.de/adventskalender/",
+      "reason": "Offizielle 2026er Startseite bestätigt täglich spielen und Kreuzfahrt-Hauptpreis; echte aktuelle 2026er Teilnahmebedingungen/Formular konnten beim Direktabruf wegen HTTP 403 nicht vollständig kontrolliert werden."
+    },
+    {
+      "id": "berliner-sparkasse-advent-2026",
+      "organizer": "Berliner Sparkasse",
+      "title": "S-Adventskalender – 24 kostenlose Türchen",
+      "url": "https://www.berliner-sparkasse.de/de/home/aktionen/sparkassen-adventskalender.html",
+      "terms_url": "https://www.berliner-sparkasse.de/de/home/aktionen/sparkassen-adventskalender.html",
+      "reason": "Aktuelle offizielle Seite nennt 24 kostenlose Türchen, aber einzelne eingeblendete Unterseiten verweisen noch auf Gewinner Januar 2026 und damit vermutlich 2025er Regeln. Konkrete 2026-Gewinnspielbedingungen nicht ausreichend belegt; keine Freigabe."
+    },
+    {
+      "id": "holidaycheck-advent-2026",
+      "organizer": "HolidayCheck",
+      "title": "HolidayCheck Reise-Adventskalender",
+      "url": "https://www.holidaycheck.ch/adventskalender",
+      "terms_url": "https://www.holidaycheck.ch/adventskalender",
+      "reason": "Live-Seite trägt noch den Titel Adventskalender-Gewinnspiel 2025 und meldet Aktion abgelaufen. Ein Suchergebnis deutet auf 2026 hin, aber keine vollständigen neuen Teilnahmebedingungen bestätigt."
+    },
+    {
+      "id": "statera-advent-2026",
+      "organizer": "STATERA Bikes",
+      "title": "STATERA Bikes – Instagram-Adventskalender 2026",
+      "url": "https://www.staterabikes.de/rechtliches/teilnahmebedingungen/",
+      "terms_url": "https://www.staterabikes.de/rechtliches/teilnahmebedingungen/",
+      "reason": "Indexierte offizielle 2026-Bedingungen vorhanden, direkter Original-Abruf derzeit HTTP 403. Teilnahmeschritte und Einschränkungen noch nicht lückenlos geprüft; kein bestätigter Eintrag."
+    },
+    {
+      "id": "kaldewei-weeks-2026",
+      "organizer": "KALDEWEI",
+      "title": "KALDEWEI – vier wöchentliche Hotelsuiten-Verlosungen",
+      "url": "https://www.kaldewei.de/unternehmen/geschenkesuche/",
+      "terms_url": "https://www.kaldewei.de/unternehmen/geschenkesuche/",
+      "reason": "Originalseite bestätigt Start 23.11.2026 und 4 wöchentliche Gewinnrunden, aber kein tägliches Türchen und konkrete Wochenfristen fehlen aktuell. Nicht als 24-Tage-Adventskalender ausweisen."
+    },
+    {
+      "id": "hessnatur-advent-2026",
+      "organizer": "hessnatur",
+      "title": "hessnatur – Adventskalender ab Dezember",
+      "url": "https://adventskalender.hessnatur.com/",
+      "terms_url": "https://adventskalender.hessnatur.com/",
+      "reason": "Originalseite zeigt 230+ Gewinne und optionale Erinnerungsregistrierung, aber keine explizit datierten 2026er Teilnahmebedingungen zur eigentlichen Tagesverlosung geprüft; frühere Jahresbedingungen nicht übertragen."
+    },
+    {
+      "id": "urlaubsextras-advent-2026",
+      "organizer": "Holiday Extras",
+      "title": "Holiday Extras – Dezember-Gewinnspiele",
+      "url": "https://www.holidayextras.com/de/adventskalender.html",
+      "terms_url": "https://www.holidayextras.com/de/adventskalender-teilnahmebedingungen.html",
+      "reason": "Die öffentlich abrufbaren Originalbedingungen tragen 2025, inklusive Newsletterpflicht. Keine Übertragung auf 2026, bevor Veranstalter eigene 2026er Regeln veröffentlicht."
+    },
+    {
+      "id": "coppenrath-wiese-advent-2026",
+      "organizer": "Conditorei Coppenrath & Wiese",
+      "title": "Coppenrath & Wiese – Adventskalender 2026 (Tagesformular noch nicht verifiziert)",
+      "url": "https://www.coppenrath-wiese.de/adventskalender-gewinnspiel.aspx",
+      "terms_url": "https://www.coppenrath-wiese.de/adventskalender-gewinnspiel.aspx",
+      "reason": "23.11.2026, erneute direkte Originalprüfung: Die offizielle Veranstalterseite https://www.coppenrath-wiese.de/adventskalender-gewinnspiel.aspx enthält JETZT ausdrücklich aktuelle 2026-Teilnahmebedingungen: 01.–24.12.2026, 24 unabhängige Tagesverlosungen je 00:00–24:00 Uhr, ab 18, Wohnsitz Deutschland, Registrierung mit persönlichen Daten, Verarbeitung zur Durchführung durch Veranstalter/Dienstleister, kein im Bedingungstext erkennbarer Kauf- oder Newsletterzwang. Die Veranstalterseite listet konkrete Preise einschließlich Tefal Airfryer, JBL GO 5, Phantasialand-Gutschein und Tiefkühlpaketen. Das eingebettete externe Tages-iframe https://adventskalender.coppenrath-wiese.de wurde noch NICHT unabhängig auf sichtbare 2026-Tagesformulare und Pflichtfelder/Checkboxen geprüft; Tagesaktion beginnt erst 01.12. Deshalb bis zur Formularprüfung nur Prüfkandidat, nicht als aktiv/jetzt teilnehmbar bestätigen. Ältere Prüfnotiz mit 2025-Originalregeln ist durch die aktuelle 2026-Seite überholt."
+    },
+    {
+      "id": "dabplus-advent-2026",
+      "organizer": "Digitalradio Deutschland e.V. (DAB+)",
+      "title": "DAB+ – 24 tägliche Digitalradio-Verlosungen 2026 (Tagesformular noch ungeprüft)",
+      "url": "https://www.dabplus.de/advent",
+      "terms_url": "https://www.dabplus.de/teilnahmebedingungen/",
+      "reason": "23.11.2026: Erneute unabhängige Originalprüfung der offiziellen Veranstalterbedingungen https://www.dabplus.de/teilnahmebedingungen/ zeigt nun AUSDRÜCKLICH 01.–24.12.2026 (Stand Dezember 2026), 24 tägliche separate Verlosungen je eines DAB+-Digitalradios, 18+, Erstwohnsitz Deutschland, maximal eine Teilnahme pro Person/Tag. Teilnahme ausschließlich über das jeweilige Türchen https://www.dabplus.de/advent mit Name/E-Mail und zwingendem Bestätigungslink; tägliche erneute Teilnahme nötig. Veranstalter trägt Versandkosten; Gewinner muss innerhalb 7 Tagen antworten. Original-Datenschutzabschnitt: Daten nur zur Gewinnspieldurchführung, danach gelöscht, keine Weitergabe an Dritte. Kein Kaufzwang oder Pflichtnewsletter in den veröffentlichten Bedingungen genannt. WICHTIG: Am 23.11. noch kein unabhängig sichtbares tatsächlich geöffnetes Dezember-2026-Tagesformular oder überprüfte Pflicht-Checkboxen, daher bis zur Formularprüfung nur Prüfkandidat und nicht als aktuell teilnehmbar darstellen. Frühere Prüfnotiz 'nur 2025-Bedingungen' ist durch die aktuelle Originalseite überholt."
+    },
+    {
+      "id": "edeka-app-advent-2026",
+      "organizer": "EDEKA ZENTRALE Stiftung & Co. KG",
+      "title": "EDEKA App – Wahnsinns-Advent 2026, 32 Türchen",
+      "url": "https://verbund.edeka/presse/pressemeldungen/edeka-startet-digitalen-adventskalender-bereits-am-23-november-32-tuerchen-in-der-edeka-app-bieten-taegliche-rabatte-gratisartikel-oder-gewinnspiele-bis-heiligabend/",
+      "terms_url": "https://verbund.edeka/presse/pressemeldungen/edeka-startet-digitalen-adventskalender-bereits-am-23-november-32-tuerchen-in-der-edeka-app-bieten-taegliche-rabatte-gratisartikel-oder-gewinnspiele-bis-heiligabend/",
+      "reason": "Offizielle Pressemitteilung vom 19.11.2026 bestätigt App-Adventskalender ab 23.11.2026, täglich Coupons und an Adventssonntagen/Heiligabend Gewinnspiele (u. a. PS5, Reisegutscheine, VW ID Tiguan). Die konkreten Gewinnspielbedingungen stehen ausschließlich in der EDEKA App und sind hier noch nicht unabhängig geprüft. Nicht alle 32 Türchen sind Gewinnspiele. Bis Prüfung von Kaufzwang, Werbeeinwilligung und Tagesfristen keine Freigabe als kostenloses Originalgewinnspiel."
+    },
+    {
+      "id": "motel-one-advent-2026",
+      "organizer": "Motel One GmbH",
+      "title": "Motel One – Hotel-Adventskalender 2026",
+      "url": "https://www.motel-one.com/de/adventskalender/teilnahmebedingungen-adventskalender-2026/",
+      "terms_url": "https://www.motel-one.com/de/adventskalender/teilnahmebedingungen-adventskalender-2026/",
+      "reason": "Offizielle URL enthält 2026, aber aktuell abrufbarer Text nennt Kampagne 01.–30.12.2025 und Hauptpreis-Gutscheine gültig nur 2026. Kein belastbarer 2026-Aktionszeitraum oder 2026-Gewinn bestätigt. 2025 erforderte kostenlose beOne-Mitgliedschaft und erlaubte tägliche Hauptverlosung; keinesfalls als bestätigtes 2026-Türchen darstellen."
+    },
+    {
+      "id": "rotflueh-advent-2026",
+      "organizer": "Wellnesshotel ...liebes Rot-Flüh",
+      "title": "...liebes Rot-Flüh – 24 Adventsgewinne 2026",
+      "url": "https://www.rotflueh.com/angebote/adventgewinnspiel",
+      "terms_url": "https://www.rotflueh.com/angebote/adventgewinnspiel",
+      "reason": "Offizielle Hotelseite nennt 24 Türchen 01.–24.12.2026, Gesamtpreise 5.000 € und Wellnesswochenende als Hauptgewinn; Teilnahme erfordert Kontaktdaten, Instagram-Follow, Kommentar und Teilen. In der Hauptgewinnbeschreibung steht noch ein redaktioneller Platzhalter '[Anzahl Personen/Nächte klären]'; genaue Tagesbedingungen und tatsächliche Beiträge vor Bestätigung prüfen."
+    },
+    {
+      "id": "trassenheide-weihnachtsgewinnspiel-2026",
+      "organizer": "Ostseebad Trassenheide",
+      "title": "Trassenheide – 24 Türchen mit Familien-Wellnessurlaub",
+      "url": "https://trassenheide.de/weihnachtsgewinnspiel",
+      "terms_url": "https://trassenheide.de/trassenheide/aktuelles/24-tuerchen-ueber-5-000-eur-an-gewinnen",
+      "reason": "Offizielle Mitteilung vom 19.11.2026 bestätigt 24 tägliche Quiz-Türchen ab 01.12., über 5.000 € Tagesgewinne, Hotelübernachtungen und Hauptpreis am 25.12. (2 Nächte für 2 Erwachsene und 2 Kinder im Familien Wellness Hotel Seeklause, All-inclusive Premium, Wert 1.250 €). Vollständige Teilnahmebedingungen, Formular, Einwilligungen, Alters- und Wohnsitzregeln noch unabhängig zu prüfen; daher Prüfkandidat."
+    },
+    {
+      "id": "reisen-exclusiv-advent-2026",
+      "organizer": "reisen EXCLUSIV / ella Verlag und Medien GmbH",
+      "title": "reisen EXCLUSIV – 30 sofort offene Reise- und Hotel-Gewinnspiele (November)",
+      "url": "https://reisenexclusiv.com/adventskalender-gewinnspiel/",
+      "terms_url": "https://reisenexclusiv.com/teilnahmebedingungen/",
+      "reason": "ORIGINALVERIFIZIERT 23.11.: 30 eigenständige Türchen 01.–30.11.2026, alle sofort offen, gemeinsame Frist 05.12.2026. Keine täglichen Dezember-Türchen, daher NICHT im auf 01.–24.12. begrenzten bestätigten Advent-Tageskatalog. Offizielles Formular Türchen 6 bestätigt kostenlos, ab 18, Wohnsitz DE/AT/CH/Benelux, Name/E-Mail/Quiz, Newsletter optional. Redaktionell für reguläre Gewinnspiele geeignet; Formular für einzelne Türchen bei Aufnahme gesondert prüfen. Verwechslungswarnung 23.11.: reisen EXCLUSIV (ella Verlag und Medien GmbH, reisenexclusiv.com, 30 November-Türchen) ist NICHT identisch mit 'exclusiv reisen' (MAGIC REISEWELT, Malediven-Reise, behauptete 01.–24.12.-Social-Media-Verlosungen). Drittquellen zu letzterem reichen ohne originale 2026-Posts und vollständige Bedingungen nicht zur Freigabe. Originalseite reisen EXCLUSIV bestätigt optionale Newsletter-Erinnerung und 05.12.-Frist."
+    },
+    {
+      "id": "sinalco-advent-2026",
+      "organizer": "Deutsche Sinalco GmbH Markengetränke & Co. KG",
+      "title": "Sinalco – täglich ein Fläschchen 2026",
+      "url": "https://sinalco-advent.de/",
+      "terms_url": "https://sinalco-advent.de/teilnahmebedingungen",
+      "reason": "2026-Tageszeitraum genannt, aber Teilnahmebedingungen mit Stand 2025 und veralteten Preis-/Gutscheinfristen. Keine Freigabe vor Aktualisierung."
+    },
+    {
+      "id": "eltern-advent-2026",
+      "organizer": "FUNKE Women, People & Family GmbH (ELTERN)",
+      "title": "ELTERN – tägliches Bilderrätsel 2026",
+      "url": "https://www.eltern.de/familie-urlaub/gewinnspiele/adventsgewinnspiel-14038050.html",
+      "terms_url": "https://www.eltern.de/familie-urlaub/gewinnspiele/adventsgewinnspiel-14038050.html",
+      "reason": "Offizielle 2026-Seite nennt tägliche Bilderrätsel bis 31.12. und E-Bike-Hauptpreis; konkretes Teilnahmeformular und Einwilligungen noch nicht vollständig verifiziert."
+    },
+    {
+      "id": "maximilian-ludwig-advent-2026",
+      "organizer": "Grand Hotel Maximilian & Sports Resort Das Ludwig (Bad Griesbach)",
+      "title": "24 tägliche Hotel-Türchen – zwei Wellness-Hotelaufenthalte am 24.12.",
+      "url": "https://www.sportresortludwig.com/adventskalender/",
+      "terms_url": "https://www.sportresortludwig.com/adventskalender/",
+      "reason": "Offizielle 2026-Aktionsseite bestätigt 24 Türchen 01.–24.12. (ungerade Tage Grand Hotel Maximilian, gerade Tage Das Ludwig), Teilnahme bis 23:59 des Tages, kostenlos ohne Buchung, ab 18, Vorname/E-Mail; Hauptpreis am 24.12. zweimal zwei Nächte für zwei Personen mit Halbpension. Vor Aufnahme als bestätigt müssen die verlinkten vollständigen Teilnahmebedingungen beider Hotels und die möglicherweise obligatorische Newsletter-Einwilligung unabhängig geprüft werden. Eine Drittanbieter-Übersicht (giveowl.com, 23.11.) behauptet ausdrücklich eine Newsletter-Anmeldung mit Teilnahme; die sichtbare Veranstalterseite nennt lediglich Bestätigung der Teilnahmebedingungen. Wegen dieses Widerspruchs KEINE Aussage 'newsletterfrei' und keine Bestätigung ohne Einsicht in tatsächliche Tagesformulare und vollständige Originalbedingungen. Nachkontrolle 23.11.: Veranstalterseite erklärt ausdrücklich Vorname, E-Mail und Bestätigung der Teilnahmebedingungen, erwähnt aber keine Newsletterpflicht. giveowl.com behauptet dagegen automatische Newsletter-Anmeldung. Eine verbindliche Aussage zur Pflicht ist ohne Original-Tagesformular und vollständige Hotelbedingungen weiterhin nicht möglich. Veranstalter bestätigt aktuell kostenlose Teilnahme unabhängig von Buchung, 24 täglich erst ab 01.12. freigeschaltete Formulare und Bestätigung der Teilnahmebedingungen; keine ausdrückliche Newsletterpflicht auf der Übersichtsseite. Original-Tagesformular und verlinkte Hotelbedingungen vor Freigabe kontrollieren. Abgleich 23.11.: Die Veranstalter-Übersicht https://www.sportresortludwig.com/adventskalender/ nennt nur Vorname, E-Mail, Bestätigung der Teilnahmebedingungen und kostenlose Teilnahme ohne Buchung; Drittportal https://giveowl.com/e/grand-hotel-maximilian-das-ludwig--adventskalender-bad-griesbach--2026/ behauptet dagegen automatische Newsletteranmeldung. Die Drittbehauptung ist NICHT als Veranstalter-Nachweis ausreichend; Original-Hotel-Teilnahmebedingungen und tatsächlich eingeblendete Formular-Checkboxen ab 01.12. prüfen, dann Pflicht/Optionalität ausdrücklich kennzeichnen. Nachkontrolle der ORIGINAL-Aktionsseite 23.11.2026 https://www.sportresortludwig.com/adventskalender/: Teilnahmeablauf ausdrücklich Türchen öffnen, VORNAME und E-MAIL eintragen, Teilnahmebedingungen bestätigen, bis 23:59 am selben Tag; täglich neue Gewinnchance, maximal ein Adventsgewinn pro Person; Auslosung nach Mitternacht. Hotelbuchung ausdrücklich NICHT erforderlich, ab 18. Die sichtbare Ablaufbeschreibung nennt keine Newsletterpflicht, ist aber KEIN Ersatz für die konkreten eingebetteten Formular-Checkboxen und vollständigen verlinkten Bedingungen BEIDER Hotels. Die Behauptung eines Drittportals über automatische Newsletteranmeldung bleibt ungeklärt, nicht als gesichert ausgeben. Tagesformular erst nach Freischaltung unabhängig verifizieren."
+    },
+    {
+      "id": "takko-friends-advent-2026",
+      "organizer": "Takko Fashion / Takko Holding GmbH",
+      "title": "Takko Friends – vier Adventswochen 2026 (KAUFPFLICHT, ausgeschlossen)",
+      "url": "https://www.takko.com/adventskalender/",
+      "terms_url": "https://www.takko.com/adventskalender/",
+      "reason": "ORIGINALBESTÄTIGT 23.11.2026: https://www.takko.com/adventskalender/ enthält nun vollständige 2026-Teilnahmebedingungen. Nur vier Wochenrunden (29.11.–05.12., 06.–12.12., 13.–19.12., 20.–24.12.), NICHT 24 Tagesverlosungen. Zwingende Voraussetzungen: kostenlose Takko-Friends-Anmeldung, Couponaktivierung UND tatsächlicher Kauf in deutscher Filiale oder Bestellung im Onlineshop; kein Mindestkaufwert. Der Satz 'Teilnahme ist kostenlos' bezeichnet nur die zusätzliche Gewinnspielgebühr, hebt die ausdrücklich verlangte Kaufhandlung nicht auf. Daher nicht als kostenlose Direktteilnahme ohne Kauf veröffentlichen. Die Originalbedingungen nennen im selben Abschnitt teils App oder Onlineshop und teils 'nur innerhalb der App', was die Kaufpflicht nicht ändert. Ab 18, Wohnsitz Deutschland; einmal pro Woche. AUSGESCHLOSSEN aus bestätigtem Gratis-Tageskatalog."
+    },
+    {
+      "id": "klettern-motorpresse-advent-2026",
+      "organizer": "Motor Presse Stuttgart / KLETTERN",
+      "title": "KLETTERN – 24 Gewinn-Türchen, bis 24.12. nachholbar",
+      "url": "https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-20/",
+      "terms_url": "https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-6/",
+      "reason": "ORIGINALQUELLE 23.11.: Zahlreiche 2026-Tagesseiten vom Verlag veröffentlicht, z.B. Tag 6 Biwakzelt (140 €), Tag 13 Skylotec-Steigeisen (220 €), Tag 23 Helm/Gurt-Set (247 €). Gewinnfrage und Formular, E-Mail-Bestätigung, gemeinsamer Schluss 24.12.2026 23:59, alle Tage nachholbar. Originaltext nennt Datenverwendung nur für Gewinnspiel. Alters-/Wohnsitzgrenzen, konkrete Marketing-Einwilligungsfelder und vollständige Teilnahmebedingungen noch nicht abschließend unabhängig bestätigt; daher Prüfkandidat. Ergänzende Originalquelle Motor Presse Stuttgart: https://event.motorpresse.de/teilnahmebedingungen-gewinnspiel/ — allgemeine Leser-Gewinnspielregeln nennen ausdrücklich freiwillige kostenlose Teilnahme, kein Kauf und keine Newsletterbestellung; ab 18, Wohnsitz Deutschland. Besondere Bedingungen des jeweiligen Adventstürchens haben Vorrang; konkrete 2026-Tagesformulare und Einwilligungen sind weiterhin gesondert zu prüfen. Erneute Original-Tagesseitenkontrolle: Tag 20 (Chillaz Banff Kletterhose, 110 €, https://www.outdoor-magazin.com/klettern/klettern-adventskalender-2026-tag-20/) nennt ausdrücklich klettern-Adventskalender, Antwort-/Adressformular, Double-Opt-In der E-Mail nur als Missbrauchsschutz und Datenlöschung nach Abwicklung. Vorsicht: Tag 2 unter /klettern/ beschreibt dagegen im sichtbaren Text den OUTDOOR-Kalender; nicht pauschal alle URL-Tags als eindeutige KLETTERN-Türchen behandeln. Einbettung des eigentlichen Formulars/Checkboxen weiterhin nicht unabhängig verifiziert. Präzisierung 23.11.: Die verlinkte Motor-Presse-Regelseite spricht ausdrücklich von Preisen auf der Homepage AUTO MOTOR UND SPORT; ihre Kostenlos-/Newsletteraussage darf nicht ohne gesonderten Nachweis als spezifische KLETTERN- oder OUTDOOR-Adventbedingung gelten. Kein Tagesformular vor dem Start am 01.12. unabhängig vollständig bestätigt. Originaltürchen Tag 20 veröffentlicht 09.11.2026 nennt Bestätigungsmail ausdrücklich nur als Missbrauchsschutz, verspricht Verwendung personenbezogener Daten ausschließlich zur Abwicklung und Löschung nach Abschluss. Eingebettete Pflicht-Checkboxen selbst vor 01.12. noch nicht prüfbar; nicht mit Newsletter-Opt-in gleichsetzen. Originaler KLETTERN-Tag-15-Beitrag vom 09.11.2026 bestätigt abweichend von strikter Tagesfrist: ALLE Türchen jederzeit bis 24.12.2026, 23:59 Uhr nachholbar; individuelle Teilnahme pro Türchen durch Quiz und E-Mail-Verifizierung, Datenlöschung nach Kalenderabwicklung. Nicht irreführend als 'nur am jeweiligen Tag' darstellen. Eingebettete Pflicht-Checkboxen weiter nicht unabhängig nachgewiesen."
+    },
+    {
+      "id": "outdoor-motorpresse-advent-2026",
+      "organizer": "Motor Presse Stuttgart / OUTDOOR",
+      "title": "OUTDOOR – 24 Advents-Gewinne für Wanderer",
+      "url": "https://www.outdoor-magazin.com/od-adventskalender/",
+      "terms_url": "https://www.outdoor-magazin.com/od-adventskalender/",
+      "reason": "ORIGINALQUELLE 23.11.: 2026-Veranstalterseite https://www.outdoor-magazin.com/od-adventskalender/ bestätigt 24 Türchen mit Tagesgewinn, 01.12. 00:00 bis 24.12.2026 23:59 alle geöffnet, Quizfrage und Adressformular, Ziehung nach Weihnachten, Datenlöschung nach Gewinnspiel. Preise insgesamt über 5.000 € einschließlich Dachzelt, Smartwatch und Wanderausrüstung. Allgemeine Motor-Presse-Gewinnspielregeln https://event.motorpresse.de/teilnahmebedingungen-gewinnspiel/ nennen kostenlose Teilnahme ohne Kauf oder Newsletterpflicht; besondere Bedingungen gehen vor. Tatsächliche eingebettete Tagesformulare/Einwilligungsfelder noch nicht unabhängig lesbar, daher bis dahin Prüfkandidat statt bestätigte Direktteilnahme. Präzisierung 23.11.: Die verlinkte Motor-Presse-Regelseite spricht ausdrücklich von Preisen auf der Homepage AUTO MOTOR UND SPORT; ihre Kostenlos-/Newsletteraussage darf nicht ohne gesonderten Nachweis als spezifische KLETTERN- oder OUTDOOR-Adventbedingung gelten. Kein Tagesformular vor dem Start am 01.12. unabhängig vollständig bestätigt. Quervergleich 23.11.: Eine URL /klettern/klettern-adventskalender-2026-tag-2/ trägt tatsächlich im sichtbaren Inhalt 'outdoor-Adventskalender 2026' (Katadyn-Flaschen). Vor Veröffentlichung von Einzeltürchen Veranstaltertext gegen URL prüfen."
+    },
+    {
+      "id": "auto-motor-sport-advent-2026",
+      "organizer": "Motor Presse Stuttgart / auto motor und sport",
+      "title": "auto motor und sport – täglicher Auto-Adventskalender 2026",
+      "url": "https://www.auto-motor-und-sport.de/",
+      "terms_url": "https://www.auto-motor-und-sport.de/",
+      "reason": "Drittquelle 22.11. nennt 01.–24.12.2026, tägliche Quizfragen, Ziehung Januar 2027. Originalseite war beim Abruf durch robots.txt gesperrt; konkrete 2026-Originalbedingungen, Formular, Fristen und Einwilligungen fehlen. Keine aktive Freigabe. Ergänzende Originalquelle Motor Presse Stuttgart: https://event.motorpresse.de/teilnahmebedingungen-gewinnspiel/ — allgemeine Leser-Gewinnspielregeln nennen ausdrücklich freiwillige kostenlose Teilnahme, kein Kauf und keine Newsletterbestellung; ab 18, Wohnsitz Deutschland. Besondere Bedingungen des jeweiligen Adventstürchens haben Vorrang; konkrete 2026-Tagesformulare und Einwilligungen sind weiterhin gesondert zu prüfen. Präzisierung 23.11.: Die verlinkte Motor-Presse-Regelseite spricht ausdrücklich von Preisen auf der Homepage AUTO MOTOR UND SPORT; ihre Kostenlos-/Newsletteraussage darf nicht ohne gesonderten Nachweis als spezifische KLETTERN- oder OUTDOOR-Adventbedingung gelten. Kein Tagesformular vor dem Start am 01.12. unabhängig vollständig bestätigt. Nachkontrolle 23.11.: Drittquelle https://gewinnguide.de/gewinnspiele/auto-motor-und-sport-adventskalender-gewinnspiel-2026-24-tuerchen-mit-gewinnfrage/ nennt 24 Türchen 01.–24.12., jeweils EINE WOCHE Teilnahmefrist pro Türchen, Gesamtenddatum 31.12.2026 und Benachrichtigung durch Sponsoren. Das widerspricht einer pauschalen Angabe 'Teilnahme nur 01.–24.12.'; keine dieser Fristen als ORIGINALBESTÄTIGT ausgeben, bis das offizielle 2026-Tagesformular trotz Abrufblockade unabhängig überprüfbar ist. Originale allgemeine Motor-Presse-Bedingungen unter https://event.motorpresse.de/teilnahmebedingungen-gewinnspiel/ sind nicht eindeutig kalenderbezogen."
+    },
+    {
+      "id": "schauinsland-reisen-advent-2026",
+      "organizer": "schauinsland-reisen",
+      "title": "schauinsland-reisen – 2026 noch nicht bestätigt (2025: 24 Reise-Türchen)",
+      "url": "https://www.schauinsland-reisen.de/gewinnspiele/adventskalender",
+      "terms_url": "https://www.schauinsland-reisen.de/gewinnspiele/adventskalender/teilnahmebedingungen",
+      "reason": "Original-Veranstalterseite am 23.11.2026 zeigt ausdrücklich noch den Adventskalender 2025 und kündigt nur allgemein eine nächste Runde im Dezember 2026 an. 2025: kostenlos, tägliche Hotelgutschein-Verlosung, E-Mail-Bestätigung, freiwillige Erinnerungsmails. Diese Vorjahresbedingungen sind KEIN Beleg für 2026, dessen vollständige Regeln, konkrete Türchen, Formulare, Werbeeinwilligung und Start/Ende fehlen. Erst nach Veröffentlichung der ORIGINALEN 2026-Bedingungen und sichtbar geprüftem Tagesformular als 2026-Direktteilnahme freigeben. Keine 2025-Fristen als 2026 ausgeben."
+    },
+    {
+      "id": "motorradonline-advent-2026",
+      "organizer": "Motor Presse Stuttgart / MOTORRAD",
+      "title": "MOTORRAD – täglicher Adventskalender 2026 für Motorradfans",
+      "url": "https://www.motorradonline.de/adventskalender/",
+      "terms_url": "https://www.motorradonline.de/adventskalender/",
+      "reason": "ORIGINAL-2026-Veranstalterseite https://www.motorradonline.de/adventskalender/ bestätigt Start 01.12.2026, täglich neue Türchen mit Motorrad-Wissensfrage, Dateneingabe im Teilnahmeformular, Sponsorenziehung und E-Mail-Gewinnbenachrichtigung. Originalseite enthält offensichtlich falsche Jahresangabe 'Ziehung ... Januar 2026' für einen erst Dezember 2026 startenden Kalender; NICHT stillschweigend als Januar 2027 ausgeben. Vor Bestätigung: vollständige 2026-Sonderbedingungen, kostenlose Teilnahme ohne Kauf, Einwilligungsfelder, 24 konkrete Türchen und sichtbare Tagesformulare ab 01.12. unabhängig prüfen. Bis dahin NUR Prüfkandidat."
+    },
+    {
+      "id": "myheimat-advent-2026",
+      "organizer": "Marketing- & Sales-Service Augsburg GmbH / myheimat",
+      "title": "myheimat – 24 Advents-Türchen per E-Mail (Tagesstichworte ab 01.12.)",
+      "url": "https://www.myheimat.de/augsburg/c-kultur/24-tuerchen-voller-vorfreude-bald-geht-es-los-mit-dem-myheimat-adventskalender_a3649222",
+      "terms_url": "https://www.myheimat.de/s/teilnahmebedingungen",
+      "reason": "ORIGINAL-Ankündigung 09.11.2026 bestätigt 01.–24.12.2026 täglich neues Türchen, Teilnahme kostenlos per E-Mail an verlosung@myheimat.de mit Name, Adresse, Telefon, Betreff 'Adventskalender Türchen [Zahl]' und jeweiligem Tagesstichwort aus Originalpost. Einsendeschluss je Türchen 12:00 am FOLGETAG, Gewinner binnen zwei Tagen benachrichtigt. Original-Allgemeinbedingungen https://www.myheimat.de/s/teilnahmebedingungen (Stand April 2023) nennen Veranstalter MSS-A, Mindestalter 16, E-Mail-Teilnahme und mögliche kostenpflichtige Hotline/SMS nur bei ANDEREN Aktionen. Für diesen Advent ist ausdrücklich E-Mail als kostenloser Weg angegeben, keine Kauf-/Newsletterpflicht ersichtlich. Die konkreten Tagesstichworte und Original-Türchen-Posts sind vor 01.12. noch nicht sichtbar: daher trotz starker Veranstalterbelege nur Review bis tatsächlicher Tagesbeitrag und vollständiger Teilnahmeweg geprüft."
+    },
+    {
+      "id": "leben-erziehen-advent-2026",
+      "organizer": "Leben & erziehen",
+      "title": "Leben & erziehen – 24 tägliche Familiengewinne, Vorschau ab 24.11.",
+      "url": "https://www.leben-und-erziehen.de/adventskalender",
+      "terms_url": "https://www.leben-und-erziehen.de/adventskalender",
+      "reason": "ORIGINAL-Veranstalterseite am 23.11.2026 nennt ausdrücklich 24 Tage/24 Gewinnspiele vom 01.–24.12. und kündigt die Preise 2026 erst ab 24.11. an. Allgemeine Aussage 'Teilnahme kostenlos' auf der Gewinnspielseite; konkrete Advent-2026-Teilnahmebedingungen, Tagesformulare, Einwilligungsfelder und Fristen noch nicht unabhängig sichtbar. Keine automatische Freigabe vor vollständiger Prüfung; nicht mit älteren Adventsaktionen verwechseln. Original-Veranstalter-Detailseite https://www.leben-und-erziehen.de/adventskalender am 23.11.2026: jeweils am Tag freigeschaltete Teilnahmemaske, jedes Tagesgewinnspiel 24 Stunden, Teilnahmebestätigung per E-Mail erforderlich, beliebig viele verschiedene Tage. WhatsApp-Erinnerung und Newsletter separat beworben; eine Newsletterpflicht für die Tagesformulare ist damit NICHT ausgeschlossen. WICHTIG: dieselbe Seite enthält veraltete 2024-Preise und einen Artikel-Zeitstempel 2022; nicht als 2026-Preisliste oder vollständige Sonderbedingungen ausgeben. Tagesformular und Checkboxen ab 01.12. prüfen; 2026-Preisvorschau laut Seite erst ab 24.11. Aktuelle Original-Nachkontrolle am 23.11.2026: Die angekündigte 2026-Preisvorschau ab 24.11. ist noch nicht sichtbar; https://www.leben-und-erziehen.de/adventskalender zeigt weiterhin ausdrücklich Preise von 2024. Die Originalseite enthält nur 'genau 24 Stunden' für jedes Türchen, keine unabhängig belegte feste Uhrzeit 23:59; nicht erfinden. Die sichtbare Aufforderung zum Newsletter steht in einem separaten Website-Bereich und beweist weder Newsletterpflicht noch Newsletterfreiheit im noch nicht geöffneten Tagesformular."
+    },
+    {
+      "id": "himbeer-berlin-advent-2026",
+      "organizer": "HIMBEER / Berlin mit Kind",
+      "title": "HIMBEER Berlin – 24 tägliche Familiengewinne 2026",
+      "url": "https://berlinmitkind.de/familienleben/weihnachten-advent/himbeer-adventskalender/",
+      "terms_url": "https://berlinmitkind.de/gewinnspiel-agb/",
+      "reason": "ORIGINAL-Veranstalterartikel vom 17./20.11.2026 bestätigt ausdrücklich 24 tägliche Türchen vom 01.–24.12.2026, mit 24 konkret aufgelisteten Familiengewinnen (u.a. AHORN Hotels & Resorts Familienurlaub, Familienresort Usedom, Computerspielemuseum, Berliner Museen, Staatsoper, Technikmuseum). Die Originalseite fordert zur Teilnahme über das täglich ab 01.12. zu öffnende Türchen auf; Instagram-Folgen ist als freiwillige Erinnerung formuliert, NICHT als belegte Teilnahmevoraussetzung. Vollständige spezifische Advent-2026-Teilnahmebedingungen, Länder-/Altersgrenzen, Kauf-/Werbeeinwilligungen, Tagesfrist und tatsächlich sichtbare Teilnahmeformulare fehlen noch: deshalb nur Prüfkandidat, bis die Tagesformulare unabhängig geprüft sind. Kein einzelnes bereits beendetes Gewinnspiel um einen käuflichen FruchtBar-Kalender damit verwechseln. ORIGINAL-AGB des Veranstalters https://berlinmitkind.de/gewinnspiel-agb/ jetzt geprüft: HIMBEER Verlag UG, Website-Teilnahme durch Ausfüllen/Absenden des jeweiligen Formulars innerhalb der individuellen Frist; Teilnahme KOSTENLOS, 18+, Wohnsitz DE/AT/CH, Versand nur innerhalb Deutschlands kostenlos. Mehrfacheinsendungen per Los, kein automatisiertes Massenteilnahmeverfahren; Gewinnbenachrichtigung schriftlich, Rückmeldung normalerweise binnen 5 Werktagen; Daten spätestens 90 Tage nach Gewinnspielende gelöscht; Versandadresse der Gewinner kann an Partner weitergegeben werden. Sonderbedingungen einzelner Türchen gehen vor; keine Kaufpflicht oder Newsletterpflicht aus den allgemeinen AGB ersichtlich. WICHTIG: Diese AGB sind allgemein und kein Nachweis, dass die konkreten 2026-Tagesformulare und ihre Checkboxen bereits sichtbar oder geprüft wären. Weiterhin nur Prüfkandidat bis 01.12."
+    },
+    {
+      "id": "airport-nuernberg-instagram-advent-2026",
+      "organizer": "Flughafen Nürnberg GmbH",
+      "title": "Airport Nürnberg – 24 Instagram-Adventstürchen 2026",
+      "url": "https://www.airport-nuernberg.de/de/erinnerung-adventskalender",
+      "terms_url": "https://www.airport-nuernberg.de/de/gewinnspiel-teilnahmebedingungen",
+      "reason": "ORIGINAL-Ankündigung des Flughafen Nürnberg für 2026: täglich 01.–24.12. eine neue Instagram-Story @airport_nue mit Rätseln, Abstimmungen oder Umfragen und Tagesgewinn von Airport/Partnern. Die auf der Aktionsseite sichtbare E-Mail-Eingabe ist ausdrücklich ein freiwilliges ERINNERUNGSABO, KEIN Teilnahmeformular; eigentliche Tages-Storys erst ab 01.12. verfügbar. ORIGINAL-ALLGEMEINE Gewinnspielbedingungen: Teilnahme kostenlos ohne Geschäftsbeziehung, grundsätzlich ab 18 und Wohnsitz DE (daneben widersprüchliche Klausel zu Zustimmung der Eltern unter 18), besondere Ausschreibung legt Teilnahmemethode, genaue Frist und Gewinnerermittlung fest. Kein Kauf und keine allgemeine Newsletterpflicht genannt. Für Instagram 2026 fehlen noch konkret sichtbare Tages-Stories, Einzelpreise, besondere Story-Bedingungen und Nachweis der tatsächlichen Eingabe- und Teilnahmefunktion; deshalb Review-only. Allgemeine Bedingungen erwähnen noch Facebook, nicht als spezifische Instagram-Advent-2026-Regeln ausgeben."
+    },
+    {
+      "id": "be-outdoor-advent-2026",
+      "organizer": "Be-Outdoor",
+      "title": "Be-Outdoor-Adventskalender 2026 – tägliche Outdoor-Gewinne per E-Mail oder Instagram",
+      "url": "https://www.be-outdoor.de/tag/gewinnen",
+      "terms_url": "https://www.be-outdoor.de/tag/gewinnen",
+      "reason": "Offizielle Veranstalter-Ankündigung für 2026 bestätigt täglich ab 01.12.2026 ein neues Türchen mit Tagesrätsel und Antwort per E-Mail oder alternativ Instagram-Like/Markierung; Mitspielen nur am jeweiligen Türchentag. Noch keine konkreten 2026-Tagesfragen, Preise, Einsendeadressen/Betreffzeilen, vollständigen aktuellen Teilnahmebedingungen, Länder-/Altersvorgaben und Daten-/Marketingregeln für die Adventsaktion sichtbar. Die auf derselben Archivseite sichtbaren Gewinner und Teilnahmebedingungen von 2025 bzw. einer separaten Bavaria-Filmstadt-Verlosung vom Juni 2026 gelten ausdrücklich NICHT als Adventsbedingungen 2026. Vor Freigabe ab 01.12. konkreten Original-Tagesbeitrag und vollständige Bedingungen verifizieren; keine Behauptung eines bereits offenen Teilnahmewegs. Originalquelle am 23.11.2026 geprüft."
+    },
+    {
+      "id": "brickdb-lego-advent-2026",
+      "organizer": "BrickDb (ThreeB IT GmbH)",
+      "title": "BrickDb Adventskalender – 24 tägliche LEGO-Verlosungen",
+      "url": "https://www.brickdb.de/features/advent-calendar",
+      "terms_url": "https://www.brickdb.de/features/advent-calendar",
+      "reason": "Offizielle BrickDb-Funktionsseite kündigt 24 tägliche LEGO-Artikel-Verlosungen vom 01. bis 24. Dezember an: pro Tag ein Los durch Öffnen des heutigen Türchens mit angemeldetem, per E-Mail bestätigtem Konto; einmalige Bestätigung von 18+ Jahren, Wohnsitz DE/AT/CH und Teilnahmebedingungen; Ziehung nach Mitternacht Berliner Zeit, Gewinner hat 7 Tage zur Anforderung. Verpasste Türchen nicht nachholbar; Push-/Mail-Erinnerung laut Original optional. Original-Funktionsseite nennt kein ausdrücklich ausgeschriebenes Kalenderjahr 2026, keine vollständigen spezifischen Teilnahmebedingungen im überprüften Seitentext, und am 23.11. noch kein offenes Tagesformular oder nachprüfbare Werbe-Checkboxen. Deshalb ausdrücklich nur Prüfkandidat, bis Kalenderjahr, Originalregeln, kostenlose Teilnahme und tatsächliche Tagesmechanik ab 01.12. verifiziert sind. Originalquelle am 23.11.2026 gelesen."
+    },
+    {
+      "id": "radio8-advent-2026",
+      "organizer": "Radio 8",
+      "title": "Radio 8 Adventskalender 2026 – tägliche regionale Gewinne (Formulare noch geschlossen)",
+      "url": "https://www.radio8.de/adventskalender/",
+      "terms_url": "https://www.radio8.de/gewinnspiel-agbs/",
+      "reason": "ORIGINAL 23.11.2026: Radio 8 verlinkt auf seiner Startseite den ausdrücklich als 2026 bezeichneten Adventskalender. Die Veranstalter-Aktionsseite bestätigt tägliche Partner-Gewinne, ersten Teilnahmebeginn 30.11.2026 um 18:15 Uhr, Teilnahme je Türchen für einen Tag, werktägliche Bekanntgabe der Gewinner um 18:15 Uhr, Ausfüllen/Absenden eines Formulars und Mindestalter 18 Jahre. Sämtliche 24 Türchen zeigen vor dem Start 'Sie sind zu früh dran'. Verlinkte allgemeine Gewinnspiel-AGB https://www.radio8.de/gewinnspiel-agbs/ waren im unabhängigen Textabruf nicht auslesbar; Datenschutzhinweise https://www.radio8.de/datenschutz/ vorhanden, aber konkrete Formular-Pflichtfelder, Werbe-/Newsletter-Einwilligungen, Kosten-/Kaufbedingungen und Teilnahmeberechtigung noch nicht unabhängig geprüft. Daher nur Prüfkandidat; kein aktives Formular behaupten. Achtung: Start 30.11. 18:15 und werktägliche Gewinnerbekanntgabe weichen von üblichen 00:00–23:59-Kalendern ab."
+    },
+    {
+      "id": "inside-digital-advent-2026",
+      "organizer": "inside digital / beebuzz media GmbH",
+      "title": "inside digital – Adventsgewinnspiel 2026",
+      "url": "https://www.inside-digital.de/adventskalender",
+      "terms_url": "https://www.inside-digital.de/adventskalender-bedingungen",
+      "reason": "Stand 24.11.2026: Die Originalbedingungen bestätigen kostenlose Verlosungen an ausgewählten Dezembertagen und einen Treuepreis am 27.12. Pflicht: E-Mail bestätigen und Werbe-E-Mails erhalten (tägliche Türchenerinnerung bis 27.12. sowie wöchentlicher Newsletter; abbestellbar). Ab 18 Jahren mit Wohnsitz in Deutschland. Die in den Regeln verlinkte Aktionsseite zeigte beim Abruf einen Einkaufsratgeber. Teilnahmeformular und konkrete Gewinnspieltage sind noch offen."
+    },
+    {
+      "id": "dallmayr-advent-2026",
+      "organizer": "Dallmayr",
+      "title": "Dallmayr Adventskalender 2026",
+      "url": "https://www.dallmayr.com/de/adventskalender/",
+      "reason": "Stand 24.11.2026: Dallmayr kündigt auf der Originalseite eine Aktion vom 29.11.2026 bis zum 06.01.2027 an. Auf der Aktionsseite wird der Brewletter beworben. Ob er erforderlich ist, wie die Teilnahme funktioniert und wann einzelne Türchen schließen, geht aus der Ankündigung noch nicht hervor."
+    }
+  ],
+  "archive_candidates": []
+}
