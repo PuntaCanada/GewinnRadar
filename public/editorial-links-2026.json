@@ -1105,6 +1105,51 @@
       "terms_url": "https://coraltravel.de/legals/teilnahmebedingungen/",
       "reason": "Offizielle 2026-Regeln belegen kostenlose Instagram-Teilnahme ohne Kauf, ab 18, Wohnsitz DE/AT/CH/NL; @coraltravelde folgen, jeweiligen Post liken, Frage kommentieren und weitere Person markieren. VIER EINZELNE Zeitfenster: 27.–28.11., 04.–05.12., 11.–12.12. (je Urlaubskoffer), 20.–23.12. (5 Nächte JAZ Miramar Al Aqah, All-inclusive mit Flug, Reisezeitraum 01.02.–30.09.2027 außerhalb der Ferien). Zusätzlich separates Monatsgewinnspiel 03.–30.11. für 5 Nächte Marsa Alam mit Flug. KEIN täglicher Adventskalender. Die tatsächlichen jeweiligen Instagram-Posts müssen vor aktiver Freigabe überprüft werden; öffentliche Kommentare/Markierung erforderlich. ERNEUTE PRÜFUNG 23.11.: Originalbedingungen weiterhin lesbar und eindeutig; tatsächlicher Instagram-Kanal/Posts über öffentliche Abrufe nicht abrufbar (Fetch-Fehler). Erste Advent-Runde beginnt erst 27.11.; keine konkreten Post-URLs erfinden oder als bereits live bezeichnen. Zusätzliche Originalquellenkontrolle 23.11.: Die separate November-Monatsverlosung läuft bis 30.11.23:59 und ist NICHT Teil der vier Adventsrunden. Bei der vierten Adventsrunde gilt VAE-Reise 01.02.–30.09.2027 außerhalb der Ferienzeiten nach Anfrage/Verfügbarkeit; Gewinnbenachrichtigung laut Veranstalter per Instagram-Direktnachricht und/oder Post. Koffergewinner müssen binnen 14 Tagen Name und Versandadresse übermitteln; Kofferversand nur DE/AT/CH/NL. Kein Original-Instagram-Post für die ab 27.11. geplanten Runden am 23.11. nachweisbar.",
       "category": "social_post_not_observed"
+    },
+    {
+      "id": "kaufda-refurbed-2026",
+      "organizer": "Bonial International GmbH",
+      "title": "kaufDA – generalüberholter Haarstyler",
+      "url": "https://www.kaufda.de/insights/teilnahmebedingungen-instagram-gewinnspiel/",
+      "terms_url": "https://www.kaufda.de/insights/teilnahmebedingungen-instagram-gewinnspiel/",
+      "reason": "27.–30.11.2026; DE ab 18, kostenlos, Follow, Like, Kommentar auf Instagram/Facebook/TikTok; aktionsbezogener Datenschutz gelesen. Konkreter Beitrag nicht beobachtet.",
+      "category": "participation_not_observed"
+    },
+    {
+      "id": "moa-adventswochen-2026",
+      "organizer": "MOA Berlin Betriebs GmbH & Co. KG",
+      "title": "MOA – vier Adventsverlosungen",
+      "url": "https://moa.de/xmas/",
+      "terms_url": "https://moa.de/xmas/",
+      "reason": "29.11.–24.12.2026; Newsletter mit Bestätigungslink verpflichtend; einmalige Anmeldung für verbleibende Ziehungen; Formular noch nicht beobachtet.",
+      "category": "participation_not_observed"
+    },
+    {
+      "id": "ibb-weihnachten-2026",
+      "organizer": "IBB Institut für Berufliche Bildung GmbH",
+      "title": "IBB Weihnachtsgewinnspiel",
+      "url": "https://www.ibb.com/teilnahmebedingungen-agb-ibb-weihnachtsgewinnspiel-2026",
+      "terms_url": "https://www.ibb.com/teilnahmebedingungen-agb-ibb-weihnachtsgewinnspiel-2026",
+      "reason": "29.11.–13.12.2026; DE ab 18, öffentliches Instagram-Profil, Follow, Story, Kommentar; Datenschutz gelesen, Gewinn und Originalpost noch prüfen.",
+      "category": "participation_not_observed"
+    },
+    {
+      "id": "spreewald-winterauszeit-2026",
+      "organizer": "WIB GmbH Burg",
+      "title": "Winter-Auszeit Spreewald",
+      "url": "https://www.xn--spreewlder-feriendomizil-vbc.de/gewinnspiel/",
+      "terms_url": "https://www.xn--spreewlder-feriendomizil-vbc.de/gewinnspiel/",
+      "reason": "30.11.–27.12.2026; DE ab 18, Facebook Follow/Like/Kommentar; zwei Nächte und zwei Thermengutscheine, Einlösung Januar–März 2027; Post noch nicht beobachtet.",
+      "category": "participation_not_observed"
+    },
+    {
+      "id": "tchibo-bild-weihnachten-2026",
+      "organizer": "Tchibo GmbH",
+      "title": "Fünf Tchibo-Gutscheine à 100 Euro",
+      "url": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb",
+      "terms_url": "https://www.bild.de/service/gewinnspiel/tchibo-weihnachtsgewinnspiel-teilnahmebedingungen-6b056ec16c27b799309d05cb",
+      "reason": "30.11.–06.12.2026; DE ab 18, kostenlos; Formular und vollständiger Datenschutz noch zu prüfen.",
+      "category": "participation_not_observed"
     }
   ],
   "blacklist": [],
