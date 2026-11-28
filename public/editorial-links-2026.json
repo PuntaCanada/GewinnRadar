@@ -1199,6 +1199,15 @@
       },
       "reason": "Aktionsseite und Teilnahmebedingungen am 28.11.2026 beide HTTP 404. Vorläufig deaktiviert bis erreichbarer Originalteilnahmeweg bestätigt.",
       "category": "unreachable_source"
+    },
+    {
+      "id": "dav-weihnachtsraetsel-2026",
+      "organizer": "Deutscher Alpenverein e.V.",
+      "title": "DAV Weihnachtsrätsel – 53 Preise",
+      "url": "https://www.alpenverein.de/artikel/weihnachtsraetsel_79317623-df81-48ca-beec-eec2d700874d",
+      "terms_url": "https://www.alpenverein.de/verband/teilnahmebedingungen-weihnachten_2026",
+      "reason": "Originalartikel und aktionsbezogene Datenschutzbedingungen am 28.11.2026 gelesen. Kostenlos, DE 18+, bis 13.12.2026, Lösungswort und E-Mail; 53 Preise. Formularfelder noch nicht unabhängig sichtbar.",
+      "category": "form_unverified"
     }
   ],
   "blacklist": [],
