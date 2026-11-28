@@ -727,16 +727,16 @@
       "privacy_url": "https://www.go-futbol.de/datenschutz",
       "starts_at": "2026-09-17T00:00:00+02:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-11-21",
+      "reviewed_on": "2026-11-28",
       "participation_type": "web_form",
       "required_data": "E-Mail-Adresse im offiziellen Teilnahmeformular; 18+, Wohnsitz Deutschland; nur eine Teilnahme pro Person",
       "marketing_requirements": "Kostenlos ohne Warenkauf. Daten nur für Gewinnspiel, sofern nicht gesondert einer Werbeeinwilligung zugestimmt wird; Gewinnerdaten für die Abwicklung an beauftragte Agentur.",
-      "note": "Originalbedingungen am 21.11.2026 geprüft: Teilnahmeschluss 31.12.2026, 23:59 Uhr. Bei Istanbul-Reise sind Kosten außerhalb der im Gutschein enthaltenen Leistungen möglich.",
+      "note": "Originalbedingungen am 21.11.2026 geprüft: Teilnahmeschluss 31.12.2026, 23:59 Uhr. Bei Istanbul-Reise sind Kosten außerhalb der im Gutschein enthaltenen Leistungen möglich. Revalidierung 28.11.2026: Formular und Bedingungen weiterhin vorhanden; Reisegutschein nennt weiterhin Platzhalter für Gültigkeitsbeginn. Keine Teilnahme abgesendet.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
+        "checked_on": "2026-11-28",
         "evidence_url": "https://www.go-futbol.de/teilnahmebedingungen",
-        "summary": "Offizielle 2026-Teilnahmebedingungen mit Aktion, Frist und Teilnahmevoraussetzungen lesbar; keine tatsächliche Teilnahme ausgeführt."
+        "summary": "Originalseite mit E-Mail-Feld und Teilnahmebutton sowie Teilnahmebedingungen und Datenschutz am 28.11. abgerufen. DE 18+, kostenlos, einmalig, Ende 31.12.2026 23:59; keine Newsletterpflicht; automatisierte Teilnahme verboten."
       }
     },
     {
