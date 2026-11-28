@@ -702,16 +702,16 @@
       "privacy_url": "https://www.web-wicklein.de/datenschutz",
       "starts_at": "2026-08-01T00:00:00+02:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-11-21",
+      "reviewed_on": "2026-11-28",
       "participation_type": "email",
       "required_data": "Eigene E-Mail mit Antwort auf die Gewinnspielfrage an gewinnspiel@wicklein.de, Betreff „Wicklein Gewinnspiel 2026“; 18+, Wohnsitz DE/AT",
       "marketing_requirements": "Kein Kauf und keine Werbeeinwilligung erforderlich. E-Mail und Antwort nur für Gewinnabwicklung; Anschrift erst im Gewinnfall. An- und Abreise nach Nürnberg nicht enthalten.",
       "note": "Originalbedingungen am 21.11.2026 geprüft: kostenlos, einmal pro Person, Einsendeschluss 31.12.2026 23:59 Uhr. E-Mail bitte eigenständig verschicken; GewinnRadar versendet keine Teilnahme-E-Mails.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
+        "checked_on": "2026-11-28",
         "evidence_url": "https://www.web-wicklein.de/highlights/gewinnspiel-zum-wicklein-lebkuchenstart",
-        "summary": "Offizielle 2026-Teilnahmebedingungen mit Aktion, Frist und Teilnahmevoraussetzungen lesbar; keine tatsächliche Teilnahme ausgeführt."
+        "summary": "Originalaktion, E-Mail-Teilnahmeweg, Bedingungen und Datenschutz am 28.11. erneut gelesen; kostenlos, DE/AT ab 18, einmalig, keine Werbepflicht. Keine E-Mail versendet."
       }
     },
     {
