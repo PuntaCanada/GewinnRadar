@@ -1208,6 +1208,42 @@
       "terms_url": "https://www.alpenverein.de/verband/teilnahmebedingungen-weihnachten_2026",
       "reason": "Originalartikel und aktionsbezogene Datenschutzbedingungen am 28.11.2026 gelesen. Kostenlos, DE 18+, bis 13.12.2026, Lösungswort und E-Mail; 53 Preise. Formularfelder noch nicht unabhängig sichtbar.",
       "category": "form_unverified"
+    },
+    {
+      "id": "eatsmarter-weihnachten-2026",
+      "title": "EAT SMARTER Weihnachtsgewinnspiel",
+      "url": "https://eatsmarter.de/rezepte/rezeptsammlungen/anzeige-das-grosse-weihnachtsgewinnspiel-2026",
+      "reason": "Originalaktion und aktionsbezogene Datenschutzbedingungen am 28.11.2026 abgerufen; Frist 01.01.2027, Kerzen zählen, Gewinne ab 18, auch Sekt. Teilnahmebutton im Text sichtbar, Formularfelder und vollständiger Datenschutz nicht verifiziert.",
+      "organizer": "EAT SMARTER",
+      "terms_url": "https://eatsmarter.de/rezepte/rezeptsammlungen/anzeige-das-grosse-weihnachtsgewinnspiel-2026",
+      "category": "form_unverified"
+    },
+    {
+      "id": "eatsmarter-pistazien-2026",
+      "title": "EAT SMARTER – drei Pistazienpakete mit Jahresabo",
+      "url": "https://eatsmarter.de/gewinnspiele",
+      "reason": "Offizielle Übersicht am 28.11.2026 abgerufen, drei Pakete bestätigt. Einzelaktion, Frist, Teilnahmeformular und Datenschutz offen.",
+      "organizer": "EAT SMARTER",
+      "terms_url": "https://eatsmarter.de/gewinnspiele",
+      "category": "form_unverified"
+    },
+    {
+      "id": "eatsmarter-vitabalance-2026",
+      "title": "EAT SMARTER – drei Herbstpakete mit Jahresabo",
+      "url": "https://eatsmarter.de/gewinnspiele",
+      "reason": "Offizielle Übersicht am 28.11.2026 abgerufen, drei Pakete bestätigt. Frist 06.12. nur Drittquelle; Einzelaktion und Formular offen.",
+      "organizer": "EAT SMARTER",
+      "terms_url": "https://eatsmarter.de/gewinnspiele",
+      "category": "form_unverified"
+    },
+    {
+      "id": "eatsmarter-suedtirol-2026",
+      "title": "EAT SMARTER – drei Apfelpakete à 50 Euro",
+      "url": "https://eatsmarter.de/gewinnspiele",
+      "reason": "Offizielle Übersicht am 28.11.2026 abgerufen, Preise bestätigt. Frist 29.11. nur Drittquelle; Einzelaktion und Formular offen.",
+      "organizer": "EAT SMARTER",
+      "terms_url": "https://eatsmarter.de/gewinnspiele",
+      "category": "form_unverified"
     }
   ],
   "blacklist": [],
