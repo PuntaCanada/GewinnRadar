@@ -1036,6 +1036,27 @@
         "evidence_url": "https://www.radiogong.de/08_PROGRAMM/segmueller-weihnachten-shopping/tnbs_segmueller.pdf",
         "summary": "Originalformular mit Pflichtfeldern, Aktionszeitraum, Gewinn und Datenschutzbestimmungen eingesehen."
       }
+    },
+    {
+      "id": "roastmarket-sage-november-2026",
+      "organizer": "Roast Market GmbH",
+      "title": "roastmarket – Siebträgermaschine gewinnen",
+      "prize": "Sage the Barista Express Neo, 879,90 Euro",
+      "url": "https://www.roastmarket.de/newsletter-gewinnspiel",
+      "terms_url": "https://www.roastmarket.de/newsletter-gewinnspiel",
+      "privacy_url": "https://www.roastmarket.de/datenschutzerklaerung",
+      "ends_at": "2026-12-01T00:00:00+01:00",
+      "reviewed_on": "2026-11-28",
+      "participation_type": "web_form",
+      "required_data": "E-Mail, Newsletter-Einwilligung, Bestätigung per E-Mail; ab 18, DE/AT/NL.",
+      "marketing_requirements": "Newsletter verpflichtend, keine Kaufpflicht. Datenschutzerklärung beschreibt Newsletter-Tracking, IP und Anmeldezeit; Widerruf möglich.",
+      "note": "Originalseite mit E-Mail-Feld und Teilnahmebutton, Bedingungen, Impressum und Datenschutz am 28.11.2026 abgerufen. Startdatum nicht ausdrücklich festgestellt; Auslosung 01.12., Antwortfrist 7 Tage. Keine Teilnahme durchgeführt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-11-28",
+        "evidence_url": "https://www.roastmarket.de/newsletter-gewinnspiel",
+        "summary": "Aktionsformular, Gewinn, Frist, Bedingungen und Datenschutzabschnitte 14–16 eingesehen."
+      }
     }
   ],
   "preview": [
