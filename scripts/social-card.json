@@ -1,0 +1,14 @@
+{
+  "slug": "gewinnradar",
+  "name": "GewinnRadar",
+  "headline": "Gewinnspiele entdecken.\nKostenlos teilnehmen.",
+  "subtitle": "Originalquellen · Fristen · Adventskalender",
+  "bg": "#16523f",
+  "accent": "#b7e6ca",
+  "mark": "GR",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html"
+  ]
+}
