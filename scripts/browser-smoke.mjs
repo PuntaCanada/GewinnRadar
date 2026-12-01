@@ -31,6 +31,8 @@ try{
     const page=await ctx.newPage();
     await page.clock.setFixedTime(new Date(isoDate+'T12:00:00Z'));
     await page.goto(base+'/');
+    await page.emulateMedia({reducedMotion:'reduce'});const back=page.locator('.back-to-top');await back.waitFor({state:'hidden'});await page.evaluate(()=>{document.body.style.minHeight=(innerHeight+1000)+'px';scrollTo({top:399,behavior:'instant'})});assert.equal(await back.isVisible(),false);await page.evaluate(()=>scrollTo({top:400,behavior:'instant'}));await back.waitFor({state:'visible'});await back.click();await page.waitForFunction(()=>scrollY===0);await back.waitFor({state:'hidden'});await page.evaluate(()=>document.body.style.removeProperty('min-height'));
+
     await page.locator('#adventAllDetails > summary').waitFor();
     await page.waitForFunction(()=>document.querySelector('#adventAllDetails')?.dataset.adventInitialized==='1');
     assert.equal(await page.locator('#adventAllDetails').evaluate(el=>el.open),seasonOpen,'Advent auto disclosure on '+isoDate);

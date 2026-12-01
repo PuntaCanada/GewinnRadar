@@ -74,3 +74,5 @@ html{scroll-behavior:smooth}.back-to-top{position:fixed;right:18px;bottom:18px;z
 /* Compact desktop catalog; keep Advent day grids and senior mode full width. */
 @media(min-width:900px){body:not(.senior) #editorialLive{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}body:not(.senior) #editorialLive>.game{padding:20px}body:not(.senior) #editorialLive .action{gap:10px}body:not(.senior) #editorialLive .action>*{max-width:100%;white-space:normal}}
 #editorialLive .game h3{line-height:1.35;overflow-wrap:anywhere}.guest-filter{min-height:44px}.back-to-top{bottom:max(18px,env(safe-area-inset-bottom))}@media(max-width:600px){.back-to-top{bottom:max(10px,env(safe-area-inset-bottom))}}
+
+.back-to-top[hidden]{display:none}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
