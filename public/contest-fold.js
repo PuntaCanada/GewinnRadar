@@ -25,7 +25,7 @@ export function attachFold(card,g,state,change){
  const title=document.createElement('button');
  title.type='button';title.className='contest-fold-title';
  title.setAttribute('aria-expanded',String(state==='open'));
- title.textContent=(state==='open'?'▾ ':'▸ ')+g.organizer+' – '+g.title+(state==='permanent'?' · dauerhaft eingeklappt':state==='today'?' · heute eingeklappt':'');
+ title.textContent=(state==='open'?'▾ ':'▸ ')+g.organizer+' – '+g.title+(state==='permanent'?' · dauerhaft eingeklappt':state==='today'?' · heute eingeklappt':state==='done'?' · heute erledigt ✓':'');
  title.addEventListener('click',()=>change(state==='open'?'today':'open'));
  const body=document.createElement('div');body.className='contest-fold-body';
  while(card.firstChild)body.append(card.firstChild);
