@@ -885,6 +885,27 @@
         "checked_on": "2026-12-01",
         "evidence_url": "https://www.coppenrath-wiese.de/adventskalender-gewinnspiel.aspx"
       }
+    },
+    {
+      "id": "lotto-berlin-advent-2026",
+      "organizer": "LOTTO Berlin",
+      "title": "LOTTO Berlin – Online-Adventskalender",
+      "url": "https://www.lotto-berlin.de/Adventskalender",
+      "terms_url": "https://www.lotto-berlin.de/Adventskalender",
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-24",
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Kundenkarte oder Online-Kundenkonto erforderlich; Teilnahme ab 18. Konkrete Tagesbedingungen prüfen.",
+      "note": "Online-Adventskalender, nicht das kostenpflichtige Rubbellos. Kein Spieleinsatz für die Kalenderteilnahme als solcher nachgewiesen; keine kostenpflichtige Teilnahme empfehlen.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-01",
+        "evidence_url": "https://www.lotto-berlin.de/Adventskalender"
+      }
     }
   ],
   "review_candidates": [
