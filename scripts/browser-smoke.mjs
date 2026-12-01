@@ -139,47 +139,39 @@ try{
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'tracker has no mobile horizontal overflow');
     await ctx.close();
   }
-  // Combined December filters: verify real browser behavior on both viewport sizes.
+  // Automatic folding of today's marks on mobile and desktop.
   for(const width of [390,1280]){
     const ctx=await browser.newContext({viewport:{width,height:850},timezoneId:'Europe/Berlin',reducedMotion:'reduce'});
     const page=await ctx.newPage();
-    await page.clock.setFixedTime(new Date('2026-12-01T12:00:00Z'));
-    await page.goto(base+'/');
-    await page.locator('#adventToday .advent-card').first().waitFor();
-    await page.locator('#adventOnlyToday').check();
-    await page.locator('#adventOnlyOpen').check();
-    const first=page.locator('#adventToday .advent-card').first();
-    const initial=await page.locator('#adventToday .advent-card').count();
-    assert.ok(initial>0,'December 1 has calendars available under combined filters');
-    // The change handler replaces the entire card list synchronously; a Playwright
-    // locator.check() retries on detached nodes and may toggle multiple calendars.
-    await page.evaluate(()=>{const input=document.querySelector('#adventToday .advent-card .advent-day-cell input');input.focus();input.click()});
-    assert.equal(await page.evaluate(()=>document.activeElement?.id),'adventOnlyOpen','focus returns to open-only filter when marked card disappears');
-    assert.match(await page.locator('#adventMonthCount').innerText(),new RegExp('1 von '+adventFields+' Tagesfeldern'));
-    await page.reload();
-    assert.match(await page.locator('#adventMonthCount').innerText(),new RegExp('1 von '+adventFields+' Tagesfeldern'),'December 1 mark survives reload');
     await page.clock.setFixedTime(new Date('2026-12-02T12:00:00Z'));
-    await page.reload();
-    assert.match(await page.locator('#adventMonthCount').innerText(),new RegExp('1 von '+adventFields+' Tagesfeldern'),'December 2 retains previous-day progress');
-    await page.locator('#adventOnlyToday').check();
-    await page.locator('#adventOnlyOpen').check();
-    assert.ok(await page.locator('#adventToday .advent-card').count()<=adventCount,'December 2 combined filters stay within confirmed catalog');
-    await page.clock.setFixedTime(new Date('2026-12-24T12:00:00Z'));
-    await page.reload();
-    await page.locator('#adventOnlyToday').check();
-    await page.locator('#adventOnlyOpen').check();
-    assert.match(await page.locator('#adventTodayStatus').innerText(),/2026-12-24/);
-    await page.clock.setFixedTime(new Date('2026-12-25T12:00:00Z'));
-    await page.reload();
-    // Outside Dec 1–24 the disclosure closes by default and the confirmed
-    // The confirmed catalog remains available as an archive.
-    assert.equal(await page.locator('#adventAllDetails').evaluate(el=>el.open),false,'post-season disclosure is closed');
-    await page.locator('#adventAllDetails summary').click();
-    assert.equal(await page.locator('#adventToday .advent-card').count(),adventCount,'post-season confirmed catalog remains browsable');
-    assert.match(await page.locator('#adventTodayStatus').innerText(),/Archiv:/);
-    assert.match(await page.locator('#adventToday .advent-card .pill').first().innerText(),/Dezember-Türchen beendet/);
-    assert.equal(await page.locator('#adventToday input[data-advent-day]').count(),0);
-    assert.match(await page.locator('#adventMonthCount').innerText(),new RegExp('1 von '+adventFields+' Tagesfeldern'),'post-season progress remains available');
+    await page.goto(base+'/');
+    const first=page.locator('#adventToday .advent-card').first();
+    await first.waitFor();
+    const id=await first.getAttribute('data-fold-id');
+    const card=page.locator('#adventToday [data-fold-id="'+id+'"]');
+    await card.locator('.advent-day-cell input').nth(0).check();
+    assert.equal(await card.getAttribute('data-fold-state'),'open','past mark does not collapse');
+    await card.locator('.advent-day-cell input').nth(1).click();
+    assert.equal(await card.getAttribute('data-fold-state'),'done');
+    assert.equal(await card.locator('.contest-fold-body').isVisible(),false);
+    assert.equal(await card.locator('.contest-fold-title').getAttribute('aria-expanded'),'false');
+    assert.equal(await card.locator('.contest-fold-title').evaluate(el=>document.activeElement===el),true);
+    assert.equal(await page.locator('#adventToday .advent-card').last().getAttribute('data-fold-id'),id);
+    await page.reload();await card.waitFor();
+    assert.equal(await card.getAttribute('data-fold-state'),'done');
+    await card.locator('.contest-fold-title').press('Enter');
+    assert.equal(await card.getAttribute('data-fold-state'),'open');
+    await card.locator('.advent-day-cell input').nth(1).click();
+    assert.equal(await card.getAttribute('data-fold-state'),'open','unmark keeps card open');
+    assert.equal(await card.locator('.advent-day-cell input').first().isChecked(),true);
+    await card.locator('input[data-advent-day]').click();
+    assert.equal(await card.getAttribute('data-fold-state'),'done','separate today checkbox also folds');
+    await page.clock.setFixedTime(new Date('2026-12-03T12:00:00Z'));
+    await page.reload();await card.waitFor();
+    assert.equal(await card.getAttribute('data-fold-state'),'open','next day reopens');
+    assert.equal(await card.locator('.advent-day-cell input').nth(1).isChecked(),true);
+    assert.equal(await card.locator('.advent-day-cell input').nth(2).isChecked(),false);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
     await ctx.close();
   }
   // Legacy hidden preferences remain visible and restorable.
