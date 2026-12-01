@@ -1,3 +1,12 @@
+
+// Mandatory social participation is never eligible for a public participation card.
+export function allowsDirectParticipation(g){
+ if(['social','instagram','instagram_tiktok','whatsapp_email','social_posts'].includes(g.participation_type||g.cadence))return false;
+ try{const u=new URL(g.url);if(/(^|\.)(instagram\.com|facebook\.com|tiktok\.com|linkedin\.com|whatsapp\.com)$/i.test(u.hostname))return false;if(/teilnahmebedingung|\/rechtliches\//i.test(u.pathname))return false;}catch{return false;}
+ const req=String(g.requirements||'');
+ if(/instagram|facebook|tiktok|linkedin|whatsapp|social.media/i.test(req)&&!/\b(oder|freiwillig|optional|zusätzliche)\b/i.test(req))return false;
+ return true;
+}
 // Advent 2026 is separate from regular prize draws and from D1.
 // Checkmarks are browser-local and isolated by calendar ID AND Berlin date.
 const DAY_PREFIX='gewinnradar:advent:completed:v1:';
@@ -44,7 +53,7 @@ export function dailyState(game,now=new Date()){
 export function todayAdventCalendars(data,now=new Date()){
  if(!data||data.schema_version!==1||!Array.isArray(data.confirmed))throw Error('Adventliste ungültig');
  const day=berlinDay(now);
- return data.confirmed.filter(g=>safeId(g.id)&&g.source_audit?.status==='confirmed'&&g.starts_on<=day&&g.ends_on>=day&&
+ return data.confirmed.filter(g=>allowsDirectParticipation(g)&&safeId(g.id)&&g.source_audit?.status==='confirmed'&&g.starts_on<=day&&g.ends_on>=day&&
   [g.url,g.terms_url].every(u=>{try{return new URL(u).protocol==='https:'}catch{return false}}))
   .map(g=>({...g,today_state:dailyState(g,now)}));
 }
