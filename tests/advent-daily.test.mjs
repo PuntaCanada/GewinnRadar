@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
+import {allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
 const data=JSON.parse(readFileSync(new URL('./fixtures/advent-november-2026.json',import.meta.url),'utf8'));
 const at=(s)=>new Date(s);
 test('2026 verified Advent sources are distinct from old candidates and uncertain sources',()=>{
@@ -31,7 +31,7 @@ test('2026 verified Advent sources are distinct from old candidates and uncertai
  assert.ok(data.confirmed.every(g=>new URL(g.url).protocol==='https:'&&new URL(g.terms_url).protocol==='https:'));
  assert.ok(!data.confirmed.some(g=>g.id==='kaufland-advent-2026'));
  assert.equal(todayAdventCalendars(data,at('2026-11-30T12:00:00+01:00')).length,0);
- assert.equal(todayAdventCalendars(data,at('2026-12-01T10:00:00+01:00')).length,56);
+ assert.equal(todayAdventCalendars(data,at('2026-12-01T10:00:00+01:00')).length,data.confirmed.filter(allowsDirectParticipation).length);
  assert.equal(todayAdventCalendars(data,at('2026-12-25T10:00:00+01:00')).length,0);
 });
 test('Advent 2026 cannot silently double-count a source or promote unverified old-year material',()=>{
@@ -109,6 +109,8 @@ test('current Advent catalog separates candidates from verified sources',()=>{
   assert.ok(!g.id.endsWith('2025'));
   for(const url of [g.url,g.terms_url,g.source_audit.evidence_url])assert.equal(new URL(url).protocol,'https:');
  }
- assert.equal(todayAdventCalendars(current,at('2026-12-01T10:00:00+01:00')).length,current.confirmed.length);
+ assert.equal(todayAdventCalendars(current,at('2026-12-01T10:00:00+01:00')).length,current.confirmed.filter(allowsDirectParticipation).length);
  assert.equal(todayAdventCalendars(current,at('2026-12-25T10:00:00+01:00')).length,0);
 });
+
+test('current calendar includes requested sources and excludes mandatory social entries',()=>{const current=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));const visible=todayAdventCalendars(current,at('2026-12-01T12:00:00+01:00'));for(const id of ['lotto-berlin-advent-2026','holidaycheck-advent-2026','coppenrath-wiese-advent-2026','infra-fuerth-advent-2026'])assert.ok(visible.some(g=>g.id===id),id);for(const id of ['joska-advent-2026','babor-advent-2026','adac-instagram-advent-2026'])assert.ok(!visible.some(g=>g.id===id),id);});

@@ -45,7 +45,13 @@ export function auditResearch(entries){
  }
  return {ok:errors.length===0,total:entries.length,candidates:entries.filter(e=>e.state==='candidate').length,excluded:entries.filter(e=>e.state==='excluded').length,errors};
 }
+export function directResearchEligible(entry){
+ if(entry.cadence==='social_posts')return false;
+ try{const u=new URL(entry.url);if(/(^|\.)(instagram\.com|facebook\.com|tiktok\.com|linkedin\.com|whatsapp\.com)$/i.test(u.hostname)||/teilnahmebedingung|\/rechtliches\//i.test(u.pathname))return false;}catch{return false;}
+ return true;
+}
 export function eligibleToday(entry,today){
+ if(!directResearchEligible(entry))return false;
  if(!/^\d{4}-\d\d-\d\d$/.test(today)||entry.state!=='candidate'||entry.privacy_tier==='blocked'||today<entry.starts_on||today>entry.ends_on)return false;
  if(entry.cadence==='specific_dates')return entry.eligible_dates.includes(Number(today.slice(-2)));
  return true;
