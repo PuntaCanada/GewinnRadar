@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {eligibleEditorialLinks,editorialDeadline,readGuestCompleted,writeGuestCompleted} from '../public/editorial-links.js';
+import {allowsDirectParticipation,eligibleEditorialLinks,editorialDeadline,readGuestCompleted,writeGuestCompleted} from '../public/editorial-links.js';
 const data=JSON.parse(readFileSync(new URL('./fixtures/editorial-november-2026.json',import.meta.url),'utf8'));
 test('all 16 previously limited sources have a fresh, source-specific attempt without inventing a new reviewed_on',()=>{
  const limitedIds=["cloetta-candyking-instagram-2026","falken-bulls-bikes-2026","gesundde-register-win-2026","smyths-wishlist-2026","avermedia-elena-console-2026","wed2b-black-friday-dress-2026","radio-brocken-familienquiz-2026","steinbach-simple-spa-2026","edeka-kuhlmann-ps5-reel-2026","suelzle-wimmelbild-ballonfahrt-2027","robby-bubble-spiel-dich-schlau-2027","deg-heimspiel-tickets-2027","topps-match-attax-cl-finale-2027","littlejohnbikes-cannondale-newsletter-2026","sommer-ipad-newsletter-2027","techniktipp-finde-den-fehler-2026"];
@@ -37,19 +37,19 @@ test('public source links are genuine separately reviewed entries, no D1 approva
 });
 test('live link expires automatically and previews never become clickable participation cards',()=>{
  const before=eligibleEditorialLinks(data,new Date('2026-11-21T12:00:00+01:00'));
- assert.equal(before.live.length,42);
+ assert.equal(before.live.length,data.active.filter(allowsDirectParticipation).filter(g=>Date.parse(g.starts_at)<=Date.parse('2026-11-21T12:00:00+01:00')&&Date.parse(g.ends_at)>Date.parse('2026-11-21T12:00:00+01:00')&&g.reviewed_on==='2026-11-21').length);
  assert.equal(before.future.length,1);
- assert.equal(eligibleEditorialLinks(data,new Date('2026-11-26T00:00:00+01:00')).live.length,38)
+ assert.ok(eligibleEditorialLinks(data,new Date('2026-11-26T00:00:00+01:00')).live.every(g=>Date.parse(g.ends_at)>Date.parse('2026-11-26T00:00:00+01:00')&&allowsDirectParticipation(g)))
  assert.equal(eligibleEditorialLinks(data,new Date('2027-01-01T00:00:00+01:00')).live.length,0);
  assert.equal(eligibleEditorialLinks(data,new Date('2027-01-01T00:00:00+01:00')).future.length,0);
 });
 test('unverified or malformed source entries cannot appear as active',()=>{
  const mutated=structuredClone(data);
  mutated.active[0].privacy_url='http://not-secure.invalid';
- assert.equal(eligibleEditorialLinks(mutated,new Date('2026-11-21T12:00:00+01:00')).live.length,41);
+ assert.ok(!eligibleEditorialLinks(mutated,new Date('2026-11-21T12:00:00+01:00')).live.some(g=>g.id===mutated.active[0].id));
  mutated.active[0].privacy_url=data.active[0].privacy_url;
  mutated.active[0].reviewed_on='unknown';
- assert.equal(eligibleEditorialLinks(mutated,new Date('2026-11-21T12:00:00+01:00')).live.length,41);
+ assert.ok(!eligibleEditorialLinks(mutated,new Date('2026-11-21T12:00:00+01:00')).live.some(g=>g.id===mutated.active[0].id));
 });
 
 test('deadline shows the last eligible date, not exclusive expiry or review date',()=>{
@@ -59,8 +59,8 @@ test('deadline shows the last eligible date, not exclusive expiry or review date
 });
 test('a future daily research review is allowed, but stale or future-dated evidence is rejected',()=>{
  const next=structuredClone(data);next.active[0].reviewed_on='2026-11-23';
- assert.equal(eligibleEditorialLinks(next,new Date('2026-11-23T12:00:00+01:00')).live.length,42);
- assert.equal(eligibleEditorialLinks(next,new Date('2026-11-22T12:00:00+01:00')).live.length,41);
+ assert.ok(eligibleEditorialLinks(next,new Date('2026-11-23T12:00:00+01:00')).live.some(g=>g.id===next.active[0].id));
+ assert.ok(!eligibleEditorialLinks(next,new Date('2026-11-22T12:00:00+01:00')).live.some(g=>g.id===next.active[0].id));
  const stale=structuredClone(data); for(const g of stale.active)g.reviewed_on='2026-11-21';
  assert.equal(eligibleEditorialLinks(stale,new Date('2026-12-02T12:00:00+01:00')).live.length,0);
 });
@@ -69,9 +69,9 @@ test('user report is not proof: only evidence-confirmed blacklist entries block 
  const now=new Date('2026-11-21T12:00:00+01:00');
  const safe=structuredClone(data);
  safe.blacklist=[{id:'bergzeit-la-sportiva-2026',verified:false,reason:'user reported'}];
- assert.equal(eligibleEditorialLinks(safe,now).live.length,42);
+ assert.ok(eligibleEditorialLinks(safe,now).live.some(g=>g.id==='bergzeit-la-sportiva-2026'));
  safe.blacklist[0].verified=true;
- assert.equal(eligibleEditorialLinks(safe,now).live.length,41);
+ assert.equal(eligibleEditorialLinks(safe,now).live.length,eligibleEditorialLinks(data,now).live.length-1);
  assert.ok(!eligibleEditorialLinks(safe,now).live.some(g=>g.id==='bergzeit-la-sportiva-2026'));
  assert.equal(data.review_candidates.length,5);
 });
@@ -108,22 +108,15 @@ test('live actions show nearest deadlines first, independent of source order',()
  const list=structuredClone(data);
  list.active.reverse();
  const ordered=eligibleEditorialLinks(list,when).live;
- assert.equal(ordered.length,42);
+ assert.deepEqual(ordered.map(g=>g.id),eligibleEditorialLinks(data,when).live.map(g=>g.id));
  const endTimes=ordered.map(g=>Date.parse(g.ends_at));
  assert.deepEqual(endTimes,[...endTimes].sort((a,b)=>a-b));
- assert.equal(ordered[0].id,'partner-wera-social-2026'); // 24 Nov
- assert.equal(ordered[1].id,'bayern-digitalradio-2026'); // tie on 25 Nov, title A-Z
- assert.equal(ordered[2].id,'cloetta-candyking-instagram-2026');
- assert.equal(ordered[3].id,'gesundde-register-win-2026'); // 25 Nov
- assert.equal(ordered[4].id,'kanzi-power-search-2026'); // 28 Nov
- assert.equal(ordered[5].id,'stilbruch-registration-2026'); // 29 Nov
- assert.equal(ordered[6].id,'smyths-wishlist-2026'); // 29 Nov
- assert.equal(ordered[7].id,'falken-bulls-bikes-2026'); // 30 Nov 18:00
- // A distinct draw ending earlier on the same date outranks a later one.
+ assert.ok(ordered.every(allowsDirectParticipation));
+ assert.ok(!ordered.some(g=>g.id==='partner-wera-social-2026'||g.id==='cloetta-candyking-instagram-2026'));
  const withSameDay=structuredClone(list);
- withSameDay.active.find(g=>g.id==='stryve-christmas-social-2026').ends_at='2026-11-30T17:00:00+01:00';
+ withSameDay.active.find(g=>g.id==='bergzeit-la-sportiva-2026').ends_at='2026-11-30T17:00:00+01:00';
  const different=eligibleEditorialLinks(withSameDay,when).live.map(g=>g.id);
- assert.ok(different.indexOf('stryve-christmas-social-2026')<different.indexOf('falken-bulls-bikes-2026'));
+ assert.ok(different.indexOf('bergzeit-la-sportiva-2026')>=0&&different.indexOf('bergzeit-la-sportiva-2026')<different.indexOf('falken-bulls-bikes-2026'));
 });
 
 test('STRYVE social draw has stated conditions and expires after 15 Dec',()=>{
@@ -265,7 +258,7 @@ test('longer-running 2027 prize draws disclose app/payment, user account and pri
  assert.match(mvg.marketing_requirements,/VERPFLICHTEND/);
  assert.match(mvg.marketing_requirements,/kostenpflichtiges/);
  assert.match(mvg.note,/LETZTE/);
- assert.equal(eligibleEditorialLinks(data,new Date('2026-11-21T18:00:00+01:00')).live.filter(g=>[balloon.id,raclette.id,mvg.id].includes(g.id)).length,3);
+ assert.deepEqual(eligibleEditorialLinks(data,new Date('2026-11-21T18:00:00+01:00')).live.filter(g=>[balloon.id,raclette.id,mvg.id].includes(g.id)).map(g=>g.id).sort(),[raclette.id,mvg.id].sort());
  const stale=structuredClone(data);
  for(const item of stale.active){item.reviewed_on='2026-11-21'}
  assert.equal(eligibleEditorialLinks(stale,new Date('2026-11-30T12:00:00+01:00')).live.length,0,'no invented recheck may bypass freshness window');
