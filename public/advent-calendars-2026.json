@@ -70,7 +70,7 @@
       "id": "wdr3-advent-2026",
       "organizer": "WDR 3",
       "title": "WDR 3 – tägliches Musikrätsel",
-      "url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/teilnahmebedingungen-adventskalender-102.html",
+      "url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/uebersicht-adventskalender-100.html",
       "terms_url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/teilnahmebedingungen-adventskalender-102.html",
       "starts_on": "2026-12-01",
       "ends_on": "2026-12-24",
@@ -83,7 +83,7 @@
       "note": "Originalseite nennt tägliches Radiospiel, aber KEINE verbindliche Tages-Uhrzeit; täglich Veranstalterhinweise kontrollieren. Ein Gewinn pro Person, daher keine 24 garantierten Gewinnchancen pro bereits gewonnenem Hörer.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
+        "checked_on": "2026-12-01",
         "evidence_url": "https://www1.wdr.de/radio/wdr3/schwerpunkte/wdr3-weihnacht/teilnahmebedingungen-adventskalender-102.html"
       }
     },
@@ -367,7 +367,7 @@
       "id": "outside-stories-advent-2026",
       "organizer": "OUTSIDEstories UG",
       "title": "OUTSIDEstories – tägliche Outdoor-Gewinnspiele",
-      "url": "https://outside-stories.de/teilnahmebedingungen-adventskalender-2026",
+      "url": "https://outside-stories.de/der-grosse-outdoor-adventskalender-2025",
       "terms_url": "https://outside-stories.de/teilnahmebedingungen-adventskalender-2026",
       "daily_deadline": {
         "type": "per_post",
@@ -378,7 +378,7 @@
       "note": "Pro Tag eigener Preis und Auslosung. Teilnahmeweg und Tagesfrist je Original-Türchen kontrollieren; Social-Media-Nutzernamen/Teilnahmehandlungen können öffentlich gezeigt werden.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
+        "checked_on": "2026-12-01",
         "evidence_url": "https://outside-stories.de/teilnahmebedingungen-adventskalender-2026"
       },
       "starts_on": "2026-12-01",
@@ -419,7 +419,7 @@
       "id": "draco-advent-2026",
       "organizer": "DRACO / Dr. Ausbüttel",
       "title": "DRACO – vier kostenlose Gesundheitsberufe-Türchen",
-      "url": "https://www.draco.de/service/teilnahmebedingungen-adventskalender-2026/",
+      "url": "https://www.draco.de/adventskalender/",
       "terms_url": "https://www.draco.de/service/teilnahmebedingungen-adventskalender-2026/",
       "participation_days": [
         1,
@@ -436,7 +436,7 @@
       "note": "NUR VIER VERLOSUNGSTAGE: 01., 06., 18., 24.12., jeweils 00:00–23:59. Nicht für alle Privatpersonen – Tätigkeit im Gesundheitsbereich zwingend erforderlich.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-21",
+        "checked_on": "2026-12-01",
         "evidence_url": "https://www.draco.de/service/teilnahmebedingungen-adventskalender-2026/"
       },
       "starts_on": "2026-12-01",
@@ -574,7 +574,7 @@
       "id": "livento-advent-2026",
       "organizer": "Livento Bildungsinstitut",
       "title": "Livento – 24 Pflegequiz-Türchen für Abschlussziehung",
-      "url": "https://livento-bildung.de/adventskalender-teilnahmebedingungen/",
+      "url": "https://livento-bildung.de/adventskalender/",
       "terms_url": "https://livento-bildung.de/adventskalender-teilnahmebedingungen/",
       "daily_deadline": {
         "type": "same_day",
@@ -585,7 +585,7 @@
       "note": "KEINE täglichen Preisziehungen: täglich Lichtpunkte sammeln, die Etappen für eine gemeinsame Auslosung von 146 Kurs-/Weiterbildungsgewinnen am 07.01.2027 freischalten. Vorab-Registrierung bis 30.11. mit 3 Bonuspunkten; Gutscheine sind teils Rabatt auf zahlungspflichtige Kurse.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-22",
+        "checked_on": "2026-12-01",
         "evidence_url": "https://livento-bildung.de/adventskalender-teilnahmebedingungen/"
       },
       "starts_on": "2026-12-01",
@@ -828,7 +828,7 @@
       "id": "alpin-bergquiz-advent-2026",
       "organizer": "ALPIN / Olympia-Verlag GmbH",
       "title": "ALPIN Adventskalender – Bergsport-Quiz",
-      "url": "https://www.alpin.de/home/adventskalender/41142/artikel_das-sind-die-spielregeln-und-teilnahmebedingungen.html",
+      "url": "https://www.alpin.de/home/adventskalender/64814/artikel_alpin-adventskalender_2026__preise_im_gesamtwert_von_ueber_6_500_euro_gewinnen__.html",
       "terms_url": "https://www.alpin.de/home/adventskalender/41142/artikel_das-sind-die-spielregeln-und-teilnahmebedingungen.html",
       "starts_on": "2026-12-01",
       "ends_on": "2026-12-24",
@@ -840,7 +840,7 @@
       "note": "Tagesverlosungen vom 1. bis 23.12.; am 24.12. Hauptpreis unter den 1.000 Punktbesten. Für die Gesamtwertung immer dieselben Daten verwenden. Hier sind die offiziellen Regeln verlinkt; einzelne Preise und Tagesfristen am Türchen prüfen.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-24",
+        "checked_on": "2026-12-01",
         "evidence_url": "https://www.alpin.de/home/adventskalender/41142/artikel_das-sind-die-spielregeln-und-teilnahmebedingungen.html"
       }
     },
