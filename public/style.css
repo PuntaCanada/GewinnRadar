@@ -78,3 +78,5 @@ html{scroll-behavior:smooth}.back-to-top{position:fixed;right:18px;bottom:18px;z
 .back-to-top[hidden]{display:none}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .contest-fold-title{display:block;width:100%;text-align:left;min-height:44px;padding:10px 12px;border:1px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:inherit;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.contest-fold-title:focus-visible{outline:3px solid #ffb000;outline-offset:3px}.contest-fold-body[hidden]{display:none!important}.game[data-fold-state="today"],.game[data-fold-state="permanent"]{padding:5px;min-height:0;align-self:start;grid-column:1/-1}.contest-fold-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.contest-fold-actions button{min-height:44px}.game[data-fold-state="permanent"] .contest-fold-title{font-weight:500}
+
+.game[data-fold-state="done"]{padding:5px;min-height:0;align-self:start;grid-column:1/-1}
