@@ -1,3 +1,4 @@
+import {readFold,writeFold,foldOrder,attachFold,focusFold,foldDay} from './contest-fold.js';
 
 // Mandatory social participation is never eligible for a public participation card.
 export function allowsDirectParticipation(g){
@@ -91,7 +92,7 @@ function updateGuestProgress(){
   const card=input.closest('.game');
   if(card){
    card.classList.toggle('joined-completed',input.checked);
-   card.classList.toggle('hidden',hideDone&&input.checked);
+   card.classList.toggle('hidden',hideDone&&input.checked&&card.dataset.foldState==='open');
   }
  }
 }
@@ -127,7 +128,8 @@ export function renderEditorialLinks(data,now=new Date()){
  document.dispatchEvent(new Event('editorialLinksUpdated'));
  liveRoot.replaceChildren();futureRoot.replaceChildren();
  $('editorialCount').textContent=live.length+' recherchierte Originalaktion'+(live.length===1?'':'en')+' · '+live.filter(g=>g.source_audit?.status==='confirmed').length+' anhand der Bedingungen bestätigt';
- for(const g of live){
+ const state=g=>readFold(guestStorage(),'editorial',g.id,now);
+ for(const g of foldOrder(live,state)){
   const card=line('article',null,'game');
   const type=g.participation_type||'web_form';
   const kinds={web_form:'Onlineformular',external_form:'Externes Formular – noch selbst prüfen',instagram:'Instagram-Konto erforderlich',social:'Facebook oder Instagram erforderlich',whatsapp_email:'WhatsApp-Kanal + eigene E-Mail',instagram_tiktok:'Instagram oder TikTok erforderlich',newsletter:'Werbe-Newsletter verpflichtend',offline_qr:'QR-Code im Geschäft erforderlich',email_photo:'Eigenes Foto und E-Mail erforderlich',postal_newsletter:'Postkarte oder Newsletter + Code',email:'Eigene E-Mail erforderlich',app_account:'App und neues Konto erforderlich',account:'Kostenloses Kundenkonto erforderlich'};
@@ -158,7 +160,8 @@ export function renderEditorialLinks(data,now=new Date()){
   });
   card.append(joinedLabel);
   const report=outbound('Problem oder Betrugsverdacht melden','/melden/?id='+encodeURIComponent(g.id));
-  report.className='small';card.append(report);liveRoot.append(card);
+  report.className='small';card.append(report);
+  attachFold(card,g,state(g),next=>{if(!writeFold(guestStorage(),'editorial',g.id,next,now)){const info=$('editorialStorageStatus');if(info)info.textContent='Lokales Speichern blockiert.';}renderEditorialLinks(data,new Date());focusFold(liveRoot,g.id);});liveRoot.append(card);
  }
  updateGuestProgress();
  if(!live.length)liveRoot.append(line('p','Derzeit kein noch laufender, separat geprüfter Direktlink. Neue Aktionen werden nach Einzelprüfung ergänzt.','small'));
@@ -209,5 +212,6 @@ if(typeof document!=='undefined'&&$('editorialLive')){
  restoreEditorialFilter();
  $('editorialOnlyOpen')?.addEventListener('change',persistEditorialFilter);
  loadEditorialLinks();
+ let day=foldDay();setInterval(()=>{const next=foldDay();if(day!==next){day=next;loadEditorialLinks();}},60000);
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')loadEditorialLinks()});
 }
