@@ -1,3 +1,12 @@
+
+// Mandatory social participation is never eligible for a public participation card.
+export function allowsDirectParticipation(g){
+ if(['social','instagram','instagram_tiktok','whatsapp_email','social_posts'].includes(g.participation_type||g.cadence))return false;
+ try{const u=new URL(g.url);if(/(^|\.)(instagram\.com|facebook\.com|tiktok\.com|linkedin\.com|whatsapp\.com)$/i.test(u.hostname))return false;if(/teilnahmebedingung|\/rechtliches\//i.test(u.pathname))return false;}catch{return false;}
+ const req=String(g.requirements||'');
+ if(/instagram|facebook|tiktok|linkedin|whatsapp|social.media/i.test(req)&&!/\b(oder|freiwillig|optional|zusätzliche)\b/i.test(req))return false;
+ return true;
+}
 // Public, independently source-reviewed outbound links; separate from D1's
 // account-based publication gate, favorites, reminders and participation.
 const $=id=>document.getElementById(id);
@@ -99,7 +108,7 @@ export function eligibleEditorialLinks(data,now=new Date()){
  const blocked=new Set(Array.isArray(data.blacklist)?data.blacklist.filter(b=>b&&b.verified===true).flatMap(b=>[b.id,b.url].filter(Boolean)):[]);
  const live=data.active.filter(g=>{
   const start=Date.parse(g.starts_at),end=Date.parse(g.ends_at);
-  return !blocked.has(g.id)&&!blocked.has(g.url)&&Number.isFinite(start)&&Number.isFinite(end)&&start<=now.getTime()&&now.getTime()<end&&
+  return allowsDirectParticipation(g)&&!blocked.has(g.id)&&!blocked.has(g.url)&&Number.isFinite(start)&&Number.isFinite(end)&&start<=now.getTime()&&now.getTime()<end&&
     /^\d{4}-\d{2}-\d{2}$/.test(g.reviewed_on)&&
     Date.parse(g.reviewed_on+'T00:00:00Z')<=now.getTime()&&
     now.getTime()-Date.parse(g.reviewed_on+'T00:00:00Z')<=8*86400000&&
