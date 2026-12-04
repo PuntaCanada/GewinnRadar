@@ -91,6 +91,13 @@ export function todayAdventCalendars(data,now=new Date()){
 export function operatorApprovedSources(data){
  return (data.confirmed||[]).filter(g=>g.operator_approved===true&&g.source_audit?.status==='operator_approved'&&safeId(g.id)&&allowsDirectParticipation(g)&&[g.url,g.terms_url].every(u=>{try{return new URL(u).protocol==='https:'}catch{return false}}));
 }
+// Personal checklist dates do not establish verified organizer deadlines.
+export function adventChecklistSources(data){
+ return [...data.confirmed.filter(g=>allowsDirectParticipation(g)&&safeId(g.id)&&g.source_audit?.status==='confirmed'&&[g.url,g.terms_url].every(u=>{try{return new URL(u).protocol==='https:'}catch{return false}})),...operatorApprovedSources(data)];
+}
+export function checklistState(g,now=new Date()){
+ return g.source_audit?.status==='operator_approved'?(validDay(berlinDay(now))?'today':'outside'):dailyState(g,now);
+}
 const byId=id=>document.getElementById(id);
 function storage(){
  try{return window.localStorage}catch{return {getItem(){throw Error('disabled')},setItem(){throw Error('disabled')},removeItem(){throw Error('disabled')}}}
@@ -105,27 +112,28 @@ function paint(now=new Date()){
  const seasonEnded=day>'2026-12-24';
  const state=g=>adventFoldState(storage(),g.id,now);
  const completed=g=>isDec&&readDayDone(storage(),g.id,day);
- const eligible=cache.confirmed.filter(g=>allowsDirectParticipation(g)&&safeId(g.id)&&g.source_audit?.status==='confirmed'&&[g.url,g.terms_url].every(u=>{try{return new URL(u).protocol==='https:'}catch{return false}}));
+ const eligible=adventChecklistSources(cache);
  const visible=eligible.filter(g=>state(g)!=='permanent');
  const hiddenCount=eligible.length-visible.length;
  
  const hiddenInfo=byId('adventHiddenCount');
  if(hiddenInfo)hiddenInfo.textContent=hiddenCount+' Kalender dauerhaft eingeklappt · jederzeit wieder aufklappbar';
- const today=active.filter(g=>g.today_state==='today'&&state(g)!=='permanent'),done=today.filter(g=>readDayDone(storage(),g.id,day)).length;
- count.textContent=seasonEnded?eligible.length+' bestätigte Kalender im Adventarchiv 2026':isDec?done+' von '+today.length+' heute offenen Kalendern erledigt':'Bereits '+eligible.length+' bestätigte Kalender für Dezember 2026';
+ const today=eligible.map(g=>({...g,today_state:checklistState(g,now)})).filter(g=>g.today_state==='today'&&state(g)!=='permanent'),done=today.filter(g=>readDayDone(storage(),g.id,day)).length;
+ count.textContent=seasonEnded?eligible.length+' Kalender im Adventarchiv 2026':isDec?done+' von '+today.length+' heutigen Kalender-Checks erledigt':'Bereits '+eligible.length+' Kalender für Dezember 2026';
  const dates=Array.from({length:24},(_,i)=>'2026-12-'+String(i+1).padStart(2,'0'));
  const monthDone=visible.reduce((n,g)=>n+dates.filter(d=>readDayDone(storage(),g.id,d)).length,0);
  const monthCount=byId('adventMonthCount');if(monthCount)monthCount.textContent='Dein Dezember-Fortschritt: '+monthDone+' von '+(visible.length*24)+' Tagesfeldern markiert (dauerhaft eingeklappte Kalender nicht mitgezählt).';
  root.replaceChildren();
- for(const g of adventFoldOrder(eligible.map(g=>({...g,today_state:dailyState(g,now)})),state,completed)){
+ for(const g of adventFoldOrder(eligible.map(g=>({...g,today_state:checklistState(g,now)})),state,completed)){
   const folded=state(g);
   const doneMark=isDec&&readDayDone(storage(),g.id,day);
   if(isDec&&folded==='open'&&onlyToday&&g.today_state!=='today'&&!doneMark)continue;
   // Today's completed entries remain restorable even with the open-only filter.
   // The open-only filter no longer removes today's completed compact rows.
   const card=el('article',null,'game advent-card');
-  const tag=seasonEnded?'Adventarchiv · Dezember-Türchen beendet':g.today_state==='deadline-passed'?'Heutige Standardfrist vorbei':g.today_state==='not-open-yet'?'Heutiges Türchen noch nicht geöffnet':isDec?'Heute beim Veranstalter prüfen':'Bestätigt für Dezember 2026 · noch nicht offen';
-  card.append(el('span',tag,'pill'),el('h3',g.title),el('p',g.organizer+' · '+g.requirements));
+  const manual=g.source_audit?.status==='operator_approved';
+  const tag=manual?'Manuell freigegeben · Tagesangebot selbst prüfen':seasonEnded?'Adventarchiv · Dezember-Türchen beendet':g.today_state==='deadline-passed'?'Heutige Standardfrist vorbei':g.today_state==='not-open-yet'?'Heutiges Türchen noch nicht geöffnet':isDec?'Heute beim Veranstalter prüfen':'Bestätigt für Dezember 2026 · noch nicht offen';
+  card.append(el('span',tag,manual?'pill warn':'pill'),el('h3',g.title),el('p',g.organizer+' · '+g.requirements));
   const deadline=g.daily_deadline||{};
   let msg='Tagesfrist nicht unabhängig bestätigt – auf Originalseite prüfen';
   if(deadline.type==='next_day')msg='Tagesfrist laut Veranstalter in der Regel Folgetag '+deadline.time+' Uhr – am Türchen bestätigen';
@@ -133,13 +141,13 @@ function paint(now=new Date()){
   if(Array.isArray(g.participation_days))msg='Nur am '+g.participation_days.map(d=>String(d).padStart(2,'0')+'.12.').join(', ')+' · '+msg;
   card.append(el('p',msg,'meta'),el('p',g.note,'notes'));
   if(/newsletter|werbe|marketing/i.test(g.requirements+' '+g.note))card.append(el('p','Werbe-/Newsletter-Bedingungen im Hinweis unbedingt beachten.','notes'));
-  if(g.today_state==='outside'&&isDec)card.append(el('p','Heute keine Verlosung bei diesem Veranstalter.','meta'));
+  if(!manual&&g.today_state==='outside'&&isDec)card.append(el('p','Heute keine Verlosung bei diesem Veranstalter.','meta'));
 
-  const links=el('div',null,'action');links.append(link(seasonEnded?'Veranstalterseite ansehen':'Türchen beim Veranstalter öffnen',g.url),link('Regeln und Datenschutz prüfen',g.terms_url));card.append(links);
+  const links=el('div',null,'action');links.append(link(seasonEnded||manual?'Originalseite ansehen':'Türchen beim Veranstalter öffnen',g.url),link('Regeln und Datenschutz prüfen',g.terms_url));card.append(links);
   if(isDec&&g.today_state==='today'){
    const lab=el('label',null,'guest-checkrow');
    const input=document.createElement('input');input.type='checkbox';input.dataset.adventDay=g.id;input.checked=doneMark;
-   lab.append(input,el('span','Heute teilgenommen – nur auf diesem Gerät merken'));
+   lab.append(input,el('span',manual?'Heute geprüft / erledigt – nur auf diesem Gerät merken':'Heute teilgenommen – nur auf diesem Gerät merken'));
    input.addEventListener('change',()=>{
     if(!markAdventDay(storage(),g.id,day,input.checked))byId('adventStorageStatus').textContent='Lokales Speichern blockiert: Häkchen können beim Neuladen verloren gehen.';
     paint(new Date());
@@ -152,7 +160,7 @@ function paint(now=new Date()){
   const doneDays=dates.filter(d=>readDayDone(storage(),g.id,d)).length;
   const heading=el('p','Dein Dezember: '+doneDays+' von 24 Tagen markiert','advent-day-summary');
   const grid=el('div',null,'advent-day-grid');grid.setAttribute('role','group');grid.setAttribute('aria-label','Teilnahmetage für '+g.title);
-  for(const date of dates){const n=Number(date.slice(-2)),lab=el('label',null,'advent-day-cell'),check=document.createElement('input');check.type='checkbox';check.checked=readDayDone(storage(),g.id,date);check.setAttribute('aria-label',n+'. Dezember 2026: Teilnahme bei '+g.title+' markieren');lab.append(el('span',String(n).padStart(2,'0')),check);check.addEventListener('change',()=>{if(!markAdventDay(storage(),g.id,date,check.checked)){const warning=byId('adventStorageStatus');if(warning)warning.textContent='Lokales Speichern blockiert: Häkchen können beim Neuladen verloren gehen.';}paint(new Date());const refreshed=Array.from(root.querySelectorAll('.advent-card')).find(card=>card.querySelector('input[aria-label="'+check.getAttribute('aria-label')+'"]'));const next=refreshed?.querySelector('input[aria-label="'+check.getAttribute('aria-label')+'"]');if(next&&!next.closest('[hidden]'))next.focus({preventScroll:true});else focusFold(root,g.id)});grid.append(lab)}
+  for(const date of dates){const n=Number(date.slice(-2)),lab=el('label',null,'advent-day-cell'),check=document.createElement('input');check.type='checkbox';check.checked=readDayDone(storage(),g.id,date);check.setAttribute('aria-label',n+'. Dezember 2026: '+(manual?'Tagescheck bei ':'Teilnahme bei ')+g.title+' markieren');lab.append(el('span',String(n).padStart(2,'0')),check);check.addEventListener('change',()=>{if(!markAdventDay(storage(),g.id,date,check.checked)){const warning=byId('adventStorageStatus');if(warning)warning.textContent='Lokales Speichern blockiert: Häkchen können beim Neuladen verloren gehen.';}paint(new Date());const refreshed=Array.from(root.querySelectorAll('.advent-card')).find(card=>card.querySelector('input[aria-label="'+check.getAttribute('aria-label')+'"]'));const next=refreshed?.querySelector('input[aria-label="'+check.getAttribute('aria-label')+'"]');if(next&&!next.closest('[hidden]'))next.focus({preventScroll:true});else focusFold(root,g.id)});grid.append(lab)}
   card.append(heading,grid);
   attachFold(card,g,folded,next=>{const instant=new Date();const saved=writeFold(storage(),'advent',g.id,next,instant);const reopened=validDay(berlinDay(instant))?setAdventReopened(storage(),g.id,berlinDay(instant),next==='open'&&readDayDone(storage(),g.id,berlinDay(instant))):true;if(!saved||!reopened){const warning=byId('adventStorageStatus');if(warning)warning.textContent='Lokales Speichern blockiert.';}paint(new Date());focusFold(root,g.id);});
   root.append(card);
@@ -162,11 +170,7 @@ function paint(now=new Date()){
   root.append(el('p',filtered?'Keine Kalender mit diesen Filtern sichtbar. Entferne einen Filter, um weitere Kalender zu sehen.':isDec?'Für heute sind keine bestätigten Kalender verfügbar.':seasonEnded?'Im Adventarchiv sind keine bestätigten Kalender verfügbar.':'Die 2026er Tageskalender starten am 1. Dezember.','small'));
  }
  status.textContent=seasonEnded?'Archiv: Die Dezember-Tagesübersicht 2026 ist beendet. Abweichende Fristen für einzelne Aktionen stehen in den Teilnahmebedingungen.':isDec?'Heute: '+day+' (Europe/Berlin). Tagesangebote und Ausnahmen stets beim Veranstalter prüfen. Häkchen wechseln automatisch zum nächsten Tag.':'Vorschau: Noch keine heutige Teilnahme. 2025er Kalender und ungeprüfte Kandidaten werden nicht als bestätigt gezählt.';
- for(const g of operatorApprovedSources(cache)){
-  const card=el('article',null,'game advent-card');
-  card.append(el('span','Manuell freigegeben · Teilnahmebedingungen nicht vollständig geprüft','pill warn'),el('h3',g.title),el('p',g.requirements),el('p',g.note,'notes'),link('Originalseite ansehen',g.url));
-  root.append(card);
- }
+
  if(candidate){
   candidate.replaceChildren();
   for(const g of cache.review_candidates||[]){
