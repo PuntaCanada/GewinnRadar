@@ -88,6 +88,9 @@ export function todayAdventCalendars(data,now=new Date()){
   [g.url,g.terms_url].every(u=>{try{return new URL(u).protocol==='https:'}catch{return false}}))
   .map(g=>({...g,today_state:dailyState(g,now)}));
 }
+export function operatorApprovedSources(data){
+ return (data.confirmed||[]).filter(g=>g.operator_approved===true&&g.source_audit?.status==='operator_approved'&&safeId(g.id)&&allowsDirectParticipation(g)&&[g.url,g.terms_url].every(u=>{try{return new URL(u).protocol==='https:'}catch{return false}}));
+}
 const byId=id=>document.getElementById(id);
 function storage(){
  try{return window.localStorage}catch{return {getItem(){throw Error('disabled')},setItem(){throw Error('disabled')},removeItem(){throw Error('disabled')}}}
@@ -159,6 +162,11 @@ function paint(now=new Date()){
   root.append(el('p',filtered?'Keine Kalender mit diesen Filtern sichtbar. Entferne einen Filter, um weitere Kalender zu sehen.':isDec?'Für heute sind keine bestätigten Kalender verfügbar.':seasonEnded?'Im Adventarchiv sind keine bestätigten Kalender verfügbar.':'Die 2026er Tageskalender starten am 1. Dezember.','small'));
  }
  status.textContent=seasonEnded?'Archiv: Die Dezember-Tagesübersicht 2026 ist beendet. Abweichende Fristen für einzelne Aktionen stehen in den Teilnahmebedingungen.':isDec?'Heute: '+day+' (Europe/Berlin). Tagesangebote und Ausnahmen stets beim Veranstalter prüfen. Häkchen wechseln automatisch zum nächsten Tag.':'Vorschau: Noch keine heutige Teilnahme. 2025er Kalender und ungeprüfte Kandidaten werden nicht als bestätigt gezählt.';
+ for(const g of operatorApprovedSources(cache)){
+  const card=el('article',null,'game advent-card');
+  card.append(el('span','Manuell freigegeben · Teilnahmebedingungen nicht vollständig geprüft','pill warn'),el('h3',g.title),el('p',g.requirements),el('p',g.note,'notes'),link('Originalseite ansehen',g.url));
+  root.append(card);
+ }
  if(candidate){
   candidate.replaceChildren();
   for(const g of cache.review_candidates||[]){
