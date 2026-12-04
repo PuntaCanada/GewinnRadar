@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "reviewed_on": "2026-11-21",
-  "policy": "Nur ausdrücklich nachweisbare Veranstalter-Kalender 2026 als bestätigt. Die einzelnen Tages-Türchen müssen am jeweiligen Tag hinsichtlich Frist und Inhalt überprüft werden. Keine automatische Teilnahme, kein verstecktes Newsletter-Opt-in. Keine verpflichtende Social-Media-Teilnahme; reine Bedingungslinks sind keine Direktlinks.",
+  "policy": "Nur ausdrücklich nachweisbare Veranstalter-Kalender 2026 als bestätigt. Die einzelnen Tages-Türchen müssen am jeweiligen Tag hinsichtlich Frist und Inhalt überprüft werden. Keine automatische Teilnahme, kein verstecktes Newsletter-Opt-in. Keine verpflichtende Social-Media-Teilnahme; reine Bedingungslinks sind keine Direktlinks. Ausnahme: ausdrücklich vom Betreiber freigegebene Originalquellen werden mit source_audit.status operator_approved und sichtbarem Prüfungsvorbehalt gelistet; dies ist keine unabhängige Bestätigung der Teilnahmebedingungen oder Fristen.",
   "confirmed": [
     {
       "id": "t-online-advent-2026",
@@ -812,6 +812,72 @@
         "checked_on": "2026-12-01",
         "evidence_url": "https://www.lotto-berlin.de/Adventskalender"
       }
+    },
+    {
+      "id": "alternate-advent-2026",
+      "organizer": "ALTERNATE",
+      "title": "ALTERNATE – XXL Adventskalender 2026",
+      "url": "https://www.alternate.de/Adventskalender",
+      "terms_url": "https://www.alternate.de/Adventskalender",
+      "starts_on": null,
+      "ends_on": null,
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Teilnahmebedingungen, mögliche Kauf- und Marketingpflicht beim Veranstalter prüfen.",
+      "note": "Manuell vom Betreiber freigegeben, nicht vollständig unabhängig verifiziert. Original am 04.12.2026 geprüft: 31 Türchen, je sieben Tage geöffnet; Name, Adresse, Geburtsdatum und E-Mail laut Veranstalter. Konkretes Tagesformular, Alters-/Wohnsitzregeln, Kauf- und Marketingpflicht sowie gewinnspielspezifischer Datenschutz noch nicht vollständig verifiziert.",
+      "source_audit": {
+        "status": "operator_approved",
+        "checked_on": "2026-12-04",
+        "evidence_url": "https://www.alternate.de/Adventskalender"
+      },
+      "operator_approved": true
+    },
+    {
+      "id": "douglas-advent-2026",
+      "organizer": "Douglas",
+      "title": "Douglas – Beauty Card Adventskalender",
+      "url": "https://www.douglas.de/de/c/weihnachtswelt/digitaler-adventkalender/2424",
+      "terms_url": "https://www.douglas.de/de/c/weihnachtswelt/digitaler-adventkalender/2424",
+      "starts_on": null,
+      "ends_on": null,
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Beauty Card/Kundenkonto erforderlich; weitere Bedingungen beim Veranstalter prüfen.",
+      "note": "Manuell vom Betreiber freigegeben, nicht vollständig unabhängig verifiziert. Original am 04.12.2026 geprüft: 24 Gewinnchancen, Beauty Card/Kundenkonto erforderlich. Tagesformular, vollständige Bedingungen, Alters-/Wohnsitzregeln und Marketingpflicht noch nicht verifiziert.",
+      "source_audit": {
+        "status": "operator_approved",
+        "checked_on": "2026-12-04",
+        "evidence_url": "https://www.douglas.de/de/c/weihnachtswelt/digitaler-adventkalender/2424"
+      },
+      "operator_approved": true
+    },
+    {
+      "id": "camp-david-soccx-xmas-2026",
+      "organizer": "CAMP DAVID & SOCCX",
+      "title": "CAMP DAVID & SOCCX – Weihnachtsgewinnspiel",
+      "url": "https://www.campdavid-soccx.de/X-MAS/Gewinnspiel/",
+      "terms_url": "https://www.campdavid-soccx.de/X-MAS/Gewinnspiel/",
+      "starts_on": null,
+      "ends_on": null,
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Teilnahmebedingungen, mögliche Kauf- und Marketingpflicht beim Veranstalter prüfen.",
+      "note": "Manuell vom Betreiber freigegeben, nicht vollständig unabhängig verifiziert. Original am 04.12.2026 geprüft: offizielle Gewinnspielseite erreichbar, jedoch kein auslesbares Gewinnspielformular oder konkrete Bedingungen. Gewinn, Frist, Teilnahmeart, Kauf-/Marketingpflicht und Datenschutz offen. Keine bestätigte Adventskalendermechanik.",
+      "source_audit": {
+        "status": "operator_approved",
+        "checked_on": "2026-12-04",
+        "evidence_url": "https://www.campdavid-soccx.de/X-MAS/Gewinnspiel/"
+      },
+      "operator_approved": true
     }
   ],
   "review_candidates": [
