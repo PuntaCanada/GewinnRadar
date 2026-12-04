@@ -922,6 +922,28 @@
         "evidence_url": "https://live.brame-gamification.com/24442e35-d6c7-11f1-b10a-af241dc6c895/?lang=de"
       },
       "operator_approved": true
+    },
+    {
+      "id": "ndr-advent-2026",
+      "organizer": "NDR",
+      "title": "NDR – Adventskalender 2026",
+      "url": "https://www.ndr.de/ratgeber/weihnachten",
+      "terms_url": "https://www.ndr.de/ratgeber/weihnachten",
+      "starts_on": null,
+      "ends_on": null,
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Je Einzelaktion Quizfrage, Teilnahmebedingungen und Frist prüfen; einzelne Aktionen können Newsletter-Anmeldung erfordern.",
+      "note": "Manuell vom Betreiber freigegeben, nicht vollständig unabhängig verifiziert. Offizielle Übersicht am 04.12.2026 geprüft: Konzertkarten, Bücher und Weihnachtskugeln. Unterschiedliche Einzelaktionen; keine einheitliche Tagesfrist bestätigt. Bedingungen und Formulare der einzelnen Aktionen separat prüfen.",
+      "source_audit": {
+        "status": "operator_approved",
+        "checked_on": "2026-12-04",
+        "evidence_url": "https://www.ndr.de/ratgeber/weihnachten"
+      },
+      "operator_approved": true
     }
   ],
   "review_candidates": [
