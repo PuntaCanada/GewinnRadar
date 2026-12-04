@@ -878,6 +878,50 @@
         "evidence_url": "https://www.campdavid-soccx.de/X-MAS/Gewinnspiel/"
       },
       "operator_approved": true
+    },
+    {
+      "id": "caracalla-advent-2026",
+      "organizer": "Caracalla Therme",
+      "title": "Caracalla Therme – Adventskalender 2026",
+      "url": "https://caracalla.de/adventskalender",
+      "terms_url": "https://caracalla.de/teilnahmebedingungen",
+      "starts_on": null,
+      "ends_on": null,
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Konkrete Teilnahmeart und mögliche Pflichten beim Veranstalter prüfen.",
+      "note": "Manuell vom Betreiber freigegeben, nicht vollständig unabhängig verifiziert. Allgemeine Bedingungen betreffen stationäre und soziale Aktionen; das Kalenderformular war nicht auslesbar. Konkrete Fristen und Teilnahmeart offen.",
+      "source_audit": {
+        "status": "operator_approved",
+        "checked_on": "2026-12-04",
+        "evidence_url": "https://caracalla.de/teilnahmebedingungen"
+      },
+      "operator_approved": true
+    },
+    {
+      "id": "casio-advent-2026",
+      "organizer": "CASIO",
+      "title": "CASIO – Adventskalender 2026",
+      "url": "https://www.casio.com/de/advent-calendar/",
+      "terms_url": "https://live.brame-gamification.com/24442e35-d6c7-11f1-b10a-af241dc6c895/?lang=de",
+      "starts_on": null,
+      "ends_on": null,
+      "daily_deadline": {
+        "type": "per_post",
+        "time": null,
+        "certainty": "not_verified"
+      },
+      "requirements": "Online-Registrierung; Newsletter freiwillig. Vollständige Bedingungen prüfen.",
+      "note": "Manuell vom Betreiber freigegeben, nicht vollständig unabhängig verifiziert. Offizielle Kampagne mit 24 Türchen und täglichen Gewinnen sowie Registrierungsformular geprüft. Vollständige Teilnahmebedingungen und genaue Tagesfrist nicht auslesbar.",
+      "source_audit": {
+        "status": "operator_approved",
+        "checked_on": "2026-12-04",
+        "evidence_url": "https://live.brame-gamification.com/24442e35-d6c7-11f1-b10a-af241dc6c895/?lang=de"
+      },
+      "operator_approved": true
     }
   ],
   "review_candidates": [

@@ -118,7 +118,7 @@ test('current calendar includes requested sources and excludes mandatory social 
 
 test('operator-approved sources are visible as neutral links, never verified daily entries',()=>{
  const current=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));
- const ids=['alternate-advent-2026','douglas-advent-2026','camp-david-soccx-xmas-2026'];
+ const ids=['alternate-advent-2026','douglas-advent-2026','camp-david-soccx-xmas-2026','caracalla-advent-2026','casio-advent-2026'];
  assert.deepEqual(operatorApprovedSources(current).map(g=>g.id).sort(),ids.sort());
  assert.ok(todayAdventCalendars(current,at('2026-12-04T12:00:00+01:00')).every(g=>!ids.includes(g.id)));
  assert.equal(operatorApprovedSources({confirmed:[{...operatorApprovedSources(current)[0],operator_approved:false}]}).length,0);
