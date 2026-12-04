@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {operatorApprovedSources,allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
+import {adventChecklistSources,checklistState,operatorApprovedSources,allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
 const data=JSON.parse(readFileSync(new URL('./fixtures/advent-november-2026.json',import.meta.url),'utf8'));
 const at=(s)=>new Date(s);
 test('2026 verified Advent sources are distinct from old candidates and uncertain sources',()=>{
@@ -123,4 +123,11 @@ test('operator-approved sources are visible as neutral links, never verified dai
  assert.ok(todayAdventCalendars(current,at('2026-12-04T12:00:00+01:00')).every(g=>!ids.includes(g.id)));
  assert.equal(operatorApprovedSources({confirmed:[{...operatorApprovedSources(current)[0],operator_approved:false}]}).length,0);
  assert.equal(operatorApprovedSources({confirmed:[{...operatorApprovedSources(current)[0],url:'http://example.com'}]}).length,0);
+});
+
+test('manual approvals share daily checklist without becoming verified daily draws',()=>{
+ const current=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));
+ const list=adventChecklistSources(current), manual=operatorApprovedSources(current);
+ assert.equal(new Set(list.map(g=>g.id)).size,list.length);
+ for(const g of manual){assert.ok(list.some(x=>x.id===g.id));assert.equal(checklistState(g,at('2026-12-04T12:00:00+01:00')),'today');assert.equal(checklistState(g,at('2026-12-25T12:00:00+01:00')),'outside');assert.ok(!todayAdventCalendars(current,at('2026-12-04T12:00:00+01:00')).some(x=>x.id===g.id));}
 });
