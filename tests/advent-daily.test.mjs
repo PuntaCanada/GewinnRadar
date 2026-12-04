@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
+import {operatorApprovedSources,allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
 const data=JSON.parse(readFileSync(new URL('./fixtures/advent-november-2026.json',import.meta.url),'utf8'));
 const at=(s)=>new Date(s);
 test('2026 verified Advent sources are distinct from old candidates and uncertain sources',()=>{
@@ -103,14 +103,24 @@ test('current Advent catalog separates candidates from verified sources',()=>{
  const ids=[...current.confirmed,...current.review_candidates].map(g=>g.id);
  assert.equal(new Set(ids).size,ids.length);
  for(const g of current.confirmed){
+  if(g.source_audit.status==='operator_approved'){assert.equal(g.operator_approved,true);assert.match(g.note,/nicht vollständig unabhängig verifiziert/);assert.equal(g.starts_on,null);assert.equal(g.ends_on,null);continue;}
   assert.equal(g.source_audit.status,'confirmed');
   assert.match(g.source_audit.checked_on,/^2026-\d{2}-\d{2}$/);
   assert.equal(g.starts_on,'2026-12-01');assert.equal(g.ends_on,'2026-12-24');
   assert.ok(!g.id.endsWith('2025'));
   for(const url of [g.url,g.terms_url,g.source_audit.evidence_url])assert.equal(new URL(url).protocol,'https:');
  }
- assert.equal(todayAdventCalendars(current,at('2026-12-01T10:00:00+01:00')).length,current.confirmed.filter(allowsDirectParticipation).length);
+ assert.equal(todayAdventCalendars(current,at('2026-12-01T10:00:00+01:00')).length,current.confirmed.filter(g=>g.source_audit.status==='confirmed'&&allowsDirectParticipation(g)).length);
  assert.equal(todayAdventCalendars(current,at('2026-12-25T10:00:00+01:00')).length,0);
 });
 
 test('current calendar includes requested sources and excludes mandatory social entries',()=>{const current=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));const visible=todayAdventCalendars(current,at('2026-12-01T12:00:00+01:00'));for(const id of ['lotto-berlin-advent-2026','holidaycheck-advent-2026','coppenrath-wiese-advent-2026','infra-fuerth-advent-2026'])assert.ok(visible.some(g=>g.id===id),id);for(const id of ['joska-advent-2026','babor-advent-2026','adac-instagram-advent-2026'])assert.ok(!visible.some(g=>g.id===id),id);});
+
+test('operator-approved sources are visible as neutral links, never verified daily entries',()=>{
+ const current=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));
+ const ids=['alternate-advent-2026','douglas-advent-2026','camp-david-soccx-xmas-2026'];
+ assert.deepEqual(operatorApprovedSources(current).map(g=>g.id).sort(),ids.sort());
+ assert.ok(todayAdventCalendars(current,at('2026-12-04T12:00:00+01:00')).every(g=>!ids.includes(g.id)));
+ assert.equal(operatorApprovedSources({confirmed:[{...operatorApprovedSources(current)[0],operator_approved:false}]}).length,0);
+ assert.equal(operatorApprovedSources({confirmed:[{...operatorApprovedSources(current)[0],url:'http://example.com'}]}).length,0);
+});
