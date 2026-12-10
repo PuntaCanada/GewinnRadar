@@ -1,5 +1,5 @@
 import {readFold,writeFold,attachFold,focusFold} from './contest-fold.js';
-import {seriesKey,readPriorities,savePriorities,validateList,mergePriorities,selectionFromBrowser,priorityOrder,adventSeason,validAdventDay,seasonMatchesId,verifiedSeasonCatalog} from './advent-priorities.js';
+import {seriesKey,readPriorities,savePriorities,exportPriorities,validateList,mergePriorities,selectionFromBrowser,priorityOrder,adventSeason,validAdventDay,seasonMatchesId,verifiedSeasonCatalog} from './advent-priorities.js';
 
 // Mandatory social participation is never eligible for a public participation card.
 export function allowsDirectParticipation(g){
@@ -58,6 +58,7 @@ export function adventFoldOrder(items,state,completed){
  return [...items].sort((a,b)=>rank(a)-rank(b));
 }
 export function markAdventDay(store,id,date,done,now=new Date()){
+ if(!key(id,date))return false;
  const saved=writeDayDone(store,id,date,done);
  if(date===berlinDay(now)){
   const reset=setAdventReopened(store,id,date,false);
@@ -105,7 +106,8 @@ function storage(){
 }
 const el=(tag,value,cls)=>{const x=document.createElement(tag);if(value!=null)x.textContent=value;if(cls)x.className=cls;return x};
 function link(text,url){const a=el('a',text,'btn');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-let cache=null,cacheSeason=2026,archive2026=null,loadSequence=0,sourceUnavailable=false;
+let cache=null,cacheSeason=2026,archive2026=null,loadSequence=0,sourceUnavailable=false,viewYear=null;
+const selectedSeason=(now=new Date())=>viewYear??adventSeason(berlinDay(now));
 
 function getPriorities(){try{return readPriorities(storage())??[]}catch{return []}}
 function priorityMessage(message){const status=byId('adventPriorityStatus');if(status)status.textContent=message}
@@ -129,10 +131,13 @@ function paintPriorities(year,eligible){
   const remove=el('button','Entfernen','secondary');remove.type='button';remove.onclick=()=>{try{savePriorities(storage(),(readPriorities(storage())??[]).filter(x=>x.series_id!==g.series_id));paint()}catch{priorityMessage('Speichern fehlgeschlagen.')}};row.append(remove);root.append(row)
  }
  const take=byId('adventPriorityTake');if(take)take.disabled=!archive2026;
+ const replace=byId('adventPriorityReplace');if(replace)replace.disabled=!archive2026;
 }
 function bindPriorityControls(){
  const take=byId('adventPriorityTake');if(take)take.onclick=()=>{if(!archive2026)return;try{const selected=archiveSelection(archive2026);const saved=savePriorities(storage(),mergePriorities(readPriorities(storage())??[],selected));priorityMessage(selected.length+' Kalender aus deiner Browser-Auswahl berücksichtigt; insgesamt '+saved.length+' Prioritäten.');paint()}catch{priorityMessage('Übernahme fehlgeschlagen.')}};
- const out=byId('adventPriorityExport');if(out)out.onclick=()=>{try{const items=readPriorities(storage())??[];const blob=new Blob([JSON.stringify({schema_version:1,calendars:items},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download='gewinnradar-advent-prioritaeten.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);priorityMessage(items.length+' Prioritäten exportiert. Häkchen sind nicht Teil des Exports.')}catch{priorityMessage('Export fehlgeschlagen.')}};
+ const replace=byId('adventPriorityReplace');if(replace)replace.onclick=()=>{if(!archive2026)return;try{const selected=archiveSelection(archive2026);if(!window.confirm('Die Prioritätsliste durch '+selected.length+' nicht dauerhaft eingeklappte Kalender aus 2026 ersetzen? Tages-Häkchen bleiben unverändert.'))return;savePriorities(storage(),selected);priorityMessage(selected.length+' Kalender exakt aus der 2026-Auswahl übernommen.');paint()}catch{priorityMessage('Übernahme fehlgeschlagen.')}};
+ const out=byId('adventPriorityExport');if(out)out.onclick=()=>{try{const items=readPriorities(storage())??[];const blob=new Blob([exportPriorities(items)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download='gewinnradar-advent-prioritaeten.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);priorityMessage(items.length+' Prioritäten exportiert. Diese JSON-Datei kannst du für die spätere Quellenprüfung bereitstellen; Tages-Häkchen sind nicht enthalten.')}catch{priorityMessage('Export fehlgeschlagen.')}};
+ const picker=byId('adventSeasonView');if(picker)picker.onchange=()=>{const current=adventSeason(berlinDay()),value=Number(picker.value);viewYear=picker.value!==''&&Number.isInteger(value)&&value>=2026&&value<current?value:null;updateAdventDisclosure();loadAdvent()};
  const input=byId('adventPriorityImport');if(input)input.onchange=async()=>{const file=input.files?.[0];if(!file)return;try{if(file.size>500000)throw Error('Datei zu groß');const items=validateList(JSON.parse(await file.text()));const saved=savePriorities(storage(),mergePriorities(readPriorities(storage())??[],items));priorityMessage(saved.length+' Prioritäten gespeichert. Vorhandene Häkchen bleiben unverändert.');paint()}catch{priorityMessage('Import abgelehnt: ungültige Datei oder Speichern blockiert.')}finally{input.value=''}};
 }
 
@@ -193,7 +198,7 @@ function paint(now=new Date()){
   const doneDays=dates.filter(d=>readDayDone(storage(),g.id,d)).length;
   const heading=el('p','Dein Dezember: '+doneDays+' von 24 Tagen markiert','advent-day-summary');
   const grid=el('div',null,'advent-day-grid');grid.setAttribute('role','group');grid.setAttribute('aria-label','Teilnahmetage für '+g.title);
-  for(const date of dates){const n=Number(date.slice(-2)),lab=el('label',null,'advent-day-cell'),check=document.createElement('input');check.type='checkbox';check.checked=readDayDone(storage(),g.id,date);check.setAttribute('aria-label',n+'. Dezember '+year+': '+(manual?'Tagescheck bei ':'Teilnahme bei ')+g.title+' markieren');lab.append(el('span',String(n).padStart(2,'0')),check);check.addEventListener('change',()=>{if(!markAdventDay(storage(),g.id,date,check.checked)){const warning=byId('adventStorageStatus');if(warning)warning.textContent='Lokales Speichern blockiert: Häkchen können beim Neuladen verloren gehen.';}paint(new Date());const refreshed=Array.from(root.querySelectorAll('.advent-card')).find(card=>card.querySelector('input[aria-label="'+check.getAttribute('aria-label')+'"]'));const next=refreshed?.querySelector('input[aria-label="'+check.getAttribute('aria-label')+'"]');if(next&&!next.closest('[hidden]'))next.focus({preventScroll:true});else focusFold(root,g.id)});grid.append(lab)}
+  for(const date of dates){const n=Number(date.slice(-2)),lab=el('label',null,'advent-day-cell'),check=document.createElement('input');check.type='checkbox';check.checked=readDayDone(storage(),g.id,date);check.setAttribute('aria-label',n+'. Dezember '+year+': '+(manual?'Tagescheck bei ':'Teilnahme bei ')+g.title+' markieren');lab.append(el('span',String(n).padStart(2,'0')),check);check.addEventListener('change',()=>{if(!markAdventDay(storage(),g.id,date,check.checked)){const warning=byId('adventStorageStatus');if(warning)warning.textContent='Lokales Speichern blockiert: Häkchen können beim Neuladen verloren gehen.';}paint(new Date());const refreshed=Array.from(root.querySelectorAll('.advent-card')).find(card=>card.dataset.foldId===g.id);const next=Array.from(refreshed?.querySelectorAll('input[aria-label]')??[]).find(input=>input.getAttribute('aria-label')===check.getAttribute('aria-label'));if(next&&!next.closest('[hidden]'))next.focus({preventScroll:true});else focusFold(root,g.id)});grid.append(lab)}
   card.append(heading,grid);
   const priority=el('label',null,'guest-checkrow'),remember=document.createElement('input');remember.type='checkbox';remember.checked=priorities.some(x=>x.series_id===seriesKey(g));priority.append(remember,el('span','Für kommende Adventsjahre priorisieren'));remember.addEventListener('change',()=>{try{const list=(readPriorities(storage())??[]).filter(x=>x.series_id!==seriesKey(g));savePriorities(storage(),remember.checked?mergePriorities(list,selectionFromBrowser([g],()=>false)):list);paint();focusFold(root,g.id)}catch{remember.checked=!remember.checked;priorityMessage('Speichern fehlgeschlagen.')}});card.append(priority);
   attachFold(card,g,folded,next=>{const instant=new Date();const saved=writeFold(storage(),'advent',g.id,next,instant);const reopened=validDay(berlinDay(instant))?setAdventReopened(storage(),g.id,berlinDay(instant),next==='open'&&readDayDone(storage(),g.id,berlinDay(instant))):true;if(!saved||!reopened){const warning=byId('adventStorageStatus');if(warning)warning.textContent='Lokales Speichern blockiert.';}paint(new Date());focusFold(root,g.id);});
@@ -215,10 +220,10 @@ function paint(now=new Date()){
 async function fetchSeason(year){
  const r=await fetch('/advent-calendars-'+year+'.json',{cache:'no-store'});
  if(!r.ok)throw Error('HTTP '+r.status);
- return verifiedSeasonCatalog(await r.json(),year);
+ return verifiedSeasonCatalog(await r.json(),year,undefined,berlinDay());
 }
 export async function loadAdvent(){
- const sequence=++loadSequence,year=adventSeason(berlinDay());
+ const sequence=++loadSequence,year=selectedSeason();
  if(year>2026&&!archive2026){try{const old=await fetchSeason(2026);if(sequence!==loadSequence)return;archive2026=old;migratePriorities(old)}catch{}}
  try{
   const data=await fetchSeason(year);if(sequence!==loadSequence)return;
@@ -227,7 +232,7 @@ export async function loadAdvent(){
   paint();
  }catch{
   if(sequence!==loadSequence)return;
-  if(year>2026){cache={schema_version:1,confirmed:[],review_candidates:[]};cacheSeason=year;sourceUnavailable=true;paint()}
+  if(year>2026||cacheSeason!==year){cache={schema_version:1,confirmed:[],review_candidates:[]};cacheSeason=year;sourceUnavailable=true;paint()}
   else{const s=byId('adventTodayStatus');if(s)s.textContent='Advent-Quellen momentan nicht erreichbar; keine alten Links als aktuell bestätigt.';}
  }
 }
@@ -237,7 +242,10 @@ export async function loadAdvent(){
 const ADVENT_DISCLOSURE_KEY='gewinnradar:advent:expanded:v1';
 export function updateAdventDisclosure(now=new Date()){
  const day=berlinDay(now);
- const year=adventSeason(day),active=day>=year+'-12-01'&&day<=year+'-12-24';
+ const current=adventSeason(day),year=selectedSeason(now),active=day>=year+'-12-01'&&day<=year+'-12-24';
+ const picker=byId('adventSeasonView'),pickerWrap=byId('adventSeasonControls');
+ if(picker&&pickerWrap){pickerWrap.hidden=current===2026;if(picker.dataset.currentYear!==String(current)){picker.replaceChildren();const activeOption=el('option','Aktuelle Saison '+current);activeOption.value='';picker.append(activeOption);for(let y=current-1;y>=2026;y--){const option=el('option','Archiv '+y);option.value=String(y);picker.append(option)}picker.dataset.currentYear=String(current)}picker.value=viewYear===null?'':String(viewYear)}
+ const intro=byId('adventSeasonText');if(intro&&year!==2026)intro.textContent='Tageskalender '+year+'. Bestätigte Neuauflagen werden erst nach Prüfung der aktuellen Originalquellen angezeigt. Die persönlichen Prioritäten und Tages-Häkchen bleiben nach Saison getrennt.';else if(intro)intro.textContent='Täglich neue Chancen vom 1. bis 24. Dezember. Nur ausdrücklich belegte Adventskalender 2026 werden hier als bestätigt angezeigt. Jeder Veranstalter hat eigene Fristen, Kontopflichten und Teilnahmebedingungen.';
  const details=byId('adventAllDetails');
  if(!details)return;
  if(details.dataset.adventInitialized!=='1'){
@@ -252,10 +260,10 @@ export function updateAdventDisclosure(now=new Date()){
   });
  }
  const summary=byId('adventAllHeading');
- if(summary)summary.textContent=details.open?'🎄 Adventskalender '+adventSeason(berlinDay())+' – zum Einklappen klicken':'🎄 Adventskalender '+adventSeason(berlinDay())+' – eingeklappt · zum Anzeigen klicken';
+ if(summary)summary.textContent=details.open?'🎄 Adventskalender '+year+ ' – zum Einklappen klicken':'🎄 Adventskalender '+year+' – eingeklappt · zum Anzeigen klicken';
  // The summary text follows both user clicks and seasonal defaults.
  if(details.dataset.adventSummaryBound!=='1'){
-  details.addEventListener('toggle',()=>{const heading=byId('adventAllHeading');if(heading)heading.textContent=details.open?'🎄 Adventskalender '+adventSeason(berlinDay())+' – zum Einklappen klicken':'🎄 Adventskalender '+adventSeason(berlinDay())+' – eingeklappt · zum Anzeigen klicken'});
+  details.addEventListener('toggle',()=>{const heading=byId('adventAllHeading');if(heading)heading.textContent=details.open?'🎄 Adventskalender '+selectedSeason()+' – zum Einklappen klicken':'🎄 Adventskalender '+selectedSeason()+' – eingeklappt · zum Anzeigen klicken'});
   details.dataset.adventSummaryBound='1';
  }
 }
@@ -267,5 +275,5 @@ if(typeof document!=='undefined'&&byId('adventToday')){
  byId('adventOnlyToday')?.addEventListener('change',()=>paint());
  loadAdvent();
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){updateAdventDisclosure();loadAdvent()}});
- setInterval(()=>{if(document.visibilityState==='visible'){updateAdventDisclosure();if(cacheSeason!==adventSeason(berlinDay()))loadAdvent();else paint(new Date())}},60000);
+ setInterval(()=>{if(document.visibilityState==='visible'){updateAdventDisclosure();if(cacheSeason!==selectedSeason())loadAdvent();else paint(new Date())}},60000);
 }
