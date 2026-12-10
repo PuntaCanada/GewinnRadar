@@ -58,6 +58,72 @@ try{
     assert.equal(await page.locator('#adventAllDetails').evaluate(el=>el.open),!seasonOpen,'Persist manual choice on '+isoDate);
     await ctx.close();
   }
+  // A 24-calendar personal list survives the real browser's storage and year rollover.
+  {
+    const ctx=await browser.newContext({viewport:{width:390,height:850},timezoneId:'Europe/Berlin',acceptDownloads:true});
+    const page=await ctx.newPage();
+    const game=(n,year,extra={})=>({id:'calendar-'+n+'-'+year,title:'Kalender '+n,organizer:'Veranstalter '+n,url:'https://example.org/'+year+'/'+n,terms_url:'https://example.org/'+year+'/'+n+'/terms',starts_on:year+'-12-01',ends_on:year+'-12-24',requirements:'Kostenlos',note:'Test fixture',source_audit:{status:'confirmed',checked_on:year+'-11-20',evidence_url:'https://example.org/'+year+'/'+n+'/proof'},...extra});
+    const feed26={schema_version:1,confirmed:Array.from({length:40},(_,i)=>game(i,2026)),review_candidates:[]};
+    let feed27=null;
+    await page.route('**/advent-calendars-2026.json',route=>route.fulfill({contentType:'application/json',body:JSON.stringify(feed26)}));
+    await page.route('**/advent-calendars-2027.json',route=>feed27?route.fulfill({contentType:'application/json',body:JSON.stringify(feed27)}):route.fulfill({status:404,body:'Not published'}));
+    await page.clock.setFixedTime(new Date('2026-12-10T12:00:00Z'));
+    await page.goto(base+'/');
+    await page.locator('#adventToday .advent-card').first().waitFor();
+    await page.evaluate(()=>{for(let i=24;i<40;i++)localStorage.setItem('gewinnradar:fold:v1:advent:calendar-'+i+'-2026','permanent');localStorage.setItem('gewinnradar:advent:completed:v1:calendar-0-2026:2026-12-01','1')});
+    await page.reload();
+    await page.waitForFunction(()=>document.querySelector('#adventPriorityCount')?.textContent.startsWith('24 '));
+    assert.equal(await page.locator('#adventToday [data-fold-state="permanent"]').count(),16);
+    assert.match(await page.locator('#adventMonthCount').innerText(),/1 von 576/);
+    await page.locator('#adventPriorities > summary').click();
+    const downloadPromise=page.waitForEvent('download');
+    await page.locator('#adventPriorityExport').click();
+    const downloaded=await downloadPromise,exported=JSON.parse(await readFile(await downloaded.path(),'utf8'));
+    assert.equal(exported.calendars.length,24);
+    assert.ok(exported.calendars.every(x=>Object.keys(x).sort().join(',')==='organizer,series_id,title'));
+    await page.locator('#adventPriorityList button').first().click();
+    assert.match(await page.locator('#adventPriorityCount').innerText(),/^23 /);
+    await page.locator('#adventPriorityImport').setInputFiles({name:'priorities.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(exported))});
+    await page.waitForFunction(()=>document.querySelector('#adventPriorityCount')?.textContent.startsWith('24 '));
+    await page.locator('#adventPriorityImport').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({schema_version:1,calendars:[{series_id:'../bad',title:'x',organizer:'x'}]}))});
+    await page.waitForFunction(()=>document.querySelector('#adventPriorityStatus')?.textContent.includes('Import abgelehnt'));
+    assert.match(await page.locator('#adventPriorityCount').innerText(),/^24 /);
+    await page.locator('#adventPriorityList button').first().click();
+    page.once('dialog',dialog=>dialog.accept());
+    await page.locator('#adventPriorityReplace').click();
+    assert.match(await page.locator('#adventPriorityCount').innerText(),/^24 /);
+    await page.clock.setFixedTime(new Date('2027-11-21T12:00:00Z'));
+    await page.reload();
+    await page.waitForFunction(()=>document.querySelector('#adventTodayStatus')?.textContent.includes('noch keine aktuelle Kalenderliste'));
+    assert.equal(await page.locator('#adventToday .advent-card').count(),0);
+    assert.match(await page.locator('#adventPriorityCount').textContent(),/^24 /);
+    feed27={schema_version:1,confirmed:[game(39,2027),game(0,2027),game(1,2026),game(2,2027,{source_audit:{status:'operator_approved',checked_on:'2027-11-20',evidence_url:'https://example.org/test'}})],review_candidates:[]};
+    await page.clock.setFixedTime(new Date('2027-12-01T12:00:00Z'));
+    await page.reload();
+    const current=page.locator('#adventToday .advent-card');await current.first().waitFor();
+    assert.equal(await current.count(),2);
+    assert.equal(await current.first().getAttribute('data-fold-id'),'calendar-0-2027');
+    assert.equal(await current.first().locator('a').first().getAttribute('href'),'https://example.org/2027/0');
+    const card27=page.locator('[data-fold-id="calendar-0-2027"]');
+    assert.equal(await card27.locator('.advent-day-cell input').first().isChecked(),false);
+    await card27.locator('.advent-day-cell input').first().check();
+    assert.equal(await card27.getAttribute('data-fold-state'),'done');
+    await page.locator('#adventSeasonView').selectOption('2026');
+    const card26=page.locator('[data-fold-id="calendar-0-2026"]');await card26.waitFor();
+    assert.equal(await card26.locator('.advent-day-cell input').first().isChecked(),true);
+    assert.match(await page.locator('#adventTodayStatus').innerText(),/Archiv/);
+    const folded26=page.locator('[data-fold-id="calendar-39-2026"]');
+    await folded26.locator('.contest-fold-title').click();
+    assert.equal(await folded26.getAttribute('data-fold-state'),'open');
+    assert.equal(await page.locator('#adventStorageStatus').textContent(),'');
+    await page.locator('#adventSeasonView').selectOption('');
+    await card27.waitFor();
+    assert.equal(await card27.getAttribute('data-fold-state'),'done');
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'priority controls fit mobile');
+    await page.setViewportSize({width:1280,height:850});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'priority controls fit desktop');
+    await ctx.close();
+  }
   // Regular giveaways and Advent calendars are independently collapsible.
   {
     const ctx=await browser.newContext({viewport:{width:390,height:850},timezoneId:'Europe/Berlin'});
