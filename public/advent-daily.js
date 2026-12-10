@@ -170,7 +170,7 @@ function paint(now=new Date()){
   // The open-only filter no longer removes today's completed compact rows.
   const card=el('article',null,'game advent-card');
   const manual=g.source_audit?.status==='operator_approved';
-  const tag=manual?'Manuell freigegeben · Tagesangebot selbst prüfen':seasonEnded?'Adventarchiv · Dezember-Türchen beendet':g.today_state==='deadline-passed'?'Heutige Standardfrist vorbei':g.today_state==='not-open-yet'?'Heutiges Türchen noch nicht geöffnet':isDec?'Heute beim Veranstalter prüfen':'Bestätigt für Dezember '+year+' · noch nicht offen';
+  const tag=seasonEnded?'Adventarchiv · Dezember-Türchen beendet':manual?'Manuell freigegeben · Tagesangebot selbst prüfen':g.today_state==='deadline-passed'?'Heutige Standardfrist vorbei':g.today_state==='not-open-yet'?'Heutiges Türchen noch nicht geöffnet':isDec?'Heute beim Veranstalter prüfen':'Bestätigt für Dezember '+year+' · noch nicht offen';
   card.append(el('span',tag,manual?'pill warn':'pill'),el('h3',g.title),el('p',g.organizer+' · '+g.requirements));
   const deadline=g.daily_deadline||{};
   let msg='Tagesfrist nicht unabhängig bestätigt – auf Originalseite prüfen';
@@ -224,6 +224,14 @@ async function fetchSeason(year){
 }
 export async function loadAdvent(){
  const sequence=++loadSequence,year=selectedSeason();
+ // Do not display a prior season's participation links under the new season heading while a request is pending.
+ if(cacheSeason!==year){
+  cache=null;cacheSeason=year;sourceUnavailable=false;
+  byId('adventToday')?.replaceChildren();byId('adventCandidates')?.replaceChildren();
+  for(const id of ['adventTodayCount','adventMonthCount','adventHiddenCount','adventTodayStatus']){const node=byId(id);if(node)node.textContent='Adventssaison '+year+' wird geladen …'}
+  paintPriorities(year,[]);
+ }
+
  if(year>2026&&!archive2026){try{const old=await fetchSeason(2026);if(sequence!==loadSequence)return;archive2026=old;migratePriorities(old)}catch{}}
  try{
   const data=await fetchSeason(year);if(sequence!==loadSequence)return;
@@ -232,7 +240,7 @@ export async function loadAdvent(){
   paint();
  }catch{
   if(sequence!==loadSequence)return;
-  if(year>2026||cacheSeason!==year){cache={schema_version:1,confirmed:[],review_candidates:[]};cacheSeason=year;sourceUnavailable=true;paint()}
+  if(year>2026||!cache||cacheSeason!==year){cache={schema_version:1,confirmed:[],review_candidates:[]};cacheSeason=year;sourceUnavailable=true;paint()}
   else{const s=byId('adventTodayStatus');if(s)s.textContent='Advent-Quellen momentan nicht erreichbar; keine alten Links als aktuell bestätigt.';}
  }
 }
