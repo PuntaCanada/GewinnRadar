@@ -484,17 +484,17 @@
       "privacy_url": "https://www.checkforpet.de/datenschutz/",
       "starts_at": "2026-10-02T00:00:00+02:00",
       "ends_at": "2027-01-16T00:00:00+01:00",
-      "reviewed_on": "2026-11-28",
+      "reviewed_on": "2026-12-11",
       "participation_type": "email_photo",
       "required_data": "Selbst aufgenommenes Foto mit XXL-SantaDog- oder SantaCat-Kalender, Link/Screenshot beziehungsweise Foto per eigener E-Mail an Veranstalter; 18+, Wohnsitz Deutschland",
       "marketing_requirements": "Kein Kauf des Kalenders nötig. Eingereichte Bilder dürfen vom Veranstalter im Gewinnspielkontext veröffentlicht werden; Widerruf für die Zukunft. Preis ist ein Rabattgutschein mit 100-€-Mindestbestellwert, kein frei einlösbares Guthaben.",
-      "note": "Originalregeln und Datenschutz erneut abgerufen: Foto direkt per E-Mail alternativ zum öffentlichen Post; einmalig, DE 18+, bis 15.01.2027 23:59, 100 Gutscheine à 50 EUR ab 100 EUR Bestellung; Bildnutzungsrecht widerrufbar für die Zukunft, Nichtgewinnerdaten spätestens drei Monate nach Abschluss gelöscht. Keine Teilnahme abgesendet.",
+      "note": "Originalbedingungen, SantaDog-Aktionsseite und Datenschutz am 11.12.2026 geprüft. Foto direkt per E-Mail alternativ zum öffentlichen Post; einmalig, DE 18+, bis 15.01.2027 23:59 MEZ. Kalender kann ausgeliehen oder im Handel fotografiert werden. 100 Gutscheine à 50 EUR ab 100 EUR Bestellung; Bildnutzungsrecht widerrufbar für die Zukunft. Keine Teilnahme abgesendet.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-11-28",
+        "checked_on": "2026-12-11",
         "evidence_url": "https://www.checkforpet.de/go/santa/",
-        "summary": "Originalregeln und Datenschutz erneut abgerufen: Foto direkt per E-Mail alternativ zum öffentlichen Post; einmalig, DE 18+, bis 15.01.2027 23:59, 100 Gutscheine à 50 EUR ab 100 EUR Bestellung; Bildnutzungsrecht widerrufbar für die Zukunft, Nichtgewinnerdaten spätestens drei Monate nach Abschluss gelöscht.",
-        "attempt_on": "2026-11-28",
+        "summary": "Originalbedingungen, SantaDog-Aktionsseite und Datenschutz am 11.12.2026 geprüft. Foto direkt per E-Mail alternativ zum öffentlichen Post; einmalig, DE 18+, bis 15.01.2027 23:59 MEZ. Kalender kann ausgeliehen oder im Handel fotografiert werden. 100 Gutscheine à 50 EUR ab 100 EUR Bestellung; Bildnutzungsrecht widerrufbar für die Zukunft. Keine Teilnahme abgesendet. Aktionsseite: https://www.checkforpet.de/go/santadog/; Datenschutz: https://www.checkforpet.de/datenschutz/ (Abschnitt 3.8 und spezielle Gewinnspielregeln).",
+        "attempt_on": "2026-12-11",
         "attempt_url": "https://www.checkforpet.de/go/santa/",
         "attempt_result": "confirmed"
       }
