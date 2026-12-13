@@ -658,6 +658,27 @@
         "evidence_url": "https://www.radiogong.de/08_PROGRAMM/segmueller-weihnachten-shopping/tnbs_segmueller.pdf",
         "summary": "Originalformular mit Pflichtfeldern, Aktionszeitraum, Gewinn und Datenschutzbestimmungen eingesehen."
       }
+    },
+    {
+      "id": "familysurf-weihnachtsgewinnspiel-2026",
+      "organizer": "Jink GmbH",
+      "title": "FamilySurf Weihnachtsgewinnspiel 2026",
+      "prize": "15 Sachpreise: Spielsets, Haustierdecke, RC-Fußballset, Mini-Schneekugeln, Seifenblasensets und Schlüsselanhänger",
+      "url": "https://www.familysurf.de/weihnachtsgewinnspiel-2026/#fs-formular",
+      "terms_url": "https://www.familysurf.de/weihnachtsgewinnspiel-2026/#teilnahmebedingungen",
+      "privacy_url": "https://www.familysurf.de/datenschutzerklaerung/",
+      "starts_at": "2026-12-01T00:00:00+01:00",
+      "ends_at": "2026-12-25T00:00:00+01:00",
+      "reviewed_on": "2026-12-13",
+      "required_data": "Name, E-Mail, PLZ und Ort, Bestätigung AGB und Datenschutz; Wunschpreis optional",
+      "marketing_requirements": "Werbeeinwilligung freiwillig; keine Kauf-, Konto- oder Social-Pflicht.",
+      "note": "Einmalige kostenlose Teilnahme ab 18 mit Wohnsitz Deutschland bis 24.12.2026 23:59 Uhr. Automatisierte Teilnahme verboten. Versanddaten ggf. an Gewinnpartner; keine Teilnahme durchgeführt. Aktionsbedingungen nennen 18 Jahre, allgemeine AGB 14; strengere Aktionsregel gilt redaktionell.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-13",
+        "evidence_url": "https://www.familysurf.de/weihnachtsgewinnspiel-2026/",
+        "summary": "Originalformular mit Pflichtfeldern, optionaler Werbeauswahl und aktionsspezifischen Bedingungen geöffnet; Datenschutz Abschnitt 8, AGB und Impressum der Jink GmbH separat geprüft. Werbung nur mit separater Einwilligung; Datenweitergabe zur Gewinnabwicklung. Kein Formular abgesendet."
+      }
     }
   ],
   "preview": [
