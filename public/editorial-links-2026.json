@@ -254,16 +254,16 @@
       "privacy_url": "https://www.pilotpen.de/Datenschutzhinweise/",
       "starts_at": "2026-01-01T00:01:00+01:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-12",
+      "reviewed_on": "2026-12-18",
       "participation_type": "web_form",
       "required_data": "Anrede, Vorname, Nachname, Straße, PLZ, Ort, Land und E-Mail; Datenschutz- und Teilnahmebedingungen bestätigen. Für 16- und 17-Jährige Einwilligung der gesetzlichen Vertretung.",
       "marketing_requirements": "Keine Kaufpflicht; Newsletter-Zustimmung im Originalformular separat und ohne Pflichtstern. Adresse ist für möglichen Preisversand schon im Teilnahmeformular erforderlich.",
-      "note": "Originalformular am 12.12.2026 erneut sichtbar. Eine Teilnahme pro Person und Monat; DE/AT, ab 16, unter 18 mit Zustimmung der gesetzlichen Vertretung. Kostenlos bis 31.12.2026, 23:59 Uhr deutscher Zeit. Das separate Cashback-Angebot ist beendet, die Verlosung nicht. Keine Daten übermittelt.",
+      "note": "Originalformular am 18.12.2026 erneut sichtbar. Eine Teilnahme pro Person und Monat; DE/AT, ab 16, unter 18 mit Zustimmung der gesetzlichen Vertretung. Kostenlos bis 31.12.2026, 23:59 Uhr deutscher Zeit. Das separate Cashback-Angebot ist beendet, die Verlosung nicht. Keine Daten übermittelt.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-18",
         "evidence_url": "https://www.pilotpen.de/FriXion-das-Original-Gewinnspiel-tnb",
-        "summary": "Originalformular, Teilnahmebedingungen 2026 und Datenschutzhinweise erneut geöffnet. Zehn Pakete im Dezember, Pflichtfelder für Name, Anschrift und E-Mail, separate freiwillige Newsletter-Einwilligung, keine Kauf- oder Kontopflicht. Gewinnspieldaten laut § 7 zur Abwicklung und anschließenden Löschung vorbehaltlich gesetzlicher Aufbewahrung. Keine Absendung."
+        "summary": "Am 18.12.2026 Originalformular, Teilnahmebedingungen 2026 §§ 1–7 und Datenschutz XXI sowie Newsletterregelung erneut geprüft. Zehn Pakete im Dezember, DE/AT ab 16 mit Zustimmung bei Minderjährigen, kostenlos, einmal monatlich bis 31.12.2026 23:59 MEZ. Name, Anschrift und E-Mail Pflicht; Newsletter separat freiwillig. Gewinnspieldaten zur Abwicklung, anschließend Löschung vorbehaltlich gesetzlicher Aufbewahrung. Keine Absendung."
       }
     },
     {
