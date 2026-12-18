@@ -4,6 +4,28 @@
   "editorial_policy": "Originalquellen-Links; keine D1-Freigabe, keine Speicherung, keine automatische Teilnahme. Vorschauen sind nicht zur sofortigen Teilnahme freigegeben.",
   "active": [
     {
+      "id": "aida-dezember-cruise-2026",
+      "organizer": "AIDA Cruises – German Branch of Costa Crociere S.p.A.",
+      "title": "5.000 € AIDA-Reisegutschein gewinnen",
+      "prize": "Ein AIDA Reisegutschein über 5.000 €",
+      "url": "https://aida.de/buchung/aktionen/gewinnspiele/monatsgewinnspiel",
+      "terms_url": "https://aida.de/content/dam/aida/de/medien/kreuzfahrt/campaign/gewinnspiele/monatsgewinnspiel2026/TNB_Dezember.pdf",
+      "privacy_url": "https://aida.de/unternehmen/datenschutz",
+      "starts_at": "2026-12-01T00:01:00+01:00",
+      "ends_at": "2027-01-01T00:00:00+01:00",
+      "reviewed_on": "2026-12-18",
+      "participation_type": "web_form",
+      "required_data": "Quizantwort, Anrede, E-Mail, Vorname, Nachname, Geburtsdatum, Teilnahmebedingungen; Datenschutzkenntnisnahme",
+      "marketing_requirements": "Die Newsletter-Einwilligung ist auf der offiziellen Formularseite separat aufgeführt und nicht als Pflichtfeld gekennzeichnet; keine Kauf- oder Buchungspflicht. Gewinnername und Wohnort erscheinen verkürzt auf AIDA-Webseite.",
+      "note": "Kostenlos, ab 18, einmalig; keine Wohnsitzbeschränkung in den Dezemberbedingungen genannt. Newsletter freiwillig; Datenschutz §3.4 erlaubt postalische Werbung bei vorhandener Anschrift bis zum Widerspruch. Gewinnername und Wohnort verkürzt öffentlich. Gutschein drei Jahre gültig, Mehrkosten selbst zu tragen. Keine Daten abgesendet.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-18",
+        "evidence_url": "https://aida.de/content/dam/aida/de/medien/kreuzfahrt/campaign/gewinnspiele/monatsgewinnspiel2026/TNB_Dezember.pdf",
+        "summary": "Originalformular mit sichtbaren Pflichtfeldern, Dezemberbedingungen Seiten 1–3 und Datenschutz §§3.4, 3.7 am 18.12.2026 geprüft. Kostenlos, ab 18, einmalig, Ende 31.12.2026 23:59 MEZ; Newsletter freiwillig, postalische Werbung mit Widerspruchsmöglichkeit, keine Weitergabe außer Gewinnabwicklung."
+      }
+    },
+    {
       "id": "pfalz-dwi-genussreise-2026",
       "organizer": "Deutsches Weininstitut GmbH",
       "title": "Drei Pfalz-Genussreisen für zwei Personen",
