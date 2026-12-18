@@ -4,6 +4,50 @@
   "editorial_policy": "Originalquellen-Links; keine D1-Freigabe, keine Speicherung, keine automatische Teilnahme. Vorschauen sind nicht zur sofortigen Teilnahme freigegeben.",
   "active": [
     {
+      "id": "raiffeisenmarkt-agravis-cup-2027",
+      "organizer": "Raiffeisen Webshop GmbH & Co. KG",
+      "title": "AGRAVIS-Cup 2027 – Reitsporttickets in Münster gewinnen",
+      "prize": "3 × 2 Tickets für Donnerstag, 07.01.2027, in Münster",
+      "url": "https://www.raiffeisenmarkt.de/gewinnspiel-agravis-cup-2027",
+      "terms_url": "https://www.raiffeisenmarkt.de/gewinnspiel-agravis-cup-2027-teilnahmebedingungen",
+      "privacy_url": "https://www.raiffeisenmarkt.de/rechtliches-info/datenschutz/",
+      "starts_at": "2026-12-14T00:00:00+01:00",
+      "ends_at": "2026-12-28T00:00:00+01:00",
+      "reviewed_on": "2026-12-18",
+      "participation_type": "web_form",
+      "required_data": "Anrede, Vorname, Nachname, Geburtsdatum, E-Mail, Zustimmung zu AGB und Teilnahmebedingungen, Datenschutzkenntnisnahme; Bestätigung per E-Mail",
+      "marketing_requirements": "Newsletter separat und ohne Pflichtkennzeichnung im Formular; keine Kauf- oder Kontopflicht ersichtlich. reCAPTCHA schützt das Formular.",
+      "note": "Ab 18, einmalig; keine Wohnsitzbeschränkung in den Bedingungen genannt. Persönliche Anreise nach Münster; Tickets nicht übertragbar. Teilnahme per E-Mail-Bestätigung aktivieren. Keine automatisierte Teilnahme.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-18",
+        "evidence_url": "https://www.raiffeisenmarkt.de/gewinnspiel-agravis-cup-2027-teilnahmebedingungen",
+        "summary": "Originalformular mit Pflichtfeldern, separat optionalem Newsletter, Teilnahmebedingungen, Impressum und Datenschutz (Stand November 2026) geprüft. Frist 27.12.2026 23:59 MEZ, einmalig ab 18, Bestätigungslink erforderlich. Keine Formularabsendung."
+      }
+    },
+    {
+      "id": "lexur-weihnachtsgewinnspiel-2026",
+      "organizer": "L’Exur GmbH",
+      "title": "LEXUR – drei Power-Duos für feines Haar gewinnen",
+      "prize": "3 Haarpflege-Sets mit Intense Tonicum und Filler Spray, je 150 ml",
+      "url": "https://lexur.de/weihnachtsgewinnspiel-2026",
+      "terms_url": "https://lexur.de/weihnachtsgewinnspiel-2026",
+      "privacy_url": "https://lexur.de/datenschutz",
+      "starts_at": "2026-12-07T00:00:00+01:00",
+      "ends_at": "2026-12-21T00:00:00+01:00",
+      "reviewed_on": "2026-12-18",
+      "participation_type": "newsletter",
+      "required_data": "E-Mail-Adresse, verpflichtende Newsletter-Einwilligung und ggf. Bestätigungslink; Name und Lieferanschrift erst im Gewinnfall",
+      "marketing_requirements": "Pflicht-Newsletter des Veranstalters mit bestätigter Anmeldung bis Fristende. Mailjet verarbeitet E-Mail und Einwilligungsnachweis. Laut Bedingungen jederzeit abmeldbar, gültiges Los bleibt erhalten; Werbetracking ist keine Teilnahmebedingung.",
+      "note": "Kostenlos, DE/AT ab 18, einmalig, keine Kauf- oder Social-Pflicht. Auch bestehende bestätigte Abonnenten müssen das Gewinnspielformular ausfüllen. Keine Teilnahme oder Bestätigung durch GewinnRadar.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-18",
+        "evidence_url": "https://lexur.de/weihnachtsgewinnspiel-2026",
+        "summary": "Originalbedingungen, eingebettetes Mailjet-Formular mit erforderlicher E-Mail und Einwilligungscheckbox, Datenschutzhinweise zur Mailjet-Anmeldung sowie Impressum abgerufen. Frist 20.12.2026 23:59 MEZ; Newsletterpflicht deutlich gekennzeichnet. Keine Formularabsendung."
+      }
+    },
+    {
       "id": "aida-dezember-cruise-2026",
       "organizer": "AIDA Cruises – German Branch of Costa Crociere S.p.A.",
       "title": "5.000 € AIDA-Reisegutschein gewinnen",
@@ -749,6 +793,15 @@
     }
   ],
   "review_candidates": [
+    {
+      "id": "funke-netto-festtagsvielfalt-2026",
+      "title": "Netto / FUNKE FUN – 5 × 50 € Einkaufsgutscheine",
+      "organizer": "FUNKE / Netto Marken-Discount",
+      "url": "https://www.funke.fun/gewinnspiele/spiel-1",
+      "terms_url": "https://www.funke.fun/gewinnspiele/spiel-1",
+      "reason": "Originalspiel und Bedingungen am 18.12.2026 geprüft: DE ab 18, Ende 31.12.2026 23:59 Uhr, Mehrfachteilnahmen möglich. Datenschutzinformation verlinkt; tatsächliche Teilnahmefelder hinter dem Drehpuzzle noch nicht geöffnet. Ohne individuelle Prüfung der Pflichtfelder und Werbeeinwilligungen keine Freigabe. Nicht das getrennte Newsletterformular mit dem Teilnahmeformular verwechseln.",
+      "category": "form_not_verified"
+    },
     {
       "id": "berghaus-vanlife-2026",
       "title": "Berghaus x Rocket Camper – zwölf Monate Wohnmobil",
