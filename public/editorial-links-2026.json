@@ -4,6 +4,28 @@
   "editorial_policy": "Originalquellen-Links; keine D1-Freigabe, keine Speicherung, keine automatische Teilnahme. Vorschauen sind nicht zur sofortigen Teilnahme freigegeben.",
   "active": [
     {
+      "id": "12gewinn-monatsgewinnspiel-dezember-2026",
+      "organizer": "PROFIWIN Burow GbR",
+      "title": "12Gewinn – 250 € Bargeld und Amazon-Gutscheine",
+      "prize": "250 € Bargeld und 5 × 50 € Amazon-Gutschein",
+      "url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026",
+      "terms_url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
+      "privacy_url": "https://www.12gewinn.de/datenschutz",
+      "starts_at": "2026-12-20T00:00:00+01:00",
+      "ends_at": "2027-01-01T00:00:00+01:00",
+      "reviewed_on": "2026-12-20",
+      "participation_type": "web_form",
+      "required_data": "E-Mail-Adresse, Zustimmung zu Teilnahmebedingungen, Bestätigung per E-Mail; Name des Kontoinhabers und IBAN erst im Bargeld-Gewinnfall",
+      "marketing_requirements": "Newsletter freiwillig für Bargeld, aktives Newsletter-Abo bei Fristende für Gutschein-Lostopf erforderlich. Newsletter erfasst Linkklicks; Werbeeinwilligung laut Datenschutz freiwillig.",
+      "note": "DE ab 18, einmalig, kostenlos, keine Kaufpflicht. Freiwillige Antwort mit Los auf Bestätigungsmail bringt fünf zusätzliche Bargeldlose. Amazon-Konto zur Gutscheineinlösung erforderlich. Keine Formularabsendung. Beginn der Sichtbarkeit ab Prüfung, tatsächlicher Aktionsbeginn nicht separat belegt.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-20",
+        "evidence_url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
+        "summary": "Originalformular, Bedingungen Stand 20.12., Impressum und Datenschutz §§4, 5, 9 gelesen. Frist 31.12.2026 23:59 MEZ, DE 18+, einmalig, E-Mail-Bestätigung. Newsletter optional für Bargeld, erforderlich für Gutscheine; keine Teilnahme durchgeführt."
+      }
+    },
+    {
       "id": "raiffeisenmarkt-agravis-cup-2027",
       "organizer": "Raiffeisen Webshop GmbH & Co. KG",
       "title": "AGRAVIS-Cup 2027 – Reitsporttickets in Münster gewinnen",
