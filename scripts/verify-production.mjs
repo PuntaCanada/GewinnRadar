@@ -5,6 +5,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
+import { verifyProduction } from './production-integrity.mjs';
 const path = 'public/editorial-links-2026.json';
 const url = 'https://gewinnradar.pages.dev/editorial-links-2026.json';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -24,33 +25,11 @@ const result = {
   remote_sha256: null, remote_bytes: null, http_status: null,
   status: 'UNVERIFIED', reason: 'Anfrage wurde nicht abgeschlossen'
 };
-try {
-  const response = await fetch(url, {
-    signal: AbortSignal.timeout(15000),
-    headers: {'Accept':'application/json', 'Cache-Control':'no-cache'},
-    redirect:'follow'
-  });
-  result.http_status = response.status;
-  if(!response.ok) result.reason = 'HTTP ' + response.status + ' beim öffentlichen Dateiabruf';
-  else {
-    const remote = Buffer.from(await response.arrayBuffer());
-    result.remote_sha256 = hash(remote);
-    result.remote_bytes = remote.length;
-    const json = JSON.parse(remote.toString('utf8'));
-    if(!Array.isArray(json.active) || json.schema_version !== 1) {
-      result.status = 'MISMATCH';
-      result.reason = 'Die produktive Antwort ist kein gültiger redaktioneller Katalog';
-    } else if(remote.equals(local)) {
-      result.status = 'MATCH';
-      result.reason = 'Unabhängig über HTTPS abgerufener Dateiinhalt ist bytegenau mit diesem GitHub-Checkout identisch';
-    } else {
-      result.status = 'MISMATCH';
-      result.reason = 'Öffentlicher Dateiinhalt weicht von diesem GitHub-Checkout ab';
-    }
-  }
-} catch(error) {
-  result.reason = 'HTTPS-Zugriff oder JSON-Verarbeitung fehlgeschlagen: ' + (error?.name || 'Fehler');
-}
+Object.assign(result, await verifyProduction({local, url, onAttempt: attempt => {
+  console.log('Production attempt ' + attempt.number + ': ' + attempt.status +
+    ' – ' + attempt.reason + ' (HTTP ' + (attempt.http_status ?? 'n/a') +
+    ', SHA-256 ' + (attempt.remote_sha256 ?? 'n/a') + ')');
+}}));
 await writeFile('production-verification.json',JSON.stringify(result,null,2)+'\n');
 const msg = [
   '### GewinnRadar – externer Production-Dateivergleich',
@@ -62,7 +41,8 @@ const msg = [
   '- Öffentliche SHA-256: ' + (result.remote_sha256 || 'nicht ermittelbar'),
   '- HTTP: ' + (result.http_status ?? 'nicht erreichbar'),
   '- Begründung: ' + result.reason,
-  '- Zeitpunkt: ' + stamp,
+  '- Zeitpunkt: ' + result.verified_at,
+  '- Versuche: ' + result.attempts.length + ' (maximal 6)',
   '',
   'Nur MATCH bestätigt eine identische Production-Datei. UNVERIFIED ist **keine** Deployment-Bestätigung.'
 ].join('\n');
