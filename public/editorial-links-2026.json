@@ -1,8 +1,30 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-11-21",
+  "reviewed_on": "2026-12-28",
   "editorial_policy": "Originalquellen-Links; keine D1-Freigabe, keine Speicherung, keine automatische Teilnahme. Vorschauen sind nicht zur sofortigen Teilnahme freigegeben.",
   "active": [
+    {
+      "id": "bergzeit-arcteryx-glueckspilz-2027-01",
+      "organizer": "Bergzeit GmbH",
+      "title": "Arc’teryx Freeride-Jacke im Wert von rund 750 € gewinnen",
+      "prize": "Eine Arc’teryx Sabre Herrenjacke oder Sentinel Damenjacke nach Wahl, ca. 750 €",
+      "url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+      "terms_url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+      "privacy_url": "https://www.bergzeit.de/datenschutz/",
+      "starts_at": "2026-12-15T00:00:00+01:00",
+      "ends_at": "2027-01-15T00:00:00+01:00",
+      "reviewed_on": "2026-12-28",
+      "participation_type": "web_form",
+      "required_data": "Quizantwort, Vor- und Nachname, E-Mail, Pflichtbestätigungen zu Bedingungen und Datenschutz sowie Veröffentlichung des abgekürzten Gewinnernamens im Gewinnfall; CAPTCHA.",
+      "marketing_requirements": "Kein Kauf, Kundenkonto, Newsletter oder Social-Media-Konto für das Magazin-Webformular. Zustimmung zur Namensveröffentlichung im Gewinnfall erforderlich; Daten zur Gewinnabwicklung an Arc’teryx.",
+      "note": "DE/AT/CH ab 18, einmalig. Alternative Instagram-Teilnahme nicht erforderlich. Richtige Antwort laut Produktbeschreibung auf der Originalseite: StormHood. Versandkosten des Gewinns übernimmt der Veranstalter.",
+      "source_audit": {
+        "status": "confirmed",
+        "checked_on": "2026-12-28",
+        "evidence_url": "https://www.bergzeit.de/magazin/arcteryx-jacke-freeride-bergzeit-glueckspilz/",
+        "summary": "Am 28.12.2026 Originalformular einschließlich Frage, Eingabefeldern und Checkboxen, Teilnahmebedingungen, integrierte Datenschutzinformationen und Anbieterimpressum geprüft. Kostenlos, DE/AT/CH ab 18, einmalig; Ende 14.01.2027 23:59 Ortszeit. Keine Einsendung."
+      }
+    },
     {
       "id": "12gewinn-monatsgewinnspiel-dezember-2026",
       "organizer": "PROFIWIN Burow GbR",
@@ -13,16 +35,16 @@
       "privacy_url": "https://www.12gewinn.de/datenschutz",
       "starts_at": "2026-12-20T00:00:00+01:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-20",
+      "reviewed_on": "2026-12-28",
       "participation_type": "web_form",
       "required_data": "E-Mail-Adresse, Zustimmung zu Teilnahmebedingungen, Bestätigung per E-Mail; Name des Kontoinhabers und IBAN erst im Bargeld-Gewinnfall",
       "marketing_requirements": "Newsletter freiwillig für Bargeld, aktives Newsletter-Abo bei Fristende für Gutschein-Lostopf erforderlich. Newsletter erfasst Linkklicks; Werbeeinwilligung laut Datenschutz freiwillig.",
       "note": "DE ab 18, einmalig, kostenlos, keine Kaufpflicht. Freiwillige Antwort mit Los auf Bestätigungsmail bringt fünf zusätzliche Bargeldlose. Amazon-Konto zur Gutscheineinlösung erforderlich. Keine Formularabsendung. Beginn der Sichtbarkeit ab Prüfung, tatsächlicher Aktionsbeginn nicht separat belegt.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-20",
+        "checked_on": "2026-12-28",
         "evidence_url": "https://www.12gewinn.de/monatsgewinnspiel/dezember-2026/teilnahmebedingungen",
-        "summary": "Originalformular, Bedingungen Stand 20.12., Impressum und Datenschutz §§4, 5, 9 gelesen. Frist 31.12.2026 23:59 MEZ, DE 18+, einmalig, E-Mail-Bestätigung. Newsletter optional für Bargeld, erforderlich für Gutscheine; keine Teilnahme durchgeführt."
+        "summary": "28.12.2026 Originalformular mit E-Mail, Pflichtbedingungen und optionaler Gewinner-Mail, aktualisierte Bedingungen (Stand 28.12.) sowie Datenschutz §§4–5 erneut gelesen. DE ab 18, kostenlos, einmalig mit Bestätigungslink, 31.12. 23:59 MEZ. 250 € auch ohne Newsletter; Gutschein-Lostopf nur mit aktivem Abo bei Fristende. Klickmessung im Newsletter; Bankdaten erst im Bar-Gewinnfall. Keine Einsendung."
       }
     },
     {
@@ -79,16 +101,16 @@
       "privacy_url": "https://aida.de/unternehmen/datenschutz",
       "starts_at": "2026-12-01T00:01:00+01:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-18",
+      "reviewed_on": "2026-12-28",
       "participation_type": "web_form",
       "required_data": "Quizantwort, Anrede, E-Mail, Vorname, Nachname, Geburtsdatum, Teilnahmebedingungen; Datenschutzkenntnisnahme",
       "marketing_requirements": "Die Newsletter-Einwilligung ist auf der offiziellen Formularseite separat aufgeführt und nicht als Pflichtfeld gekennzeichnet; keine Kauf- oder Buchungspflicht. Gewinnername und Wohnort erscheinen verkürzt auf AIDA-Webseite.",
       "note": "Kostenlos, ab 18, einmalig; keine Wohnsitzbeschränkung in den Dezemberbedingungen genannt. Newsletter freiwillig; Datenschutz §3.4 erlaubt postalische Werbung bei vorhandener Anschrift bis zum Widerspruch. Gewinnername und Wohnort verkürzt öffentlich. Gutschein drei Jahre gültig, Mehrkosten selbst zu tragen. Keine Daten abgesendet.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-28",
         "evidence_url": "https://aida.de/content/dam/aida/de/medien/kreuzfahrt/campaign/gewinnspiele/monatsgewinnspiel2026/TNB_Dezember.pdf",
-        "summary": "Originalformular mit sichtbaren Pflichtfeldern, Dezemberbedingungen Seiten 1–3 und Datenschutz §§3.4, 3.7 am 18.12.2026 geprüft. Kostenlos, ab 18, einmalig, Ende 31.12.2026 23:59 MEZ; Newsletter freiwillig, postalische Werbung mit Widerspruchsmöglichkeit, keine Weitergabe außer Gewinnabwicklung."
+        "summary": "28.12.2026 Originalseite mit Dezemberfrage und Kontaktformular, aktuelle Dezember-PDF-Bedingungen und Datenschutz §§3.4, 3.7 erneut gelesen. Kostenlos, einmalig ab 18, Ende 31.12. 23:59 MEZ; Gutschein 5.000 € (nicht auf Karibik beschränkt), drei Jahre gültig; Mehrkosten selbst. Newsletter separat freiwillig; postalische Werbung bei verfügbarer Anschrift mit Widerspruch; verkürzte Gewinnerpublikation. Keine Einsendung."
       }
     },
     {
@@ -101,14 +123,14 @@
       "privacy_url": "https://www.deinmoment-deinwein.de/datenschutzerklaerung",
       "starts_at": "2026-11-01T00:00:00+01:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-28",
       "required_data": "Vorname, Nachname, E-Mail, Bestätigung der Teilnahmebedingungen und Gewinnspielfrage",
       "note": "Originalformular und aktualisierte Bedingungen (Stand 02.12.2026) am 16.12.2026 geprüft. Kostenlos, ab 18, Wohnsitz Deutschland, einmalig, Werbung freiwillig, keine automatisierte Teilnahme. An-/Abreise nicht enthalten. Telefonnummer, Anschrift und Geburtsdatum ggf. erst zur Gewinnabwicklung. Reise bis 31.12.2027. Keine D1-Adminfreigabe.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-28",
         "evidence_url": "https://www.deinmoment-deinwein.de/teilnahmebedingungen/pfalz",
-        "summary": "Am 16.12.2026 Originalformular mit sichtbaren Pflichtfeldern und Quiz, individuelle Bedingungen (02.12.2026), Impressum und Datenschutz §17 erneut gelesen. DE 18+, einmalig, kostenlos, Ende 31.12.2026 23:59 MEZ; Werbung nur freiwillig. HubSpot/HOPSCOTCH zur Abwicklung, mögliche Drittlandverarbeitung laut Datenschutz. Keine Formularabsendung."
+        "summary": "28.12.2026 Originalformular, aktuelle Pfalz-Teilnahmebedingungen und Datenschutz erneut geprüft. DE 18+, kostenlos, einmalig, bis 31.12. 23:59 deutsche Ortszeit. Quizantwort, Name, E-Mail; Werbung freiwillig, Gewinnabwicklung mit beauftragter Agentur und Unterkunft; zusätzliche Kontaktdaten erst bei Gewinn. Drei Aufenthalte für je zwei, An-/Abreise nicht enthalten. Keine Einsendung."
       }
     },
     {
@@ -320,16 +342,16 @@
       "privacy_url": "https://www.pilotpen.de/Datenschutzhinweise/",
       "starts_at": "2026-01-01T00:01:00+01:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-18",
+      "reviewed_on": "2026-12-28",
       "participation_type": "web_form",
       "required_data": "Anrede, Vorname, Nachname, Straße, PLZ, Ort, Land und E-Mail; Datenschutz- und Teilnahmebedingungen bestätigen. Für 16- und 17-Jährige Einwilligung der gesetzlichen Vertretung.",
       "marketing_requirements": "Keine Kaufpflicht; Newsletter-Zustimmung im Originalformular separat und ohne Pflichtstern. Adresse ist für möglichen Preisversand schon im Teilnahmeformular erforderlich.",
       "note": "Originalformular am 18.12.2026 erneut sichtbar. Eine Teilnahme pro Person und Monat; DE/AT, ab 16, unter 18 mit Zustimmung der gesetzlichen Vertretung. Kostenlos bis 31.12.2026, 23:59 Uhr deutscher Zeit. Das separate Cashback-Angebot ist beendet, die Verlosung nicht. Keine Daten übermittelt.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-28",
         "evidence_url": "https://www.pilotpen.de/FriXion-das-Original-Gewinnspiel-tnb",
-        "summary": "Am 18.12.2026 Originalformular, Teilnahmebedingungen 2026 §§ 1–7 und Datenschutz XXI sowie Newsletterregelung erneut geprüft. Zehn Pakete im Dezember, DE/AT ab 16 mit Zustimmung bei Minderjährigen, kostenlos, einmal monatlich bis 31.12.2026 23:59 MEZ. Name, Anschrift und E-Mail Pflicht; Newsletter separat freiwillig. Gewinnspieldaten zur Abwicklung, anschließend Löschung vorbehaltlich gesetzlicher Aufbewahrung. Keine Absendung."
+        "summary": "28.12.2026 laufendes Monatsformular (nicht mit beendetem Cashback verwechseln), Bedingungen §§1–7 und Datenschutz einschließlich Gewinnspiel-/Newsletter-Passagen erneut geprüft. DE/AT ab 16 (Minderjährige mit Zustimmung), einmal monatlich, kostenlos, Ende 31.12. 23:59 MEZ; 10 Pakete. Name, Anschrift und E-Mail; Newsletter separat freiwillig. Keine Einsendung."
       }
     },
     {
@@ -408,17 +430,17 @@
       "privacy_url": "https://www.krone-fisch.de/datenschutz/",
       "starts_at": "2026-08-31T00:00:00+02:00",
       "ends_at": "2027-02-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-28",
       "participation_type": "web_form",
       "required_data": "Sichtbares Originalformular: Anrede, Vorname, Nachname, Land und E-Mail verpflichtend; Anschriftfelder vorhanden, teilweise ohne Pflichtstern. Teilnahmebedingungen/Datenschutz bestätigen. Einmalige Teilnahme.",
       "marketing_requirements": "Keine Kaufpflicht und keine Pflicht zum Newsletter. Die Einwilligungen für Hurtigruten- und TINEMA-Werbemails sind im Formular getrennt und freiwillig; Gewinnername und Bundesland werden nur mit gesonderter Zustimmung veröffentlicht.",
       "note": "Originalformular mit Absenden, Bedingungen 31.08.2026–31.01.2027 23:59, DE 18+, kein Kauf, einmalig; beide Werbeeinwilligungen optional. Anschrift laut Bedingungen erforderlich, im Formular nicht als Pflicht markiert. Reise ab Hamburg, Anreise und weitere Extras nicht enthalten. Datenschutz separat abgerufen. Keine Teilnahme abgesendet. Erneut am 16.12.2026 geprüft: Telefon optional; Reisezeitraum 20.09.2027–31.03.2028; automatisierte Teilnahme ausgeschlossen.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-28",
         "evidence_url": "https://www.krone-fisch.de/teilnahmebedingungen/",
-        "summary": "Originalformular mit Absenden, Bedingungen 31.08.2026–31.01.2027 23:59, DE 18+, kein Kauf, einmalig; beide Werbeeinwilligungen optional. Anschrift laut Bedingungen erforderlich, im Formular nicht als Pflicht markiert. Reise ab Hamburg, Anreise und weitere Extras nicht enthalten. Datenschutz separat abgerufen. Keine Teilnahme abgesendet. Erneut am 16.12.2026 geprüft: Telefon optional; Reisezeitraum 20.09.2027–31.03.2028; automatisierte Teilnahme ausgeschlossen. Originalquellen am 16.12. erneut einzeln geöffnet; Teilnahmeweg, Frist, Gewinn, Berechtigung und Datenschutz unverändert bestätigt. Keine Daten übermittelt.",
-        "attempt_on": "2026-12-16",
+        "summary": "28.12.2026 Originalformular mit getrennten freiwilligen Werbeeinwilligungen, Aktionsbedingungen §§1–3 und Datenschutz erneut geöffnet. DE ab 18, kostenlos, einmalig, bis 31.01.2027 23:59 deutscher Zeit. Anrede, Name, Land, E-Mail, vollständige Anschrift laut Bedingungen; Telefon freiwillig. 15-tägige Reise für zwei und fünf Lachs-Pakete; Anreise und zusätzliche Leistungen nicht eingeschlossen. Keine Einsendung.",
+        "attempt_on": "2026-12-28",
         "attempt_url": "https://www.krone-fisch.de/hurtigruten-gewinnspiel/",
         "attempt_result": "confirmed"
       }
@@ -456,16 +478,16 @@
       "privacy_url": "https://www.web-wicklein.de/datenschutz",
       "starts_at": "2026-08-01T00:00:00+02:00",
       "ends_at": "2027-01-01T00:00:00+01:00",
-      "reviewed_on": "2026-12-16",
+      "reviewed_on": "2026-12-28",
       "participation_type": "email",
       "required_data": "Eigene E-Mail mit Antwort auf die Gewinnspielfrage an gewinnspiel@wicklein.de, Betreff „Wicklein Gewinnspiel 2026“; 18+, Wohnsitz DE/AT",
       "marketing_requirements": "Kein Kauf und keine Werbeeinwilligung erforderlich. E-Mail und Antwort nur für Gewinnabwicklung; Anschrift erst im Gewinnfall. An- und Abreise nach Nürnberg nicht enthalten.",
       "note": "Originalbedingungen am 16.12.2026 erneut geprüft: kostenlos, einmal pro Person, Einsendeschluss 31.12.2026 23:59 Uhr. Boxenversand nur innerhalb Deutschlands; automatisierte Teilnahme ausgeschlossen. E-Mail eigenständig verschicken.",
       "source_audit": {
         "status": "confirmed",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-28",
         "evidence_url": "https://www.web-wicklein.de/highlights/gewinnspiel-zum-wicklein-lebkuchenstart",
-        "summary": "Originalseite mit E-Mail-Teilnahmeweg, Bedingungen und separater Datenschutzerklärung am 16.12.2026 gelesen: DE/AT ab 18, einmalig, keine Kauf- oder Werbepflicht; Boxenversand nur DE, Anreise nicht enthalten. Keine Teilnahme durchgeführt. Originalquellen am 16.12. erneut einzeln geöffnet; Teilnahmeweg, Frist, Gewinn, Berechtigung und Datenschutz unverändert bestätigt. Keine Daten übermittelt."
+        "summary": "28.12.2026 konkrete Originalfrage mit E-Mail-Teilnahmeweg, Teilnahmebedingungen und aktionsbezogenen Datenschutzabschnitt sowie allgemeine Datenschutzerklärung erneut gelesen. DE/AT ab 18, einmalig, kostenlos bis 31.12. 23:59 MEZ. Daten zur Gewinnabwicklung, keine Werbung ohne separate Einwilligung. Übernachtung/Workshop in Nürnberg bzw. Sachpreise; Versand der Boxen nur Deutschland. Keine Mail versandt."
       }
     },
     {
