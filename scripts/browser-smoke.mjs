@@ -58,6 +58,27 @@ try{
     assert.equal(await page.locator('#adventAllDetails').evaluate(el=>el.open),!seasonOpen,'Persist manual choice on '+isoDate);
     await ctx.close();
   }
+  // January: countdown visible with the archive collapsed; no historic active doors.
+  {
+    const ctx=await browser.newContext({viewport:{width:390,height:850},timezoneId:'Europe/Berlin'});
+    const page=await ctx.newPage();
+    await page.clock.setFixedTime(new Date('2027-01-01T05:00:00Z'));
+    await page.goto(base+'/');
+    await page.waitForFunction(()=>document.querySelector('#adventCountdown')?.textContent.includes('334 Tage'));
+    assert.match(await page.locator('#adventCountdown').innerText(),/2027.*334 Tage/);
+    assert.match(await page.locator('#adventAllHeading').innerText(),/Archiv 2026/);
+    assert.equal(await page.locator('#adventAllDetails').evaluate(el=>el.open),false);
+    await page.locator('#adventAllHeading').click();
+    await page.locator('#adventToday .advent-card').first().waitFor();
+    assert.match(await page.locator('#adventTodayCount').innerText(),/Adventarchiv 2026/);
+    assert.equal(await page.locator('#adventToday input[data-advent-day]').count(),0);
+    assert.equal(await page.locator('#adventToday').getByRole('link',{name:'Türchen beim Veranstalter öffnen'}).count(),0);
+    assert.equal(await page.locator('#adventOnlyToday').isVisible(),false);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'archive fits mobile');
+    await page.setViewportSize({width:1280,height:850});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'archive fits desktop');
+    await ctx.close();
+  }
   // A 24-calendar personal list survives the real browser's storage and year rollover.
   {
     const ctx=await browser.newContext({viewport:{width:390,height:850},timezoneId:'Europe/Berlin',acceptDownloads:true});
