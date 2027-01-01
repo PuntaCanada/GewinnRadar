@@ -14,7 +14,10 @@ function setup(){
  }}}}};
  return {sql,db};
 }
-test('real SQLite digest: no family reminders without independent approved daily window',async()=>{
+test('real SQLite digest: no family reminders without independent approved daily window',async(t)=>{
+ // The historical schema intentionally permits only 2026 reminder windows.
+ // Fix the scenario date instead of weakening the schema or the safety assertions.
+ t.mock.timers.enable({apis:['Date'],now:new Date('2026-12-10T07:00:00Z')});
  const {sql,db}=setup(),old=globalThis.fetch;
  let requests=0;globalThis.fetch=async(url)=>{
   assert.equal(String(url),'https://api.brevo.com/v3/smtp/email');
@@ -45,5 +48,8 @@ test('real SQLite digest: no family reminders without independent approved daily
   assert.equal((await sendDigest(env)).sent,0,'Idempotent per user/day');
   assert.equal(requests,1);
   assert.equal(sql.prepare('SELECT count(*) AS n FROM email_log').get().n,1);
+  t.mock.timers.setTime(Date.parse('2027-01-01T07:00:00Z'));
+  assert.equal((await sendDigest(env)).sent,0,'Historical approved windows never authorize a new season');
+  assert.equal(requests,1);
  }finally{globalThis.fetch=old;sql.close()}
 });
