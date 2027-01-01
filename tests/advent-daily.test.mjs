@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {adventChecklistSources,checklistState,operatorApprovedSources,allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
+import {adventCountdown,adventHeading,adventChecklistSources,checklistState,operatorApprovedSources,allowsDirectParticipation,berlinDay,dailyState,todayAdventCalendars,readDayDone,writeDayDone,readAdventHidden,writeAdventHidden} from '../public/advent-daily.js';
 const data=JSON.parse(readFileSync(new URL('./fixtures/advent-november-2026.json',import.meta.url),'utf8'));
 const at=(s)=>new Date(s);
 test('2026 verified Advent sources are distinct from old candidates and uncertain sources',()=>{
@@ -130,4 +130,17 @@ test('manual approvals share daily checklist without becoming verified daily dra
  const list=adventChecklistSources(current), manual=operatorApprovedSources(current);
  assert.equal(new Set(list.map(g=>g.id)).size,list.length);
  for(const g of manual){assert.ok(list.some(x=>x.id===g.id));assert.equal(checklistState(g,at('2026-12-04T12:00:00+01:00')),'today');assert.equal(checklistState(g,at('2026-12-25T12:00:00+01:00')),'outside');assert.ok(!todayAdventCalendars(current,at('2026-12-04T12:00:00+01:00')).some(x=>x.id===g.id));}
+});
+
+
+test('Berlin calendar countdown and archive label keep old seasons distinct',()=>{
+ assert.deepEqual(adventCountdown(at('2027-01-01T00:00:00+01:00')),{year:2027,days:334,inSeason:false});
+ assert.equal(adventCountdown(at('2027-11-30T23:59:59+01:00')).days,1);
+ assert.deepEqual(adventCountdown(at('2027-12-01T00:00:00+01:00')),{year:2027,days:0,inSeason:true});
+ assert.equal(adventCountdown(at('2027-12-25T00:00:00+01:00')).year,2028);
+ assert.match(adventHeading(2026,'2027-01-01',false),/Archiv 2026.*zum Anzeigen klicken/);
+ assert.match(adventHeading(2027,'2027-11-01',true),/Vorschau 2027.*zum Einklappen klicken/);
+ assert.match(adventHeading(2027,'2027-12-01',true),/Adventskalender 2027/);
+ const catalog=JSON.parse(readFileSync(new URL('../public/advent-calendars-2026.json',import.meta.url),'utf8'));
+ assert.equal(todayAdventCalendars(catalog,at('2027-01-01T00:00:00+01:00')).length,0);
 });
